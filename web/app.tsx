@@ -1,4 +1,4 @@
-import { useMemo, useRef, useState } from "react";
+import { useMemo, useRef, useState, type CSSProperties } from "react";
 import { createRoot } from "react-dom/client";
 import { correctedInvoice, letters, lineFor, type Approved } from "../src/desk.ts";
 import { claimCents, countedMinutes, dollars, hours, minutesToTenths, whyNotCounted } from "../src/evidence.ts";
@@ -71,7 +71,7 @@ function Day({ line, used, picked, onPick }: { line: InvoiceLine; used: Set<stri
           const width = r.kind === "email" ? undefined : `max(10px, ${x(min(r.end)) - x(a)}%)`;
           return (
             <button key={r.id} type="button" onClick={() => onPick(r.id)} aria-pressed={picked === r.id}
-              className={`rec ${r.kind} ${no ? "no" : used.has(r.id) ? "used" : "free"}`} style={{ left: `${x(a)}%`, width, top: 8 + row[r.kind] * 40 }}
+              className={`rec ${r.kind} ${no ? "no" : used.has(r.id) ? "used" : "free"}`} style={{ left: `${x(a)}%`, width, "--row": row[r.kind] } as CSSProperties}
               aria-label={`${r.title}, ${r.start}, ${no ? "cannot count" : used.has(r.id) ? "counted" : "not counted"}`} title={r.title} />
           );
         })}
@@ -92,6 +92,12 @@ function App() {
   const line = invoice.find((l) => l.line === p.invoiceLine) ?? lineFor(n, invoice);
   const set = (change: Partial<Work>) => setWork((all) => ({ ...all, [at]: { ...all[at]!, ...change } }));
   const edit = (change: Partial<Proposal>) => set({ draft: { ...p, ...change } });
+  /** A letter the page wrote follows the entries. One that Claude or the visitor wrote is left alone, and the checks say if it no longer fits. */
+  const editEntries = (entries: Proposal["entries"], decision = p.decision) => {
+    const next = { ...p, entries, decision };
+    const ours = !p.letter || p.letter === draftLetter(p, n);
+    edit(decision === "appeal" && ours ? { ...next, letter: entries.length ? draftLetter(next, n) : "" } : next);
+  };
   const problems = useMemo(() => checkProposal(p, n, { invoice, records }), [p, n]);
   const claim = claimOf(p, n, invoice);
   const used = new Set(p.entries.flatMap((e) => e.recordIds));
@@ -122,8 +128,7 @@ function App() {
     const entries = used.has(r.id)
       ? p.entries.map((e) => ({ ...e, recordIds: e.recordIds.filter((id) => id !== r.id) })).filter((e) => e.recordIds.length)
       : [...p.entries, { tenths: minutesToTenths(countedMinutes([r])), narrative: r.title, recordIds: [r.id] }];
-    const next = { ...p, entries, decision: p.decision === "let_go" ? blank(n).decision : p.decision };
-    edit({ ...next, letter: next.decision === "appeal" && w.mode === "mine" ? (entries.length ? draftLetter(next, n) : "") : next.letter });
+    editEntries(entries, p.decision === "let_go" ? blank(n).decision : p.decision);
   };
   const start = (mode: Mode) => {
     setPicked(null);
@@ -185,8 +190,8 @@ function App() {
           </div>
 
           <div className="seg" role="radiogroup" aria-label="Whose answer">
-            <button type="button" role="radio" aria-checked={w.mode === "agent"} onClick={() => start("agent")}>Claude's recommendation</button>
-            <button type="button" role="radio" aria-checked={w.mode === "mine"} onClick={() => start("mine")}>Work it yourself</button>
+            <button type="button" role="radio" aria-checked={w.mode === "agent"} disabled={locked} onClick={() => start("agent")}>Claude's recommendation</button>
+            <button type="button" role="radio" aria-checked={w.mode === "mine"} disabled={locked} onClick={() => start("mine")}>Work it yourself</button>
           </div>
 
           <div className="answer">
@@ -197,7 +202,7 @@ function App() {
                 <thead><tr><th>Hours</th><th>{p.decision === "fix" ? "Replacement entry" : p.decision === "appeal" ? "Work behind the appeal" : "What the records show"}</th><th>Records</th></tr></thead>
                 <tbody>
                   {p.entries.map((e, i) => {
-                    const change = (c: Partial<typeof e>) => edit({ entries: p.entries.map((y, j) => (j === i ? { ...y, ...c } : y)) });
+                    const change = (c: Partial<typeof e>) => editEntries(p.entries.map((y, j) => (j === i ? { ...y, ...c } : y)));
                     return (
                       <tr key={i}>
                         <td><input type="number" step="0.1" min="0" value={e.tenths / 10} disabled={locked} aria-label={`Hours for entry ${i + 1}`} onChange={(ev) => change({ tenths: Math.round(Number(ev.target.value) * 100) / 10 })} /></td>
@@ -212,9 +217,12 @@ function App() {
             {p.decision === "appeal" && p.entries.length > 0 && (
               <label className="letter">Letter to the payer<textarea rows={8} value={p.letter} disabled={locked} onChange={(ev) => edit({ letter: ev.target.value })} /></label>
             )}
+            {!locked && p.decision === "appeal" && p.entries.length > 0 && p.letter !== draftLetter(p, n) && (
+              <button type="button" className="redo" onClick={() => edit({ letter: draftLetter(p, n) })}>Rewrite the letter from the entries</button>
+            )}
             {!locked && (p.entries.length > 0 || p.decision === "let_go") && (problems.length
               ? <ul className="bad">{problems.map((e) => <li key={e}>{e}</li>)}</ul>
-              : <p className="good">Passes every check.</p>)}
+              : <p className="good">Passes every check. <span>The checks can't tell clerical work, travel or time billed on another line, so read the records.</span></p>)}
             <div className="acts">
               {locked
                 ? <button type="button" onClick={() => set({ status: "open" })}>Reopen this line</button>

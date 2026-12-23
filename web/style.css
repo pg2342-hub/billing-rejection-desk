@@ -41,7 +41,7 @@
 .plot{position:relative;height:146px;margin-right:8px}
 .tick{position:absolute;top:0;bottom:20px;width:1px;background:var(--rule-soft)}
 .tick b{position:absolute;bottom:-20px;left:0;transform:translateX(-50%);font:400 11.5px/1 var(--mono);color:var(--ink-2);font-style:normal}
-.desk .rec{position:absolute;min-height:0;height:26px;padding:0;border-radius:5px;border:1.5px solid var(--green)}
+.desk .rec{position:absolute;top:calc(8px + var(--row)*40px);min-height:0;height:26px;padding:0;border-radius:5px;border:1.5px solid var(--green)}
 .desk .rec::after{content:"";position:absolute;inset:-7px -3px}
 .rec.email{width:12px}
 .rec.used{background:var(--green)}
@@ -74,6 +74,8 @@
 .letter{display:block;margin-top:14px;font-size:13.5px;color:var(--ink-2)}
 .letter textarea{margin-top:6px;color:var(--ink)}
 .good{margin:12px 0 0;font-size:14px;color:var(--green);font-weight:500}
+.good span{color:var(--ink-2);font-weight:400}
+.desk .redo{margin-top:8px}
 .bad{margin:12px 0 0;padding:10px 14px 10px 30px;border:1.5px solid var(--ink);border-radius:10px;font-size:14px}
 .acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}
 .desk .acts button{min-height:42px;padding:0 20px}
@@ -108,7 +110,14 @@
  .sum{grid-template-columns:1fr 1fr;justify-content:stretch}
  .big{grid-template-columns:1fr 1fr}
  .day{grid-template-columns:minmax(0,1fr)}
- .lanes{display:none}
+ .day{position:relative}
+ .lanes{position:absolute;inset:0;padding:0;pointer-events:none}
+ .lanes span{position:absolute;top:0;height:18px;margin:0;font-size:12px}
+ .lanes span:nth-child(2){top:62px}
+ .lanes span:nth-child(3){top:124px}
+ .plot{height:212px}
+ .desk .rec{top:calc(20px + var(--row)*62px);height:34px}
+ .rec.email{width:16px}
  .answer table,.answer tbody,.answer tr{display:block}
  .answer thead{display:none}
  .answer tr{padding:10px 0;border-bottom:1px solid var(--rule)}

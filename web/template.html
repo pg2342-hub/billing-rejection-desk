@@ -23,10 +23,10 @@
 <p>On this invoice the records support {{WORTH}} of the {{CUT}} that was cut. The other {{GONE}} is time the firm cannot show, or work the payer never covers. Finding that out matters as much as the recovery, because asking for it would put the firm's name on hours it can't back up.</p>
 
 <h2 id="how">How a line gets worked</h2>
-<p>Claude finds the invoice line, searches the firm's records for that day, reads them, adds up the time and submits one recommendation. Before you see it, plain code checks that every hour is backed by a record on the right matter and day, that overlapping work is counted once, that nothing goes above the hours first billed, and that dollar amounts in a letter match the line. A recommendation that fails goes back to Claude with the reason. The same checks run on your edits.</p>
+<p>Claude finds the invoice line, searches the firm's records for that day, reads them, adds up the time and submits one recommendation. Before you see it, plain code checks that every hour is backed by a record on the right matter and day, that overlapping work is counted once, that none of those minutes are also logged to another client, that a lumped line comes back as separate tasks, that nothing goes above the hours first billed, and that a letter asks for what its entries come to. A recommendation that fails goes back to Claude with the reason. The same checks run on your edits.</p>
 
 <h2 id="notice">Three mistakes in the real notice</h2>
-<p>The cuts come from a public court ruling, and three rows of its summary table disagree with the time entries it lists earlier. A desk that trusts the notice would work the wrong day on the first one.</p>
+<p>The cuts come from a public court ruling, and three rows of its summary table disagree with the time entries it lists earlier. The table also prints 2024 for dates in 2025, which I corrected. A desk that trusts the notice would work the wrong day on the first one.</p>
 <div class="scroll"><table><thead><tr><th>Row in the summary table</th><th>What the invoice says</th></tr></thead><tbody>
 <tr><td>February 27, associate, 1.90 hours, $779.00</td><td>That entry is dated February 26. On February 27 the same person billed 1.3 hours, $533.00.</td></tr>
 <tr><td>March 12, partner, 0.90 hours, $385.00</td><td>0.7 hours, which is what $385.00 comes to.</td></tr>
@@ -40,7 +40,7 @@
 <div><b>{{COST}}</b><span>of model time per line at list price</span></div>
 <div><b>{{SECONDS}} s</b><span>to work a line, median</span></div>
 </div>
-<p>A line counts as right when the choice, the invoice line, the hours and the records all match an answer key written before the runs, and any mistake in the notice is caught. Across the three runs the checks sent {{SENTBACK}} recommendations back. I wrote both the records and the key, so this shows the desk works on cases I thought of. Real files will be messier.</p>
+<p>A line counts as right when the choice, the invoice line, the hours and the records all match an answer key written before the runs, and any mistake in the notice is caught. On a line that should be let go, only the choice and the line count. The wording of letters is not scored. {{SENTBACK}}</p>
 <details><summary>What each of the 25 lines tests, and how each run did</summary>
 <div class="scroll"><table><thead><tr><th>Line</th><th>What makes it hard</th><th>Answer</th><th class="num">Worth</th><th>Runs</th></tr></thead><tbody>
 {{CASES}}

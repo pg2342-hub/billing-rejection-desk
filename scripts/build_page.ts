@@ -52,7 +52,7 @@ const html = readFileSync("web/template.html", "utf8")
   .replace("{{CASES}}", () => caseRows)
   .replace(/\{\{(\w+)\}\}/g, (_, k: string) => {
     const v: Record<string, string> = {
-      RANGE: range, CRITICAL: critical === 0 ? "0" : String(critical), TOTAL: String(total), SENTBACK: String(sentBack), WORTH: dollars(worth), CUT: dollars(cut),
+      RANGE: range, CRITICAL: critical === 0 ? "0" : String(critical), TOTAL: String(total), SENTBACK: `Across the three runs the checks sent back ${sentBack === 0 ? "no recommendations" : sentBack === 1 ? "one recommendation" : `${sentBack} recommendations`}. I wrote the records, the billing rules and the key, and the rules name most of the traps, so this shows the desk applies rules well on cases I thought of. Real files will be messier.`, WORTH: dollars(worth), CUT: dollars(cut),
       GONE: dollars(cut - worth), COST: `$${perLine.toFixed(2)}`, SECONDS: String(Math.round(median(live.cases.map((c) => c.seconds!)))),
       LINES: String(f.invoice.length), RECORDS: String(f.records.length), DATE: live.date, MODEL: "Claude Opus 5.6",
     };
