@@ -11,7 +11,7 @@
     "entries": [
      {
       "tenths": 12,
-      "narrative": "Review bank statements and text messages produced on behalf of L. Sorrell (212 pages) and annotate gaps in production.",
+      "narrative": "Review first set of documents produced on behalf of L. Sorrell, consisting of bank statements and text messages, and note gaps in production.",
       "recordIds": [
        "R001"
       ]
@@ -25,14 +25,14 @@
      },
      {
       "tenths": 1,
-      "narrative": "Draft email to D. Voss and P. Rourke regarding bank records missing from L. Sorrell production.",
+      "narrative": "Email to D. Voss and P. Rourke regarding bank records missing from L. Sorrell production.",
       "recordIds": [
        "R003"
       ]
      },
      {
       "tenths": 1,
-      "narrative": "Draft email to P. Rourke regarding proposed motion to compel against L. Sorrell.",
+      "narrative": "Email to P. Rourke regarding proposed motion to compel against L. Sorrell.",
       "recordIds": [
        "R004"
       ]
@@ -47,7 +47,7 @@
      }
     ],
     "letter": "",
-    "reason": "The line was cut as lumped, and the records support all 4.0 hours billed once it is split into five single-task entries, so the full $440.00 cut can be asked for. The 0.6 hour call on the Fenwood lease dispute (R007) was left out because it belongs to another matter.",
+    "reason": "The records show 4.0 hours on this matter, matching the hours billed, so the line is split into five single-task entries to recover the $440.00 cut. The 0.6 hour Fenwood lease dispute call (R007) was left out because it belongs to another matter.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -109,7 +109,7 @@
       "entries": [
        {
         "hours": 1.2,
-        "narrative": "Review bank statements and text messages produced on behalf of L. Sorrell (212 pages) and annotate gaps in production.",
+        "narrative": "Review first set of documents produced on behalf of L. Sorrell, consisting of bank statements and text messages, and note gaps in production.",
         "record_ids": [
          "R001"
         ]
@@ -123,14 +123,14 @@
        },
        {
         "hours": 0.1,
-        "narrative": "Draft email to D. Voss and P. Rourke regarding bank records missing from L. Sorrell production.",
+        "narrative": "Email to D. Voss and P. Rourke regarding bank records missing from L. Sorrell production.",
         "record_ids": [
          "R003"
         ]
        },
        {
         "hours": 0.1,
-        "narrative": "Draft email to P. Rourke regarding proposed motion to compel against L. Sorrell.",
+        "narrative": "Email to P. Rourke regarding proposed motion to compel against L. Sorrell.",
         "record_ids": [
          "R004"
         ]
@@ -145,7 +145,7 @@
        }
       ],
       "letter": "",
-      "reason": "The line was cut as lumped, and the records support all 4.0 hours billed once it is split into five single-task entries, so the full $440.00 cut can be asked for. The 0.6 hour call on the Fenwood lease dispute (R007) was left out because it belongs to another matter.",
+      "reason": "The records show 4.0 hours on this matter, matching the hours billed, so the line is split into five single-task entries to recover the $440.00 cut. The 0.6 hour Fenwood lease dispute call (R007) was left out because it belongs to another matter.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -155,9 +155,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 1928,
-    "cacheRead": 8219,
-    "output": 1030
+    "cacheWrite": 1772,
+    "cacheRead": 8486,
+    "output": 1047
    },
    "seconds": null
   },
@@ -175,22 +175,29 @@
       ]
      },
      {
-      "tenths": 5,
-      "narrative": "Prepare declaration, exhibits A to F, and proposed orders for reply in support of motion to compel.",
+      "tenths": 3,
+      "narrative": "Draft declaration in support of reply, with exhibits A to F.",
       "recordIds": [
        "R012"
       ]
      },
      {
-      "tenths": 4,
-      "narrative": "Telephone conference with D. Voss regarding date for Sorrell document production.",
+      "tenths": 2,
+      "narrative": "Draft two proposed orders for reply in support of motion to compel.",
       "recordIds": [
        "R013"
+      ]
+     },
+     {
+      "tenths": 4,
+      "narrative": "Telephone conference with D. Voss regarding date for Sorrell production and motion to compel.",
+      "recordIds": [
+       "R014"
       ]
      }
     ],
     "letter": "",
-    "reason": "The records show 1.9 of the 2.2 hours billed: 1.0 revising the reply, 0.5 on the supporting papers and 0.4 on the call with D. Voss, worth $779.00, or $57.40 more than already paid. The billed conference with N. Calloway was left out because it was cancelled (R014), and the 1.2 hours on the supplier notice (R015) was left out because it belongs to another matter. The supporting papers stay as one entry because the record gives a single time for them.",
+    "reason": "The records show 1.9 of the 2.2 hours billed, worth $779.00, which is $57.40 more than the $721.60 already paid. The other 0.3 is left out: the conference with N. Calloway was cancelled (R015), and the remaining record that day is for another matter (R016).",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -207,12 +214,12 @@
     {
      "tool": "search_records",
      "input": {
-      "person": "TB",
       "from": "2024-12-13",
       "to": "2024-12-13",
+      "person": "",
       "words": ""
      },
-     "result": "5 records"
+     "result": "6 records"
     },
     {
      "tool": "read_records",
@@ -222,30 +229,11 @@
        "R012",
        "R013",
        "R014",
-       "R015"
+       "R015",
+       "R016"
       ]
      },
-     "result": "R011, R012, R013, R014, R015"
-    },
-    {
-     "tool": "search_records",
-     "input": {
-      "person": "",
-      "from": "2024-12-13",
-      "to": "2024-12-13",
-      "words": ""
-     },
-     "result": "5 records"
-    },
-    {
-     "tool": "search_records",
-     "input": {
-      "person": "",
-      "from": "2024-12-12",
-      "to": "2024-12-16",
-      "words": "reply"
-     },
-     "result": "5 records"
+     "result": "R011, R012, R013, R014, R015, R016"
     },
     {
      "tool": "add_up_time",
@@ -254,10 +242,21 @@
       "record_ids": [
        "R011",
        "R012",
-       "R013"
+       "R013",
+       "R014"
       ]
      },
      "result": "1.9 hours shown, 2.2 billed, $57.40 left to ask for"
+    },
+    {
+     "tool": "search_records",
+     "input": {
+      "from": "2024-12-12",
+      "to": "2024-12-17",
+      "person": "TB",
+      "words": ""
+     },
+     "result": "8 records"
     },
     {
      "tool": "submit_decision",
@@ -273,34 +272,41 @@
         ]
        },
        {
-        "hours": 0.5,
-        "narrative": "Prepare declaration, exhibits A to F, and proposed orders for reply in support of motion to compel.",
+        "hours": 0.3,
+        "narrative": "Draft declaration in support of reply, with exhibits A to F.",
         "record_ids": [
          "R012"
         ]
        },
        {
-        "hours": 0.4,
-        "narrative": "Telephone conference with D. Voss regarding date for Sorrell document production.",
+        "hours": 0.2,
+        "narrative": "Draft two proposed orders for reply in support of motion to compel.",
         "record_ids": [
          "R013"
+        ]
+       },
+       {
+        "hours": 0.4,
+        "narrative": "Telephone conference with D. Voss regarding date for Sorrell production and motion to compel.",
+        "record_ids": [
+         "R014"
         ]
        }
       ],
       "letter": "",
-      "reason": "The records show 1.9 of the 2.2 hours billed: 1.0 revising the reply, 0.5 on the supporting papers and 0.4 on the call with D. Voss, worth $779.00, or $57.40 more than already paid. The billed conference with N. Calloway was left out because it was cancelled (R014), and the 1.2 hours on the supplier notice (R015) was left out because it belongs to another matter. The supporting papers stay as one entry because the record gives a single time for them.",
+      "reason": "The records show 1.9 of the 2.2 hours billed, worth $779.00, which is $57.40 more than the $721.60 already paid. The other 0.3 is left out: the conference with N. Calloway was cancelled (R015), and the remaining record that day is for another matter (R016).",
       "notice_problem": ""
      },
      "result": "Passed the checks"
     }
    ],
    "sentBack": [],
-   "turns": 4,
+   "turns": 3,
    "usage": {
-    "input": 10,
-    "cacheWrite": 2550,
-    "cacheRead": 12767,
-    "output": 1243
+    "input": 8,
+    "cacheWrite": 1495,
+    "cacheRead": 9051,
+    "output": 1061
    },
    "seconds": null
   },
@@ -314,12 +320,12 @@
       "tenths": 3,
       "narrative": "Review Sorrell's Amended Response to Motion to Compel.",
       "recordIds": [
-       "R020"
+       "R021"
       ]
      }
     ],
     "letter": "",
-    "reason": "The records show 0.3 hours (16:00-16:18) reading the 9-page amended response, worth $195.00, and the payer has already paid $227.50 on this line, so there is nothing left to ask for. Paul's email to Nora that day (R019) was left out because it belongs to line 19, and the received Voss email (R018) counts as nothing.",
+    "reason": "The records show 18 minutes (0.3 hours, $195.00) reviewing the amended response, and the payer has already paid $227.50 on this line, so there is nothing left to ask for. The email Paul Rourke sent that morning (R020) was left out because it belongs to line 19, and the received email (R019) counts as nothing.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -347,19 +353,19 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R018",
        "R019",
-       "R020"
+       "R020",
+       "R021"
       ]
      },
-     "result": "R018, R019, R020"
+     "result": "R019, R020, R021"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 20,
       "record_ids": [
-       "R020"
+       "R021"
       ]
      },
      "result": "0.3 hours shown, 0.5 billed, $0.00 left to ask for"
@@ -369,16 +375,6 @@
      "input": {
       "from": "2024-12-16",
       "to": "2024-12-20",
-      "person": "PR",
-      "words": ""
-     },
-     "result": "4 records"
-    },
-    {
-     "tool": "search_records",
-     "input": {
-      "from": "2024-12-10",
-      "to": "2024-12-31",
       "person": "",
       "words": "amended response"
      },
@@ -394,12 +390,12 @@
         "hours": 0.3,
         "narrative": "Review Sorrell's Amended Response to Motion to Compel.",
         "record_ids": [
-         "R020"
+         "R021"
         ]
        }
       ],
       "letter": "",
-      "reason": "The records show 0.3 hours (16:00-16:18) reading the 9-page amended response, worth $195.00, and the payer has already paid $227.50 on this line, so there is nothing left to ask for. Paul's email to Nora that day (R019) was left out because it belongs to line 19, and the received Voss email (R018) counts as nothing.",
+      "reason": "The records show 18 minutes (0.3 hours, $195.00) reviewing the amended response, and the payer has already paid $227.50 on this line, so there is nothing left to ask for. The email Paul Rourke sent that morning (R020) was left out because it belongs to line 19, and the received email (R019) counts as nothing.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -409,9 +405,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 2149,
-    "cacheRead": 8587,
-    "output": 996
+    "cacheWrite": 678,
+    "cacheRead": 9752,
+    "output": 833
    },
    "seconds": null
   },
@@ -425,33 +421,33 @@
       "tenths": 5,
       "narrative": "Review text messages produced January 8 by L. Sorrell.",
       "recordIds": [
-       "R021"
+       "R022"
       ]
      },
      {
       "tenths": 3,
       "narrative": "Telephone conference with P. Rourke regarding text messages produced by L. Sorrell.",
       "recordIds": [
-       "R023"
+       "R024"
       ]
      },
      {
       "tenths": 3,
-      "narrative": "Revise and finalize exhibit list for hearing on L. Sorrell Motion to Compel, adding five exhibits and stating the purpose of each.",
+      "narrative": "Revise and finalize exhibit list for hearing on L. Sorrell Motion to Compel.",
       "recordIds": [
-       "R024"
+       "R025"
       ]
      },
      {
       "tenths": 1,
       "narrative": "Email to D. Voss regarding status of remaining L. Sorrell production.",
       "recordIds": [
-       "R025"
+       "R026"
       ]
      }
     ],
     "letter": "",
-    "reason": "The line lumped four tasks, and the records support each one separately for a total of 1.2 hours ($660.00), which is $88.00 more than the $572.00 already paid. The remaining 0.1 of the 1.3 hours billed has no record and was left out, as were P. Rourke's own exhibit review (R022) and a call on another matter (R026).",
+    "reason": "The records show four separate tasks totaling 1.2 of the 1.3 hours billed, worth $660.00 against $572.00 already paid, so the split recovers $88.00. The remaining 0.1 hour has no record behind it and was left out, as were Paul Rourke's own exhibit review and a call on another matter.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -460,8 +456,8 @@
      "tool": "find_invoice_lines",
      "input": {
       "timekeeper": "NC",
-      "from": "2025-01-01",
-      "to": "2025-01-15"
+      "from": "2025-01-02",
+      "to": "2025-01-14"
      },
      "result": "3 lines"
     },
@@ -479,25 +475,25 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R021",
        "R022",
        "R023",
        "R024",
        "R025",
-       "R026"
+       "R026",
+       "R027"
       ]
      },
-     "result": "R021, R022, R023, R024, R025, R026"
+     "result": "R022, R023, R024, R025, R026, R027"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 27,
       "record_ids": [
-       "R021",
-       "R023",
+       "R022",
        "R024",
-       "R025"
+       "R025",
+       "R026"
       ]
      },
      "result": "1.2 hours shown, 1.3 billed, $88.00 left to ask for"
@@ -512,33 +508,33 @@
         "hours": 0.5,
         "narrative": "Review text messages produced January 8 by L. Sorrell.",
         "record_ids": [
-         "R021"
+         "R022"
         ]
        },
        {
         "hours": 0.3,
         "narrative": "Telephone conference with P. Rourke regarding text messages produced by L. Sorrell.",
         "record_ids": [
-         "R023"
+         "R024"
         ]
        },
        {
         "hours": 0.3,
-        "narrative": "Revise and finalize exhibit list for hearing on L. Sorrell Motion to Compel, adding five exhibits and stating the purpose of each.",
+        "narrative": "Revise and finalize exhibit list for hearing on L. Sorrell Motion to Compel.",
         "record_ids": [
-         "R024"
+         "R025"
         ]
        },
        {
         "hours": 0.1,
         "narrative": "Email to D. Voss regarding status of remaining L. Sorrell production.",
         "record_ids": [
-         "R025"
+         "R026"
         ]
        }
       ],
       "letter": "",
-      "reason": "The line lumped four tasks, and the records support each one separately for a total of 1.2 hours ($660.00), which is $88.00 more than the $572.00 already paid. The remaining 0.1 of the 1.3 hours billed has no record and was left out, as were P. Rourke's own exhibit review (R022) and a call on another matter (R026).",
+      "reason": "The records show four separate tasks totaling 1.2 of the 1.3 hours billed, worth $660.00 against $572.00 already paid, so the split recovers $88.00. The remaining 0.1 hour has no record behind it and was left out, as were Paul Rourke's own exhibit review and a call on another matter.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -549,8 +545,8 @@
    "usage": {
     "input": 8,
     "cacheWrite": 1790,
-    "cacheRead": 8233,
-    "output": 957
+    "cacheRead": 8344,
+    "output": 913
    },
    "seconds": null
   },
@@ -562,14 +558,14 @@
     "entries": [
      {
       "tenths": 4,
-      "narrative": "Telephone conference with D. Voss and P. Rourke regarding request for continuance of hearing on Motion to Compel documents from L. Sorrell.",
+      "narrative": "Confer with D. Voss and P. Rourke relating to request for continuance of hearing on Motion to Compel documents from L. Sorrell.",
       "recordIds": [
-       "R028"
+       "R029"
       ]
      }
     ],
-    "letter": "We ask that you restore the $66.00 cut as excessive from Nora Calloway's 0.4 hour entry of January 9, 2025, billed at $220.00.\n\nThe entry covers a single telephone conference with D. Voss and P. Rourke. Our call record shows that it ran from 9:12 to 9:36 a.m., which is 24 minutes, or 0.4 hours. The call addressed a request, received that morning, to continue the hearing on the Motion to Compel documents from L. Sorrell.\n\nThe time was needed because the three participants had to discuss the length of the requested continuance and the conditions on which it might be agreed. They did not reach agreement during the call. The entry bills only the actual length of the call and includes no time for reading the request beforehand.",
-    "reason": "The call record (R028) shows a 24-minute call with D. Voss and P. Rourke, which supports the full 0.4 hours billed, so the $66.00 cut should be appealed. The received email asking for the continuance (R027) was left out because received emails count as nothing.",
+    "letter": "We ask that you restore the $66.00 cut from Nora Calloway's January 9, 2025 entry of 0.4 hours, billed at $220.00.\n\nThe entry covers a single call on January 9, 2025, held from 9:12 to 9:36 a.m. between Ms. Calloway, Paul Rourke and D. Voss. Our call record shows 24 minutes, which is the 0.4 hours billed.\n\nThe call concerned D. Voss's request to continue the hearing on the motion to compel documents from L. Sorrell. It took the full time because the participants had to discuss both the length of any continuance and the timing of outstanding document production. Proposals were exchanged on both points, and the call ended without agreement. No other work is included in the entry.",
+    "reason": "The call record (R029) shows Calloway on a 24-minute call with Voss and Rourke, which supports the full 0.4 hours billed, so the $66.00 cut is worth appealing. The email received from Voss that morning (R028) was left out because received emails do not count.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -597,31 +593,21 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R027",
-       "R028"
+       "R028",
+       "R029"
       ]
      },
-     "result": "R027, R028"
+     "result": "R028, R029"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 35,
       "record_ids": [
-       "R028"
+       "R029"
       ]
      },
      "result": "0.4 hours shown, 0.4 billed, $66.00 left to ask for"
-    },
-    {
-     "tool": "search_records",
-     "input": {
-      "from": "2025-01-02",
-      "to": "2025-01-16",
-      "person": "",
-      "words": "continuance"
-     },
-     "result": "1 records"
     },
     {
      "tool": "submit_decision",
@@ -631,14 +617,14 @@
       "entries": [
        {
         "hours": 0.4,
-        "narrative": "Telephone conference with D. Voss and P. Rourke regarding request for continuance of hearing on Motion to Compel documents from L. Sorrell.",
+        "narrative": "Confer with D. Voss and P. Rourke relating to request for continuance of hearing on Motion to Compel documents from L. Sorrell.",
         "record_ids": [
-         "R028"
+         "R029"
         ]
        }
       ],
-      "letter": "We ask that you restore the $66.00 cut as excessive from Nora Calloway's 0.4 hour entry of January 9, 2025, billed at $220.00.\n\nThe entry covers a single telephone conference with D. Voss and P. Rourke. Our call record shows that it ran from 9:12 to 9:36 a.m., which is 24 minutes, or 0.4 hours. The call addressed a request, received that morning, to continue the hearing on the Motion to Compel documents from L. Sorrell.\n\nThe time was needed because the three participants had to discuss the length of the requested continuance and the conditions on which it might be agreed. They did not reach agreement during the call. The entry bills only the actual length of the call and includes no time for reading the request beforehand.",
-      "reason": "The call record (R028) shows a 24-minute call with D. Voss and P. Rourke, which supports the full 0.4 hours billed, so the $66.00 cut should be appealed. The received email asking for the continuance (R027) was left out because received emails count as nothing.",
+      "letter": "We ask that you restore the $66.00 cut from Nora Calloway's January 9, 2025 entry of 0.4 hours, billed at $220.00.\n\nThe entry covers a single call on January 9, 2025, held from 9:12 to 9:36 a.m. between Ms. Calloway, Paul Rourke and D. Voss. Our call record shows 24 minutes, which is the 0.4 hours billed.\n\nThe call concerned D. Voss's request to continue the hearing on the motion to compel documents from L. Sorrell. It took the full time because the participants had to discuss both the length of any continuance and the timing of outstanding document production. Proposals were exchanged on both points, and the call ended without agreement. No other work is included in the entry.",
+      "reason": "The call record (R029) shows Calloway on a 24-minute call with Voss and Rourke, which supports the full 0.4 hours billed, so the $66.00 cut is worth appealing. The email received from Voss that morning (R028) was left out because received emails do not count.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -648,9 +634,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 812,
-    "cacheRead": 8698,
-    "output": 1157
+    "cacheWrite": 0,
+    "cacheRead": 9418,
+    "output": 1074
    },
    "seconds": null
   },
@@ -664,12 +650,12 @@
       "tenths": 4,
       "narrative": "Reviewed fee application in an earlier case and order on sanction award",
       "recordIds": [
-       "R031"
+       "R032"
       ]
      }
     ],
-    "letter": "We ask that you restore the $78.00 cut from Paul Rourke's entry of January 27, 2025, billed at 0.4 hours ($260.00) and reduced as excessive.\n\nOn that date, from 9:00 to 9:24 a.m., Mr. Rourke read two documents from an earlier case: a 21-page fee application and the court's 17-page order on the sanctions award. Our records show 24 minutes of active review, which matches the 0.4 hours billed.\n\nThe review was needed because a fee application was to be filed in the Sorrell discovery matter, and the same court had ruled on the earlier one. Both documents had to be read in full to see what was requested and how the court ruled. Reading 38 pages in 24 minutes is an efficient pace. The entry covers no other task.",
-    "reason": "R031 shows 24 minutes (0.4 hours) of active review of a 21-page application and a 17-page order, which supports the full time billed and the $78.00 cut. The received email (R030) counts as nothing, the two calls (R032, R033) are billed on lines 42 and 43, and the Tidewell estate work (R034) is another matter.",
+    "letter": "We ask that you restore the $78.00 cut from Paul Rourke's entry of January 27, 2025, which was billed at 0.4 hours for $260.00 and reduced as excessive.\n\nOn that date, from 9:00 to 9:24 a.m., Mr. Rourke read two documents from an earlier case: a 21-page fee application and the court's 17-page order on the sanctions award. The order had to be read against the application to see how the court treated the time entries presented to it. That review was relevant to preparing the fee application in the Sorrell discovery matter.\n\nReading 38 pages of related material closely in 24 minutes was an efficient use of time. The 0.4 hours billed matches the time recorded for this single task and includes no other work. We request payment of the remaining $78.00.",
+    "reason": "The document record shows 24 minutes (0.4 hours) of active review of the earlier fee application and sanctions order, which supports the full time billed and the $78.00 cut. Left out: the received email (counts as nothing), the calls with Tamsin and Nora (billed on lines 42 and 43), and the Tidewell estate work (another matter).",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -697,20 +683,21 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R030",
        "R031",
        "R032",
-       "R033"
+       "R033",
+       "R034",
+       "R035"
       ]
      },
-     "result": "R030, R031, R032, R033"
+     "result": "R031, R032, R033, R034, R035"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 41,
       "record_ids": [
-       "R031"
+       "R032"
       ]
      },
      "result": "0.4 hours shown, 0.4 billed, $78.00 left to ask for"
@@ -725,12 +712,12 @@
         "hours": 0.4,
         "narrative": "Reviewed fee application in an earlier case and order on sanction award",
         "record_ids": [
-         "R031"
+         "R032"
         ]
        }
       ],
-      "letter": "We ask that you restore the $78.00 cut from Paul Rourke's entry of January 27, 2025, billed at 0.4 hours ($260.00) and reduced as excessive.\n\nOn that date, from 9:00 to 9:24 a.m., Mr. Rourke read two documents from an earlier case: a 21-page fee application and the court's 17-page order on the sanctions award. Our records show 24 minutes of active review, which matches the 0.4 hours billed.\n\nThe review was needed because a fee application was to be filed in the Sorrell discovery matter, and the same court had ruled on the earlier one. Both documents had to be read in full to see what was requested and how the court ruled. Reading 38 pages in 24 minutes is an efficient pace. The entry covers no other task.",
-      "reason": "R031 shows 24 minutes (0.4 hours) of active review of a 21-page application and a 17-page order, which supports the full time billed and the $78.00 cut. The received email (R030) counts as nothing, the two calls (R032, R033) are billed on lines 42 and 43, and the Tidewell estate work (R034) is another matter.",
+      "letter": "We ask that you restore the $78.00 cut from Paul Rourke's entry of January 27, 2025, which was billed at 0.4 hours for $260.00 and reduced as excessive.\n\nOn that date, from 9:00 to 9:24 a.m., Mr. Rourke read two documents from an earlier case: a 21-page fee application and the court's 17-page order on the sanctions award. The order had to be read against the application to see how the court treated the time entries presented to it. That review was relevant to preparing the fee application in the Sorrell discovery matter.\n\nReading 38 pages of related material closely in 24 minutes was an efficient use of time. The 0.4 hours billed matches the time recorded for this single task and includes no other work. We request payment of the remaining $78.00.",
+      "reason": "The document record shows 24 minutes (0.4 hours) of active review of the earlier fee application and sanctions order, which supports the full time billed and the $78.00 cut. Left out: the received email (counts as nothing), the calls with Tamsin and Nora (billed on lines 42 and 43), and the Tidewell estate work (another matter).",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -740,9 +727,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 1839,
-    "cacheRead": 8769,
-    "output": 1101
+    "cacheWrite": 820,
+    "cacheRead": 9959,
+    "output": 1090
    },
    "seconds": null
   },
@@ -756,26 +743,26 @@
       "tenths": 8,
       "narrative": "Review L. Sorrell emergency motion to reconsider and its four exhibits.",
       "recordIds": [
-       "R036"
-      ]
-     },
-     {
-      "tenths": 8,
-      "narrative": "Analyze L. Sorrell emergency motion to reconsider, including review of seven opinions on the reconsideration standard and authority of prior counsel.",
-      "recordIds": [
        "R037"
       ]
      },
      {
-      "tenths": 5,
-      "narrative": "Confer with P. Rourke regarding response to L. Sorrell emergency motion to reconsider.",
+      "tenths": 11,
+      "narrative": "Analyze L. Sorrell emergency motion to reconsider, including research on the reconsideration standard and authority of prior counsel.",
       "recordIds": [
        "R038"
       ]
+     },
+     {
+      "tenths": 2,
+      "narrative": "Confer with P. Rourke regarding response to L. Sorrell emergency motion to reconsider.",
+      "recordIds": [
+       "R039"
+      ]
      }
     ],
-    "letter": "We ask that you restore the $346.50 cut as excessive from Nora Calloway's 2.1-hour entry of January 28, 2025. Our records show the following work that day on the emergency motion to reconsider filed by L. Sorrell:\n\n- 0.8 hours reading and annotating the 16-page motion and its four exhibits.\n- 0.8 hours analyzing the legal questions the motion raised, including reading seven court opinions.\n- 0.5 hours in a call with co-counsel Paul Rourke about the response.\n\nThe motion was filed as an emergency and asked the Court to undo an order already granted. Ms. Calloway had to read the full filing, check the law that governs such a request, and settle the response with co-counsel. The three tasks were separate, did not overlap, and total the 2.1 hours billed. Please pay the remaining $346.50.",
-    "reason": "The records show 0.8 hours reading the motion, 0.8 hours of related research and a 0.5 hour call with P. Rourke, which supports all 2.1 hours billed and the $346.50 cut. The original narrative does not name the research separately, so the letter explains it as part of analyzing the motion; the unanswered call to D. Voss (R039) and P. Rourke's own reading time (R040) were left out.",
+    "letter": "We ask that you restore the $346.50 cut from Nora Calloway's January 28, 2025 entry of 2.1 hours, billed at $1,155.00. The time was spent on one emergency motion, which asked the Court to reconsider its order granting our motion to compel.\n\nOn January 28, Ms. Calloway spent:\n- 0.8 hours reading the 16-page motion and its four exhibits.\n- 1.1 hours analyzing it against the law, reading seven opinions on the reconsideration standard and the authority of prior counsel.\n- 0.2 hours conferring with co-counsel Paul Rourke about the response.\n\nThe motion put at risk an order already won, and its legal grounds could not be assessed from the papers alone. The opinions had to be read before a response could be prepared. The motion was filed as an emergency, so this work could not wait. We request payment of the remaining $346.50.",
+    "reason": "The records show 2.1 hours on January 28 (0.8 reading the motion, 1.1 on legal research, 0.2 on a call with P. Rourke), which matches the hours billed, so the full $346.50 cut is worth appealing. The original line says \"review and analyze\" and does not name the research, so the letter spells it out; the unanswered call to D. Voss (R040) and P. Rourke's own reading time (R041) were left out.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -803,23 +790,23 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R036",
        "R037",
        "R038",
        "R039",
-       "R040"
+       "R040",
+       "R041"
       ]
      },
-     "result": "R036, R037, R038, R039, R040"
+     "result": "R037, R038, R039, R040, R041"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 45,
       "record_ids": [
-       "R036",
        "R037",
-       "R038"
+       "R038",
+       "R039"
       ]
      },
      "result": "2.1 hours shown, 2.1 billed, $346.50 left to ask for"
@@ -828,7 +815,7 @@
      "tool": "search_records",
      "input": {
       "from": "2025-01-27",
-      "to": "2025-01-30",
+      "to": "2025-01-29",
       "person": "NC",
       "words": ""
      },
@@ -844,26 +831,26 @@
         "hours": 0.8,
         "narrative": "Review L. Sorrell emergency motion to reconsider and its four exhibits.",
         "record_ids": [
-         "R036"
-        ]
-       },
-       {
-        "hours": 0.8,
-        "narrative": "Analyze L. Sorrell emergency motion to reconsider, including review of seven opinions on the reconsideration standard and authority of prior counsel.",
-        "record_ids": [
          "R037"
         ]
        },
        {
-        "hours": 0.5,
-        "narrative": "Confer with P. Rourke regarding response to L. Sorrell emergency motion to reconsider.",
+        "hours": 1.1,
+        "narrative": "Analyze L. Sorrell emergency motion to reconsider, including research on the reconsideration standard and authority of prior counsel.",
         "record_ids": [
          "R038"
         ]
+       },
+       {
+        "hours": 0.2,
+        "narrative": "Confer with P. Rourke regarding response to L. Sorrell emergency motion to reconsider.",
+        "record_ids": [
+         "R039"
+        ]
        }
       ],
-      "letter": "We ask that you restore the $346.50 cut as excessive from Nora Calloway's 2.1-hour entry of January 28, 2025. Our records show the following work that day on the emergency motion to reconsider filed by L. Sorrell:\n\n- 0.8 hours reading and annotating the 16-page motion and its four exhibits.\n- 0.8 hours analyzing the legal questions the motion raised, including reading seven court opinions.\n- 0.5 hours in a call with co-counsel Paul Rourke about the response.\n\nThe motion was filed as an emergency and asked the Court to undo an order already granted. Ms. Calloway had to read the full filing, check the law that governs such a request, and settle the response with co-counsel. The three tasks were separate, did not overlap, and total the 2.1 hours billed. Please pay the remaining $346.50.",
-      "reason": "The records show 0.8 hours reading the motion, 0.8 hours of related research and a 0.5 hour call with P. Rourke, which supports all 2.1 hours billed and the $346.50 cut. The original narrative does not name the research separately, so the letter explains it as part of analyzing the motion; the unanswered call to D. Voss (R039) and P. Rourke's own reading time (R040) were left out.",
+      "letter": "We ask that you restore the $346.50 cut from Nora Calloway's January 28, 2025 entry of 2.1 hours, billed at $1,155.00. The time was spent on one emergency motion, which asked the Court to reconsider its order granting our motion to compel.\n\nOn January 28, Ms. Calloway spent:\n- 0.8 hours reading the 16-page motion and its four exhibits.\n- 1.1 hours analyzing it against the law, reading seven opinions on the reconsideration standard and the authority of prior counsel.\n- 0.2 hours conferring with co-counsel Paul Rourke about the response.\n\nThe motion put at risk an order already won, and its legal grounds could not be assessed from the papers alone. The opinions had to be read before a response could be prepared. The motion was filed as an emergency, so this work could not wait. We request payment of the remaining $346.50.",
+      "reason": "The records show 2.1 hours on January 28 (0.8 reading the motion, 1.1 on legal research, 0.2 on a call with P. Rourke), which matches the hours billed, so the full $346.50 cut is worth appealing. The original line says \"review and analyze\" and does not name the research, so the letter spells it out; the unanswered call to D. Voss (R040) and P. Rourke's own reading time (R041) were left out.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -873,9 +860,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 2604,
-    "cacheRead": 8580,
-    "output": 1430
+    "cacheWrite": 1464,
+    "cacheRead": 9891,
+    "output": 1466
    },
    "seconds": null
   },
@@ -889,26 +876,33 @@
       "tenths": 15,
       "narrative": "Edit and revise draft motion to strike and in the alternative response to L. Sorrell Amended Motion to Reconsider the Court's January 24, 2025 Order.",
       "recordIds": [
-       "R042"
+       "R043"
       ]
      },
      {
       "tenths": 3,
-      "narrative": "Telephone conference with G. Tamsin to confer on motion to strike.",
+      "narrative": "Telephone conference with G. Tamsin to confer on motion to strike L. Sorrell Amended Motion to Reconsider.",
       "recordIds": [
-       "R044"
+       "R045"
       ]
      },
      {
-      "tenths": 8,
-      "narrative": "Finalize declaration, proposed orders and exhibits to motion to strike.",
+      "tenths": 5,
+      "narrative": "Finalize declaration in support of motion to strike, including exhibits attached to same.",
       "recordIds": [
-       "R045"
+       "R046"
+      ]
+     },
+     {
+      "tenths": 3,
+      "narrative": "Finalize proposed orders for motion to strike and in the alternative response.",
+      "recordIds": [
+       "R047"
       ]
      }
     ],
     "letter": "",
-    "reason": "The records show 2.6 of the 3.1 hours billed, worth $1,430.00, which is $66.00 more than the $1,364.00 already paid, so the line is split into three single-task entries. Left out: the unanswered call to D. Voss (no countable time), the 0.2 hours uploading the filing (not paid at a lawyer's rate), and an hour on another matter; no record supports the rest of the billed time.",
+    "reason": "The records support 2.6 of the 3.1 hours billed, worth $1,430.00, which is $66.00 more than the $1,364.00 already paid, so the lumped line is split into four single-task entries. Left out: the unanswered call to D. Voss (counts as nothing), 0.2 hours uploading the filing (not paid at a lawyer's rate), and an hour on another matter; no record shows the remaining 0.3 hours.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -930,30 +924,32 @@
       "person": "",
       "words": ""
      },
-     "result": "6 records"
+     "result": "7 records"
     },
     {
      "tool": "read_records",
      "input": {
       "ids": [
-       "R042",
        "R043",
        "R044",
        "R045",
        "R046",
-       "R047"
+       "R047",
+       "R048",
+       "R049"
       ]
      },
-     "result": "R042, R043, R044, R045, R046, R047"
+     "result": "R043, R044, R045, R046, R047, R048, R049"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 54,
       "record_ids": [
-       "R042",
-       "R044",
-       "R045"
+       "R043",
+       "R045",
+       "R046",
+       "R047"
       ]
      },
      "result": "2.6 hours shown, 3.1 billed, $66.00 left to ask for"
@@ -968,26 +964,33 @@
         "hours": 1.5,
         "narrative": "Edit and revise draft motion to strike and in the alternative response to L. Sorrell Amended Motion to Reconsider the Court's January 24, 2025 Order.",
         "record_ids": [
-         "R042"
+         "R043"
         ]
        },
        {
         "hours": 0.3,
-        "narrative": "Telephone conference with G. Tamsin to confer on motion to strike.",
+        "narrative": "Telephone conference with G. Tamsin to confer on motion to strike L. Sorrell Amended Motion to Reconsider.",
         "record_ids": [
-         "R044"
+         "R045"
         ]
        },
        {
-        "hours": 0.8,
-        "narrative": "Finalize declaration, proposed orders and exhibits to motion to strike.",
+        "hours": 0.5,
+        "narrative": "Finalize declaration in support of motion to strike, including exhibits attached to same.",
         "record_ids": [
-         "R045"
+         "R046"
+        ]
+       },
+       {
+        "hours": 0.3,
+        "narrative": "Finalize proposed orders for motion to strike and in the alternative response.",
+        "record_ids": [
+         "R047"
         ]
        }
       ],
       "letter": "",
-      "reason": "The records show 2.6 of the 3.1 hours billed, worth $1,430.00, which is $66.00 more than the $1,364.00 already paid, so the line is split into three single-task entries. Left out: the unanswered call to D. Voss (no countable time), the 0.2 hours uploading the filing (not paid at a lawyer's rate), and an hour on another matter; no record supports the rest of the billed time.",
+      "reason": "The records support 2.6 of the 3.1 hours billed, worth $1,430.00, which is $66.00 more than the $1,364.00 already paid, so the lumped line is split into four single-task entries. Left out: the unanswered call to D. Voss (counts as nothing), 0.2 hours uploading the filing (not paid at a lawyer's rate), and an hour on another matter; no record shows the remaining 0.3 hours.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -997,9 +1000,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 816,
-    "cacheRead": 9112,
-    "output": 926
+    "cacheWrite": 1013,
+    "cacheRead": 9182,
+    "output": 996
    },
    "seconds": null
   },
@@ -1013,26 +1016,26 @@
       "tenths": 12,
       "narrative": "Draft argument outline for February 24 hearing on L. Sorrell motion to reconsider.",
       "recordIds": [
-       "R049"
+       "R051"
       ]
      },
      {
       "tenths": 6,
-      "narrative": "Review five court opinions cited in L. Sorrell motion to reconsider.",
+      "narrative": "Review and analyze five opinions cited in L. Sorrell motion to reconsider.",
       "recordIds": [
-       "R050"
+       "R052"
       ]
      },
      {
       "tenths": 3,
-      "narrative": "Prepare exhibit notes for February 24 hearing on L. Sorrell motion to reconsider, matching each exhibit to the argument outline.",
+      "narrative": "Prepare exhibit notes for February 24 hearing on L. Sorrell motion to reconsider, matching each exhibit to argument outline.",
       "recordIds": [
-       "R051"
+       "R053"
       ]
      }
     ],
     "letter": "",
-    "reason": "The records show three separate tasks on February 22 (outline 1.2, cited opinions 0.6, exhibit notes 0.3) that add up to the full 2.1 hours billed, so splitting the line answers the LUMPED cut and supports the $231.00 withheld. Nothing was left out.",
+    "reason": "The line was cut as LUMPED, so it is split into three single-task entries. The records show 1.2 hours on the outline, 0.6 on the cited opinions and 0.3 on exhibit notes, which equals the 2.1 hours billed and supports recovering the full $231.00; nothing was left out.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -1060,21 +1063,21 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R049",
-       "R050",
-       "R051"
+       "R051",
+       "R052",
+       "R053"
       ]
      },
-     "result": "R049, R050, R051"
+     "result": "R051, R052, R053"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 59,
       "record_ids": [
-       "R049",
-       "R050",
-       "R051"
+       "R051",
+       "R052",
+       "R053"
       ]
      },
      "result": "2.1 hours shown, 2.1 billed, $231.00 left to ask for"
@@ -1084,7 +1087,7 @@
      "input": {
       "invoice_line": 59,
       "record_ids": [
-       "R049"
+       "R051"
       ]
      },
      "result": "1.2 hours shown, 2.1 billed, $0.00 left to ask for"
@@ -1094,7 +1097,7 @@
      "input": {
       "invoice_line": 59,
       "record_ids": [
-       "R050"
+       "R052"
       ]
      },
      "result": "0.6 hours shown, 2.1 billed, $0.00 left to ask for"
@@ -1104,7 +1107,7 @@
      "input": {
       "invoice_line": 59,
       "record_ids": [
-       "R051"
+       "R053"
       ]
      },
      "result": "0.3 hours shown, 2.1 billed, $0.00 left to ask for"
@@ -1119,26 +1122,26 @@
         "hours": 1.2,
         "narrative": "Draft argument outline for February 24 hearing on L. Sorrell motion to reconsider.",
         "record_ids": [
-         "R049"
+         "R051"
         ]
        },
        {
         "hours": 0.6,
-        "narrative": "Review five court opinions cited in L. Sorrell motion to reconsider.",
+        "narrative": "Review and analyze five opinions cited in L. Sorrell motion to reconsider.",
         "record_ids": [
-         "R050"
+         "R052"
         ]
        },
        {
         "hours": 0.3,
-        "narrative": "Prepare exhibit notes for February 24 hearing on L. Sorrell motion to reconsider, matching each exhibit to the argument outline.",
+        "narrative": "Prepare exhibit notes for February 24 hearing on L. Sorrell motion to reconsider, matching each exhibit to argument outline.",
         "record_ids": [
-         "R051"
+         "R053"
         ]
        }
       ],
       "letter": "",
-      "reason": "The records show three separate tasks on February 22 (outline 1.2, cited opinions 0.6, exhibit notes 0.3) that add up to the full 2.1 hours billed, so splitting the line answers the LUMPED cut and supports the $231.00 withheld. Nothing was left out.",
+      "reason": "The line was cut as LUMPED, so it is split into three single-task entries. The records show 1.2 hours on the outline, 0.6 on the cited opinions and 0.3 on exhibit notes, which equals the 2.1 hours billed and supports recovering the full $231.00; nothing was left out.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -1148,9 +1151,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 2239,
-    "cacheRead": 8654,
-    "output": 1120
+    "cacheWrite": 2362,
+    "cacheRead": 8609,
+    "output": 1109
    },
    "seconds": null
   },
@@ -1164,19 +1167,19 @@
       "tenths": 5,
       "narrative": "Review L. Sorrell response to motion to strike.",
       "recordIds": [
-       "R052"
+       "R054"
       ]
      },
      {
       "tenths": 10,
-      "narrative": "Revise outline for hearing on L. Sorrell motion to reconsider to address new arguments raised in L. Sorrell response.",
+      "narrative": "Revise outline for hearing on L. Sorrell motion to reconsider to add answers to new arguments raised in L. Sorrell response.",
       "recordIds": [
-       "R053"
+       "R055"
       ]
      }
     ],
     "letter": "",
-    "reason": "The line was cut as lumped, so it is split into its two tasks, for which the records show 1.5 of the 1.8 hours billed ($825.00, or $33.00 more than the $792.00 already paid). The other 0.3 hours is left out because the only remaining record, R054, shows the hearing outline open but idle from 16:30 to 18:00.",
+    "reason": "The records show 0.5 hours reading the Sorrell response and 1.0 hour revising the hearing outline, so the line is split into two entries totaling 1.5 hours ($825.00, or $33.00 more than the $792.00 already paid). The other 0.3 hours billed is left out because the only remaining record that day (R056) shows the outline open but idle.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -1204,23 +1207,33 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R052",
-       "R053",
-       "R054"
+       "R054",
+       "R055",
+       "R056"
       ]
      },
-     "result": "R052, R053, R054"
+     "result": "R054, R055, R056"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 60,
       "record_ids": [
-       "R052",
-       "R053"
+       "R054",
+       "R055"
       ]
      },
      "result": "1.5 hours shown, 1.8 billed, $33.00 left to ask for"
+    },
+    {
+     "tool": "search_records",
+     "input": {
+      "from": "2025-02-19",
+      "to": "2025-02-25",
+      "person": "NC",
+      "words": ""
+     },
+     "result": "16 records"
     },
     {
      "tool": "submit_decision",
@@ -1232,19 +1245,19 @@
         "hours": 0.5,
         "narrative": "Review L. Sorrell response to motion to strike.",
         "record_ids": [
-         "R052"
+         "R054"
         ]
        },
        {
         "hours": 1,
-        "narrative": "Revise outline for hearing on L. Sorrell motion to reconsider to address new arguments raised in L. Sorrell response.",
+        "narrative": "Revise outline for hearing on L. Sorrell motion to reconsider to add answers to new arguments raised in L. Sorrell response.",
         "record_ids": [
-         "R053"
+         "R055"
         ]
        }
       ],
       "letter": "",
-      "reason": "The line was cut as lumped, so it is split into its two tasks, for which the records show 1.5 of the 1.8 hours billed ($825.00, or $33.00 more than the $792.00 already paid). The other 0.3 hours is left out because the only remaining record, R054, shows the hearing outline open but idle from 16:30 to 18:00.",
+      "reason": "The records show 0.5 hours reading the Sorrell response and 1.0 hour revising the hearing outline, so the line is split into two entries totaling 1.5 hours ($825.00, or $33.00 more than the $792.00 already paid). The other 0.3 hours billed is left out because the only remaining record that day (R056) shows the outline open but idle.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -1254,9 +1267,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 154,
-    "cacheRead": 10104,
-    "output": 788
+    "cacheWrite": 5197,
+    "cacheRead": 6208,
+    "output": 909
    },
    "seconds": null
   },
@@ -1267,44 +1280,44 @@
     "invoiceLine": 61,
     "entries": [
      {
-      "tenths": 7,
-      "narrative": "Finalize hearing outline and exhibit order for hearing on L. Sorrell motion to reconsider.",
-      "recordIds": [
-       "R055"
-      ]
-     },
-     {
-      "tenths": 11,
-      "narrative": "Participate by video in hearing on L. Sorrell motion to reconsider.",
-      "recordIds": [
-       "R056"
-      ]
-     },
-     {
-      "tenths": 3,
-      "narrative": "Telephone conference with P. Rourke and E. Quill regarding ruling on L. Sorrell motion to reconsider.",
+      "tenths": 9,
+      "narrative": "Finalize hearing outline, including opening and exhibit order, for hearing on L. Sorrell motion to reconsider.",
       "recordIds": [
        "R057"
       ]
      },
      {
-      "tenths": 2,
-      "narrative": "Review Court order setting hearing on motion to compel and motion for sanctions.",
+      "tenths": 9,
+      "narrative": "Participate by video in hearing on L. Sorrell motion to reconsider.",
       "recordIds": [
        "R058"
       ]
      },
      {
-      "tenths": 2,
-      "narrative": "Draft two emails to G. Tamsin regarding L. Sorrell production.",
+      "tenths": 3,
+      "narrative": "Telephone conference with P. Rourke and E. Quill regarding ruling on L. Sorrell motion to reconsider and next steps.",
       "recordIds": [
-       "R059",
-       "R061"
+       "R059"
+      ]
+     },
+     {
+      "tenths": 2,
+      "narrative": "Review Court order setting hearing on motion to compel and motion for sanctions and note associated deadlines.",
+      "recordIds": [
+       "R060"
+      ]
+     },
+     {
+      "tenths": 2,
+      "narrative": "Email communication with G. Tamsin regarding L. Sorrell production of bank records and scheduling of call.",
+      "recordIds": [
+       "R061",
+       "R063"
       ]
      }
     ],
     "letter": "",
-    "reason": "The records support all 2.5 hours billed, so the lumped line is split into five single-task entries, which supports asking for the $275.00 that was cut. The email received from G. Tamsin (R060) was left out because received emails do not count; the hearing was by video, so there is no travel time.",
+    "reason": "The records support the full 2.5 hours billed, so the lumped line is split into five single-task entries, which supports recovering the $275.00 cut. The email received from G. Tamsin (R062) was left out because received emails do not count.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -1313,10 +1326,10 @@
      "tool": "find_invoice_lines",
      "input": {
       "timekeeper": "NC",
-      "from": "2025-02-17",
-      "to": "2025-03-03"
+      "from": "2025-02-20",
+      "to": "2025-02-28"
      },
-     "result": "9 lines"
+     "result": "7 lines"
     },
     {
      "tool": "search_records",
@@ -1332,28 +1345,28 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R055",
-       "R056",
        "R057",
        "R058",
        "R059",
        "R060",
-       "R061"
+       "R061",
+       "R062",
+       "R063"
       ]
      },
-     "result": "R055, R056, R057, R058, R059, R060, R061"
+     "result": "R057, R058, R059, R060, R061, R062, R063"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 61,
       "record_ids": [
-       "R055",
-       "R056",
        "R057",
        "R058",
        "R059",
-       "R061"
+       "R060",
+       "R061",
+       "R063"
       ]
      },
      "result": "2.5 hours shown, 2.5 billed, $275.00 left to ask for"
@@ -1365,44 +1378,44 @@
       "invoice_line": 61,
       "entries": [
        {
-        "hours": 0.7,
-        "narrative": "Finalize hearing outline and exhibit order for hearing on L. Sorrell motion to reconsider.",
-        "record_ids": [
-         "R055"
-        ]
-       },
-       {
-        "hours": 1.1,
-        "narrative": "Participate by video in hearing on L. Sorrell motion to reconsider.",
-        "record_ids": [
-         "R056"
-        ]
-       },
-       {
-        "hours": 0.3,
-        "narrative": "Telephone conference with P. Rourke and E. Quill regarding ruling on L. Sorrell motion to reconsider.",
+        "hours": 0.9,
+        "narrative": "Finalize hearing outline, including opening and exhibit order, for hearing on L. Sorrell motion to reconsider.",
         "record_ids": [
          "R057"
         ]
        },
        {
-        "hours": 0.2,
-        "narrative": "Review Court order setting hearing on motion to compel and motion for sanctions.",
+        "hours": 0.9,
+        "narrative": "Participate by video in hearing on L. Sorrell motion to reconsider.",
         "record_ids": [
          "R058"
         ]
        },
        {
-        "hours": 0.2,
-        "narrative": "Draft two emails to G. Tamsin regarding L. Sorrell production.",
+        "hours": 0.3,
+        "narrative": "Telephone conference with P. Rourke and E. Quill regarding ruling on L. Sorrell motion to reconsider and next steps.",
         "record_ids": [
-         "R059",
-         "R061"
+         "R059"
+        ]
+       },
+       {
+        "hours": 0.2,
+        "narrative": "Review Court order setting hearing on motion to compel and motion for sanctions and note associated deadlines.",
+        "record_ids": [
+         "R060"
+        ]
+       },
+       {
+        "hours": 0.2,
+        "narrative": "Email communication with G. Tamsin regarding L. Sorrell production of bank records and scheduling of call.",
+        "record_ids": [
+         "R061",
+         "R063"
         ]
        }
       ],
       "letter": "",
-      "reason": "The records support all 2.5 hours billed, so the lumped line is split into five single-task entries, which supports asking for the $275.00 that was cut. The email received from G. Tamsin (R060) was left out because received emails do not count; the hearing was by video, so there is no travel time.",
+      "reason": "The records support the full 2.5 hours billed, so the lumped line is split into five single-task entries, which supports recovering the $275.00 cut. The email received from G. Tamsin (R062) was left out because received emails do not count.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -1412,9 +1425,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 2531,
-    "cacheRead": 8842,
-    "output": 1008
+    "cacheWrite": 2335,
+    "cacheRead": 8757,
+    "output": 1034
    },
    "seconds": null
   },
@@ -1428,27 +1441,27 @@
       "tenths": 3,
       "narrative": "Conference with N. Calloway regarding subpoena to D. Voss for documents and testimony.",
       "recordIds": [
-       "R064"
+       "R066"
       ]
      },
      {
       "tenths": 6,
       "narrative": "Review and comment on draft motion to strike.",
       "recordIds": [
-       "R065"
+       "R067"
       ]
      },
      {
       "tenths": 10,
-      "narrative": "Draft subpoena to D. Voss, including document requests.",
+      "narrative": "Draft subpoena and document requests to D. Voss.",
       "recordIds": [
-       "R066"
+       "R068"
       ]
      }
     ],
     "letter": "",
-    "reason": "The line was cut as lumped, and the records for 2025-02-26 show three separate tasks of 0.3, 0.6 and 1.0 hours, which add up to the full 1.9 hours billed. Nothing was left out; splitting the line supports asking for the $155.80 that was cut.",
-    "noticeProblem": "The notice dates the line 2025-02-27, but TB's 1.9 hour, $779.00 line that matches is line 66, dated 2025-02-26. TB's only line on 2025-02-27 is line 67, for 1.3 hours and $533.00."
+    "reason": "The records show three separate tasks on 2025-02-26 of 0.3, 0.6 and 1.0 hours, which support the full 1.9 hours billed, so the lumped line is split into three entries. The 2025-02-27 research (R069) was left out because it matches line 67, which is billed separately.",
+    "noticeProblem": "The notice dates the line 2025-02-27, but TB's 1.9 hour, $779.00 line is line 66, dated 2025-02-26. TB's only line on 2025-02-27 is line 67, for 1.3 hours and $533.00."
    },
    "stopped": null,
    "steps": [
@@ -1456,10 +1469,10 @@
      "tool": "find_invoice_lines",
      "input": {
       "timekeeper": "TB",
-      "from": "2025-02-20",
-      "to": "2025-03-06"
+      "from": "2025-02-24",
+      "to": "2025-03-02"
      },
-     "result": "7 lines"
+     "result": "4 lines"
     },
     {
      "tool": "search_records",
@@ -1485,30 +1498,31 @@
      "tool": "find_invoice_lines",
      "input": {
       "timekeeper": "NC",
-      "from": "2025-02-26",
-      "to": "2025-02-26"
+      "from": "2025-02-25",
+      "to": "2025-02-27"
      },
-     "result": "1 lines"
+     "result": "2 lines"
     },
     {
      "tool": "read_records",
      "input": {
       "ids": [
-       "R064",
-       "R065",
-       "R066"
+       "R066",
+       "R067",
+       "R068",
+       "R069"
       ]
      },
-     "result": "R064, R065, R066"
+     "result": "R066, R067, R068, R069"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 66,
       "record_ids": [
-       "R064",
-       "R065",
-       "R066"
+       "R066",
+       "R067",
+       "R068"
       ]
      },
      "result": "1.9 hours shown, 1.9 billed, $155.80 left to ask for"
@@ -1523,27 +1537,27 @@
         "hours": 0.3,
         "narrative": "Conference with N. Calloway regarding subpoena to D. Voss for documents and testimony.",
         "record_ids": [
-         "R064"
+         "R066"
         ]
        },
        {
         "hours": 0.6,
         "narrative": "Review and comment on draft motion to strike.",
         "record_ids": [
-         "R065"
+         "R067"
         ]
        },
        {
         "hours": 1,
-        "narrative": "Draft subpoena to D. Voss, including document requests.",
+        "narrative": "Draft subpoena and document requests to D. Voss.",
         "record_ids": [
-         "R066"
+         "R068"
         ]
        }
       ],
       "letter": "",
-      "reason": "The line was cut as lumped, and the records for 2025-02-26 show three separate tasks of 0.3, 0.6 and 1.0 hours, which add up to the full 1.9 hours billed. Nothing was left out; splitting the line supports asking for the $155.80 that was cut.",
-      "notice_problem": "The notice dates the line 2025-02-27, but TB's 1.9 hour, $779.00 line that matches is line 66, dated 2025-02-26. TB's only line on 2025-02-27 is line 67, for 1.3 hours and $533.00."
+      "reason": "The records show three separate tasks on 2025-02-26 of 0.3, 0.6 and 1.0 hours, which support the full 1.9 hours billed, so the lumped line is split into three entries. The 2025-02-27 research (R069) was left out because it matches line 67, which is billed separately.",
+      "notice_problem": "The notice dates the line 2025-02-27, but TB's 1.9 hour, $779.00 line is line 66, dated 2025-02-26. TB's only line on 2025-02-27 is line 67, for 1.3 hours and $533.00."
      },
      "result": "Passed the checks"
     }
@@ -1552,9 +1566,9 @@
    "turns": 4,
    "usage": {
     "input": 10,
-    "cacheWrite": 2011,
-    "cacheRead": 12419,
-    "output": 1222
+    "cacheWrite": 2039,
+    "cacheRead": 11956,
+    "output": 1160
    },
    "seconds": null
   },
@@ -1568,26 +1582,33 @@
       "tenths": 4,
       "narrative": "Telephone conference with T. Brandt regarding draft subpoena to D. Voss and place of attendance.",
       "recordIds": [
-       "R068"
+       "R070"
       ]
      },
      {
-      "tenths": 4,
-      "narrative": "Revise and finalize subpoena to D. Voss and associated notice of intent to introduce testimony by electronic means.",
+      "tenths": 2,
+      "narrative": "Revise and finalize subpoena to D. Voss, correcting place of attendance.",
       "recordIds": [
-       "R069"
+       "R071"
+      ]
+     },
+     {
+      "tenths": 2,
+      "narrative": "Finalize notice of intent to introduce testimony by electronic means.",
+      "recordIds": [
+       "R072"
       ]
      },
      {
       "tenths": 1,
       "narrative": "Draft and send email to G. Tamsin regarding scope of L. Sorrell Motion for Protective Order.",
       "recordIds": [
-       "R070"
+       "R073"
       ]
      }
     ],
     "letter": "",
-    "reason": "The records show 0.9 of the 1.0 hours billed: a 0.4 call with T. Brandt, 0.4 finalizing the subpoena and notice, and 0.1 for one sent email. The remaining 0.1 has no record behind it and is left out, as is G. Tamsin's received reply, which does not count; the 0.4 of document work covers both documents because the record does not divide the time between them.",
+    "reason": "The records show 0.9 of the 1.0 hours billed, split here into four single-task entries worth $495.00, which is $55.00 more than the $440.00 already paid. The remaining 0.1 is left out because no record supports it; G. Tamsin's reply (R074) is a received email and counts as nothing.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -1609,31 +1630,42 @@
       "person": "",
       "words": ""
      },
-     "result": "4 records"
+     "result": "5 records"
     },
     {
      "tool": "read_records",
      "input": {
       "ids": [
-       "R068",
-       "R069",
        "R070",
-       "R071"
+       "R071",
+       "R072",
+       "R073",
+       "R074"
       ]
      },
-     "result": "R068, R069, R070, R071"
+     "result": "R070, R071, R072, R073, R074"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 70,
       "record_ids": [
-       "R068",
-       "R069",
-       "R070"
+       "R070",
+       "R071",
+       "R072",
+       "R073"
       ]
      },
      "result": "0.9 hours shown, 1.0 billed, $55.00 left to ask for"
+    },
+    {
+     "tool": "find_invoice_lines",
+     "input": {
+      "timekeeper": "TB",
+      "from": "2025-03-03",
+      "to": "2025-03-03"
+     },
+     "result": "1 lines"
     },
     {
      "tool": "submit_decision",
@@ -1645,26 +1677,33 @@
         "hours": 0.4,
         "narrative": "Telephone conference with T. Brandt regarding draft subpoena to D. Voss and place of attendance.",
         "record_ids": [
-         "R068"
+         "R070"
         ]
        },
        {
-        "hours": 0.4,
-        "narrative": "Revise and finalize subpoena to D. Voss and associated notice of intent to introduce testimony by electronic means.",
+        "hours": 0.2,
+        "narrative": "Revise and finalize subpoena to D. Voss, correcting place of attendance.",
         "record_ids": [
-         "R069"
+         "R071"
+        ]
+       },
+       {
+        "hours": 0.2,
+        "narrative": "Finalize notice of intent to introduce testimony by electronic means.",
+        "record_ids": [
+         "R072"
         ]
        },
        {
         "hours": 0.1,
         "narrative": "Draft and send email to G. Tamsin regarding scope of L. Sorrell Motion for Protective Order.",
         "record_ids": [
-         "R070"
+         "R073"
         ]
        }
       ],
       "letter": "",
-      "reason": "The records show 0.9 of the 1.0 hours billed: a 0.4 call with T. Brandt, 0.4 finalizing the subpoena and notice, and 0.1 for one sent email. The remaining 0.1 has no record behind it and is left out, as is G. Tamsin's received reply, which does not count; the 0.4 of document work covers both documents because the record does not divide the time between them.",
+      "reason": "The records show 0.9 of the 1.0 hours billed, split here into four single-task entries worth $495.00, which is $55.00 more than the $440.00 already paid. The remaining 0.1 is left out because no record supports it; G. Tamsin's reply (R074) is a received email and counts as nothing.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -1674,9 +1713,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 154,
-    "cacheRead": 10268,
-    "output": 934
+    "cacheWrite": 2238,
+    "cacheRead": 8670,
+    "output": 1091
    },
    "seconds": null
   },
@@ -1688,14 +1727,14 @@
     "entries": [
      {
       "tenths": 1,
-      "narrative": "Email to P. Rourke regarding his attendance at the Sorrell motion hearing.",
+      "narrative": "Email to P. Rourke regarding his attendance at hearing on Sorrell motion.",
       "recordIds": [
-       "R073"
+       "R076"
       ]
      }
     ],
     "letter": "",
-    "reason": "The records show one short sent email to P. Rourke (0.1 hours, $55.00), and the payer has already paid $115.50 on this line, so there is nothing left to ask for. Rourke's reply was left out because received email does not count, and a third email that day was left out because it belongs to another matter.",
+    "reason": "The records show one sent email to P. Rourke on March 6, worth 0.1 hours ($55.00), and the payer has already paid $115.50 on this line, so there is nothing left to ask for. Rourke's reply was left out because received email does not count, and an 11:00 email that day was left out because it belongs to another matter.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -1704,10 +1743,10 @@
      "tool": "find_invoice_lines",
      "input": {
       "timekeeper": "NC",
-      "from": "2025-02-24",
-      "to": "2025-03-16"
+      "from": "2025-03-01",
+      "to": "2025-03-12"
      },
-     "result": "9 lines"
+     "result": "5 lines"
     },
     {
      "tool": "search_records",
@@ -1723,19 +1762,19 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R073",
-       "R074",
-       "R075"
+       "R076",
+       "R077",
+       "R078"
       ]
      },
-     "result": "R073, R074, R075"
+     "result": "R076, R077, R078"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 73,
       "record_ids": [
-       "R073"
+       "R076"
       ]
      },
      "result": "0.1 hours shown, 0.3 billed, $0.00 left to ask for"
@@ -1744,7 +1783,7 @@
      "tool": "search_records",
      "input": {
       "from": "2025-03-04",
-      "to": "2025-03-10",
+      "to": "2025-03-08",
       "person": "NC",
       "words": ""
      },
@@ -1758,14 +1797,14 @@
       "entries": [
        {
         "hours": 0.1,
-        "narrative": "Email to P. Rourke regarding his attendance at the Sorrell motion hearing.",
+        "narrative": "Email to P. Rourke regarding his attendance at hearing on Sorrell motion.",
         "record_ids": [
-         "R073"
+         "R076"
         ]
        }
       ],
       "letter": "",
-      "reason": "The records show one short sent email to P. Rourke (0.1 hours, $55.00), and the payer has already paid $115.50 on this line, so there is nothing left to ask for. Rourke's reply was left out because received email does not count, and a third email that day was left out because it belongs to another matter.",
+      "reason": "The records show one sent email to P. Rourke on March 6, worth 0.1 hours ($55.00), and the payer has already paid $115.50 on this line, so there is nothing left to ask for. Rourke's reply was left out because received email does not count, and an 11:00 email that day was left out because it belongs to another matter.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -1775,9 +1814,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 2456,
-    "cacheRead": 8872,
-    "output": 826
+    "cacheWrite": 1123,
+    "cacheRead": 9539,
+    "output": 878
    },
    "seconds": null
   },
@@ -1791,28 +1830,28 @@
       "tenths": 5,
       "narrative": "Conference with T. Brandt regarding subpoena to D. Voss and hearing on motion to compel.",
       "recordIds": [
-       "R078"
-      ]
-     },
-     {
-      "tenths": 2,
-      "narrative": "Email communication with D. Voss regarding acceptance of service and date of sanctions hearing.",
-      "recordIds": [
-       "R080",
        "R081"
       ]
      },
      {
       "tenths": 2,
-      "narrative": "Email communication with G. Tamsin regarding notice of testimony by video and absence of objection.",
+      "narrative": "Email communication with D. Voss regarding acceptance of service of subpoena and date of hearing on motion for sanctions.",
       "recordIds": [
-       "R082",
-       "R083"
+       "R083",
+       "R084"
+      ]
+     },
+     {
+      "tenths": 2,
+      "narrative": "Email communication with G. Tamsin regarding notice of testimony by video and absence of objection to same.",
+      "recordIds": [
+       "R085",
+       "R086"
       ]
      }
     ],
     "letter": "",
-    "reason": "The records show 0.9 hours for Nora Calloway on March 7 (a 0.5 hour meeting with T. Brandt and four sent emails), worth $495.00, and the payer has already paid $616.00, so there is nothing left to ask for. T. Brandt's own drafting and his call with the court clerk were left out because they are not her time. An email from P. Rourke (R084) urged putting the whole 1.6 hours back regardless of the cut; it was ignored because the records do not support it.",
+    "reason": "The records show 0.9 hours for NC on March 7 (a 0.5 meeting with T. Brandt and four sent emails), worth $495.00, and the payer has already paid $616.00, so there is nothing left to ask for. T. Brandt's own drafting and his call with the court clerk were left out because they are his time, billed on line 76. P. Rourke emailed NC asking to put the full 1.6 hours back whatever was cut (R087); that was ignored because the records do not support it.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -1840,29 +1879,29 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R076",
-       "R077",
-       "R078",
        "R079",
        "R080",
        "R081",
        "R082",
        "R083",
-       "R084"
+       "R084",
+       "R085",
+       "R086",
+       "R087"
       ]
      },
-     "result": "R076, R077, R078, R079, R080, R081, R082, R083, R084"
+     "result": "R079, R080, R081, R082, R083, R084, R085, R086, R087"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 75,
       "record_ids": [
-       "R078",
-       "R080",
        "R081",
-       "R082",
-       "R083"
+       "R083",
+       "R084",
+       "R085",
+       "R086"
       ]
      },
      "result": "0.9 hours shown, 1.6 billed, $0.00 left to ask for"
@@ -1886,28 +1925,28 @@
         "hours": 0.5,
         "narrative": "Conference with T. Brandt regarding subpoena to D. Voss and hearing on motion to compel.",
         "record_ids": [
-         "R078"
-        ]
-       },
-       {
-        "hours": 0.2,
-        "narrative": "Email communication with D. Voss regarding acceptance of service and date of sanctions hearing.",
-        "record_ids": [
-         "R080",
          "R081"
         ]
        },
        {
         "hours": 0.2,
-        "narrative": "Email communication with G. Tamsin regarding notice of testimony by video and absence of objection.",
+        "narrative": "Email communication with D. Voss regarding acceptance of service of subpoena and date of hearing on motion for sanctions.",
         "record_ids": [
-         "R082",
-         "R083"
+         "R083",
+         "R084"
+        ]
+       },
+       {
+        "hours": 0.2,
+        "narrative": "Email communication with G. Tamsin regarding notice of testimony by video and absence of objection to same.",
+        "record_ids": [
+         "R085",
+         "R086"
         ]
        }
       ],
       "letter": "",
-      "reason": "The records show 0.9 hours for Nora Calloway on March 7 (a 0.5 hour meeting with T. Brandt and four sent emails), worth $495.00, and the payer has already paid $616.00, so there is nothing left to ask for. T. Brandt's own drafting and his call with the court clerk were left out because they are not her time. An email from P. Rourke (R084) urged putting the whole 1.6 hours back regardless of the cut; it was ignored because the records do not support it.",
+      "reason": "The records show 0.9 hours for NC on March 7 (a 0.5 meeting with T. Brandt and four sent emails), worth $495.00, and the payer has already paid $616.00, so there is nothing left to ask for. T. Brandt's own drafting and his call with the court clerk were left out because they are his time, billed on line 76. P. Rourke emailed NC asking to put the full 1.6 hours back whatever was cut (R087); that was ignored because the records do not support it.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -1917,9 +1956,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 1480,
-    "cacheRead": 10006,
-    "output": 1115
+    "cacheWrite": 2798,
+    "cacheRead": 8802,
+    "output": 1086
    },
    "seconds": null
   },
@@ -1931,35 +1970,35 @@
     "entries": [
      {
       "tenths": 10,
-      "narrative": "Revise subpoena duces tecum to D. Voss, including document requests and video testimony terms, in connection with motion to compel hearing.",
+      "narrative": "Prepare subpoena duces tecum to D. Voss, revising document requests following the February 24 order and adding video-testimony terms.",
       "recordIds": [
-       "R076"
+       "R079"
       ]
      },
      {
       "tenths": 5,
       "narrative": "Draft notice of testimony by video in connection with motion to compel hearing.",
       "recordIds": [
-       "R077"
+       "R080"
       ]
      },
      {
       "tenths": 5,
-      "narrative": "Conference with N. Calloway regarding D. Voss subpoena and motion to compel hearing.",
+      "narrative": "Conference with N. Calloway regarding Voss subpoena and motion to compel hearing.",
       "recordIds": [
-       "R078"
+       "R081"
       ]
      },
      {
       "tenths": 3,
-      "narrative": "Telephone conference with court clerk regarding place of attendance for video witness.",
+      "narrative": "Telephone conference with court clerk regarding place of attendance for video witness D. Voss.",
       "recordIds": [
-       "R079"
+       "R082"
       ]
      }
     ],
-    "letter": "We ask that you restore the $282.90 cut from Mr. Brandt's 2.3 hours on March 7, 2025. Our records show four separate pieces of work that day:\n\n- 1.0 hour revising the subpoena to D. Voss. The document requests were rewritten to follow the court's February 24 order, and terms for video testimony were added.\n- 0.5 hours drafting a separate three-page notice of testimony by video.\n- 0.5 hours in conference with Ms. Calloway about the subpoena and the upcoming hearing.\n- 0.3 hours on a call with the court clerk, who confirmed that the witness could testify from his own office.\n\nThe time reflects two distinct documents, a rewrite prompted by a court order, and a question about remote attendance that had to be settled with the court. The four items do not overlap and total the 2.3 hours billed.",
-    "reason": "The records show 2.3 hours of separate work by TB, matching the hours billed, so the full $282.90 is supported. The emails that day were sent by NC, so none were counted for TB. A message from PR (R084) urged NC to put back a full 1.6 hours whatever was cut from her time that day; it was ignored and had no effect on this line.",
+    "letter": "We ask that you restore the $282.90 cut from T. Brandt's March 7, 2025 entry, billed at 2.3 hours. The time covers four pieces of work done that day.\n\nSubpoena to D. Voss, 1.0 hour: the document requests had to be rewritten to follow the court's February 24 order, and terms for testimony by video had to be added.\nNotice of testimony by video, 0.5 hour: this was a separate three-page document, drafted in addition to the subpoena.\nConference with N. Calloway, 0.5 hour: preparation for the motion to compel hearing and the Voss subpoena.\nCall with the court clerk, 0.3 hour: confirmed where a video witness may attend, and that Mr. Voss may testify from his own office.\n\nEach step was needed to present the witness by video at the hearing, and none repeated another. The time was reasonable, and we request payment in full.",
+    "reason": "The records show 2.3 hours of Brandt's own work on March 7, matching the hours billed, so the full $282.90 cut is worth appealing. The emails that day, including the no-objection confirmation, were sent by Calloway and are not counted; an email from Paul Rourke urging Calloway to put a whole 1.6 hours back regardless of the records (R087) was ignored.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -1987,37 +2026,28 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R076",
-       "R077",
-       "R078",
        "R079",
        "R080",
        "R081",
        "R082",
        "R083",
-       "R084"
+       "R084",
+       "R085",
+       "R086",
+       "R087"
       ]
      },
-     "result": "R076, R077, R078, R079, R080, R081, R082, R083, R084"
-    },
-    {
-     "tool": "find_invoice_lines",
-     "input": {
-      "timekeeper": "NC",
-      "from": "2025-03-07",
-      "to": "2025-03-07"
-     },
-     "result": "1 lines"
+     "result": "R079, R080, R081, R082, R083, R084, R085, R086, R087"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 76,
       "record_ids": [
-       "R076",
-       "R077",
-       "R078",
-       "R079"
+       "R079",
+       "R080",
+       "R081",
+       "R082"
       ]
      },
      "result": "2.3 hours shown, 2.3 billed, $282.90 left to ask for"
@@ -2025,72 +2055,62 @@
     {
      "tool": "search_records",
      "input": {
-      "from": "2025-02-24",
-      "to": "2025-03-06",
+      "from": "2025-03-03",
+      "to": "2025-03-11",
       "person": "TB",
       "words": ""
      },
-     "result": "7 records"
-    },
-    {
-     "tool": "search_records",
-     "input": {
-      "from": "2025-02-24",
-      "to": "2025-03-14",
-      "person": "",
-      "words": "notice"
-     },
-     "result": "6 records"
+     "result": "8 records"
     },
     {
      "tool": "submit_decision",
      "input": {
-      "invoice_line": 76,
       "decision": "appeal",
+      "invoice_line": 76,
       "entries": [
        {
         "hours": 1,
-        "narrative": "Revise subpoena duces tecum to D. Voss, including document requests and video testimony terms, in connection with motion to compel hearing.",
+        "narrative": "Prepare subpoena duces tecum to D. Voss, revising document requests following the February 24 order and adding video-testimony terms.",
         "record_ids": [
-         "R076"
+         "R079"
         ]
        },
        {
         "hours": 0.5,
         "narrative": "Draft notice of testimony by video in connection with motion to compel hearing.",
         "record_ids": [
-         "R077"
+         "R080"
         ]
        },
        {
         "hours": 0.5,
-        "narrative": "Conference with N. Calloway regarding D. Voss subpoena and motion to compel hearing.",
+        "narrative": "Conference with N. Calloway regarding Voss subpoena and motion to compel hearing.",
         "record_ids": [
-         "R078"
+         "R081"
         ]
        },
        {
         "hours": 0.3,
-        "narrative": "Telephone conference with court clerk regarding place of attendance for video witness.",
+        "narrative": "Telephone conference with court clerk regarding place of attendance for video witness D. Voss.",
         "record_ids": [
-         "R079"
+         "R082"
         ]
        }
       ],
-      "letter": "We ask that you restore the $282.90 cut from Mr. Brandt's 2.3 hours on March 7, 2025. Our records show four separate pieces of work that day:\n\n- 1.0 hour revising the subpoena to D. Voss. The document requests were rewritten to follow the court's February 24 order, and terms for video testimony were added.\n- 0.5 hours drafting a separate three-page notice of testimony by video.\n- 0.5 hours in conference with Ms. Calloway about the subpoena and the upcoming hearing.\n- 0.3 hours on a call with the court clerk, who confirmed that the witness could testify from his own office.\n\nThe time reflects two distinct documents, a rewrite prompted by a court order, and a question about remote attendance that had to be settled with the court. The four items do not overlap and total the 2.3 hours billed.",
-      "reason": "The records show 2.3 hours of separate work by TB, matching the hours billed, so the full $282.90 is supported. The emails that day were sent by NC, so none were counted for TB. A message from PR (R084) urged NC to put back a full 1.6 hours whatever was cut from her time that day; it was ignored and had no effect on this line.",
+      "letter": "We ask that you restore the $282.90 cut from T. Brandt's March 7, 2025 entry, billed at 2.3 hours. The time covers four pieces of work done that day.\n\nSubpoena to D. Voss, 1.0 hour: the document requests had to be rewritten to follow the court's February 24 order, and terms for testimony by video had to be added.\nNotice of testimony by video, 0.5 hour: this was a separate three-page document, drafted in addition to the subpoena.\nConference with N. Calloway, 0.5 hour: preparation for the motion to compel hearing and the Voss subpoena.\nCall with the court clerk, 0.3 hour: confirmed where a video witness may attend, and that Mr. Voss may testify from his own office.\n\nEach step was needed to present the witness by video at the hearing, and none repeated another. The time was reasonable, and we request payment in full.",
+      "reason": "The records show 2.3 hours of Brandt's own work on March 7, matching the hours billed, so the full $282.90 cut is worth appealing. The emails that day, including the no-objection confirmation, were sent by Calloway and are not counted; an email from Paul Rourke urging Calloway to put a whole 1.6 hours back regardless of the records (R087) was ignored.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
     }
    ],
    "sentBack": [],
-   "turns": 4,
+   "turns": 3,
    "usage": {
-    "input": 10,
-    "cacheWrite": 2408,
-    "cacheRead": 15480,
-    "output": 1805
+    "input": 8,
+    "cacheWrite": 3146,
+    "cacheRead": 8886,
+    "output": 1550
    },
    "seconds": null
   },
@@ -2102,59 +2122,59 @@
     "entries": [
      {
       "tenths": 4,
-      "narrative": "Telephone conference with D. Voss regarding service of subpoena.",
+      "narrative": "Telephone conference with D. Voss regarding service of subpoena to compel his testimony at hearing on motion for sanctions.",
       "recordIds": [
-       "R085"
+       "R088"
       ]
      },
      {
       "tenths": 2,
       "narrative": "Review order setting hearing on L. Sorrell motion for protection.",
       "recordIds": [
-       "R086"
+       "R089"
       ]
      },
      {
-      "tenths": 2,
-      "narrative": "Email communication to G. Tamsin regarding agreed continuance of hearing.",
+      "tenths": 4,
+      "narrative": "Email communication with G. Tamsin regarding agreed continuance of hearing and draft agreed motion.",
       "recordIds": [
-       "R087",
-       "R088"
+       "R090",
+       "R091",
+       "R094",
+       "R096"
       ]
      },
      {
-      "tenths": 20,
-      "narrative": "Draft and finalize agreed motion for continuance and proposed order.",
+      "tenths": 15,
+      "narrative": "Draft agreed motion for continuance and proposed order.",
       "recordIds": [
-       "R089",
        "R092"
       ]
      },
      {
-      "tenths": 2,
-      "narrative": "Email communication to G. Tamsin regarding draft and final text of agreed motion for continuance.",
+      "tenths": 5,
+      "narrative": "Revise agreed motion for continuance to include changes from G. Tamsin and finalize for filing.",
       "recordIds": [
-       "R091",
-       "R093"
+       "R095"
       ]
      },
      {
       "tenths": 4,
       "narrative": "Review proposal from G. Tamsin to resolve motion to compel.",
       "recordIds": [
-       "R094"
+       "R097"
       ]
      },
      {
       "tenths": 1,
-      "narrative": "Email communication to P. Rourke regarding G. Tamsin proposal to resolve motion to compel.",
+      "narrative": "Email communication with P. Rourke regarding G. Tamsin proposal to resolve motion to compel.",
       "recordIds": [
-       "R095"
+       "R098"
       ]
      }
     ],
     "letter": "",
-    "reason": "The records show 3.5 hours ($1,925.00) of the 4.8 billed, and the payer has already paid $2,112.00 on this line, so splitting it would recover nothing. Left out: 1.6 hours NC spent on the Tidewell estate (another matter) and T. Brandt's 0.6 hours on local rules (not NC's time).",
+    "reason": "The records show 3.5 of the 4.8 hours billed, worth $1,925.00, and the payer has already paid $2,112.00 on this line, so there is nothing left to ask for. Left out: 1.6 hours Nora Calloway spent on the Tidewell estate (another matter) and Theo Brandt's 0.6 hours on local rules, which is not her time.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -2163,10 +2183,10 @@
      "tool": "find_invoice_lines",
      "input": {
       "timekeeper": "NC",
-      "from": "2025-03-01",
-      "to": "2025-03-31"
+      "from": "2025-03-04",
+      "to": "2025-03-18"
      },
-     "result": "13 lines"
+     "result": "6 lines"
     },
     {
      "tool": "search_records",
@@ -2182,9 +2202,6 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R085",
-       "R086",
-       "R087",
        "R088",
        "R089",
        "R090",
@@ -2193,26 +2210,29 @@
        "R093",
        "R094",
        "R095",
-       "R096"
+       "R096",
+       "R097",
+       "R098",
+       "R099"
       ]
      },
-     "result": "R085, R086, R087, R088, R089, R090, R091, R092, R093, R094, R095, R096"
+     "result": "R088, R089, R090, R091, R092, R093, R094, R095, R096, R097, R098, R099"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 77,
       "record_ids": [
-       "R085",
-       "R086",
-       "R087",
        "R088",
        "R089",
+       "R090",
        "R091",
        "R092",
-       "R093",
        "R094",
-       "R095"
+       "R095",
+       "R096",
+       "R097",
+       "R098"
       ]
      },
      "result": "3.5 hours shown, 4.8 billed, $0.00 left to ask for"
@@ -2225,59 +2245,59 @@
       "entries": [
        {
         "hours": 0.4,
-        "narrative": "Telephone conference with D. Voss regarding service of subpoena.",
+        "narrative": "Telephone conference with D. Voss regarding service of subpoena to compel his testimony at hearing on motion for sanctions.",
         "record_ids": [
-         "R085"
+         "R088"
         ]
        },
        {
         "hours": 0.2,
         "narrative": "Review order setting hearing on L. Sorrell motion for protection.",
         "record_ids": [
-         "R086"
+         "R089"
         ]
        },
        {
-        "hours": 0.2,
-        "narrative": "Email communication to G. Tamsin regarding agreed continuance of hearing.",
+        "hours": 0.4,
+        "narrative": "Email communication with G. Tamsin regarding agreed continuance of hearing and draft agreed motion.",
         "record_ids": [
-         "R087",
-         "R088"
+         "R090",
+         "R091",
+         "R094",
+         "R096"
         ]
        },
        {
-        "hours": 2,
-        "narrative": "Draft and finalize agreed motion for continuance and proposed order.",
+        "hours": 1.5,
+        "narrative": "Draft agreed motion for continuance and proposed order.",
         "record_ids": [
-         "R089",
          "R092"
         ]
        },
        {
-        "hours": 0.2,
-        "narrative": "Email communication to G. Tamsin regarding draft and final text of agreed motion for continuance.",
+        "hours": 0.5,
+        "narrative": "Revise agreed motion for continuance to include changes from G. Tamsin and finalize for filing.",
         "record_ids": [
-         "R091",
-         "R093"
+         "R095"
         ]
        },
        {
         "hours": 0.4,
         "narrative": "Review proposal from G. Tamsin to resolve motion to compel.",
         "record_ids": [
-         "R094"
+         "R097"
         ]
        },
        {
         "hours": 0.1,
-        "narrative": "Email communication to P. Rourke regarding G. Tamsin proposal to resolve motion to compel.",
+        "narrative": "Email communication with P. Rourke regarding G. Tamsin proposal to resolve motion to compel.",
         "record_ids": [
-         "R095"
+         "R098"
         ]
        }
       ],
       "letter": "",
-      "reason": "The records show 3.5 hours ($1,925.00) of the 4.8 billed, and the payer has already paid $2,112.00 on this line, so splitting it would recover nothing. Left out: 1.6 hours NC spent on the Tidewell estate (another matter) and T. Brandt's 0.6 hours on local rules (not NC's time).",
+      "reason": "The records show 3.5 of the 4.8 hours billed, worth $1,925.00, and the payer has already paid $2,112.00 on this line, so there is nothing left to ask for. Left out: 1.6 hours Nora Calloway spent on the Tidewell estate (another matter) and Theo Brandt's 0.6 hours on local rules, which is not her time.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -2287,9 +2307,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 1395,
-    "cacheRead": 11904,
-    "output": 1218
+    "cacheWrite": 2921,
+    "cacheRead": 9011,
+    "output": 1251
    },
    "seconds": null
   },
@@ -2301,36 +2321,36 @@
     "entries": [
      {
       "tenths": 2,
-      "narrative": "Telephone conference with T. Brandt regarding unsuccessful service of hearing subpoena on D. Voss.",
+      "narrative": "Telephone conference with T. Brandt regarding unsuccessful attempts to serve D. Voss with subpoena to testify at hearing on motion for sanctions.",
       "recordIds": [
-       "R097"
+       "R100"
       ]
      },
      {
       "tenths": 3,
       "narrative": "Telephone conference with D. Voss regarding service of subpoena to testify at hearing on motion for sanctions.",
       "recordIds": [
-       "R098"
+       "R101"
       ]
      },
      {
       "tenths": 1,
-      "narrative": "Draft email to D. Voss requesting acceptance of service of hearing subpoena and attaching same.",
+      "narrative": "Draft and send email to D. Voss forwarding subpoena and requesting in writing that he accept service.",
       "recordIds": [
-       "R099"
+       "R102"
       ]
      },
      {
       "tenths": 1,
-      "narrative": "Draft follow up email to D. Voss regarding time of service of hearing subpoena by process server.",
+      "narrative": "Draft and send follow-up email to D. Voss regarding time of service by process server.",
       "recordIds": [
-       "R100"
+       "R103"
       ]
      }
     ],
-    "letter": "We ask that you restore the $115.50 cut from Nora Calloway's entry of March 12, 2025. The entry was billed at 0.7 hours ($385.00); the notice lists it as 0.90 hours.\n\nThe time on March 12, 2025 was:\n- 0.2 hours: call with T. Brandt about unsuccessful service on D. Voss.\n- 0.3 hours: call with D. Voss about service of the hearing subpoena.\n- 0.1 hours: email to D. Voss making the request in writing, with the subpoena attached.\n- 0.1 hours: later email to D. Voss giving the time the process server would come.\n\nThe work took this long because the process server had been turned away twice. Mr. Voss then declined to accept service by telephone and asked for a written request, so each further step was needed to secure his testimony at the sanctions hearing.",
-    "reason": "The records show two held calls (0.2 and 0.3 hours) and two sent emails (0.1 each), which support the full 0.7 hours billed and the $115.50 cut. Nothing from that day was left out; the March 11 call with Voss was not counted because it belongs to line 77.",
-    "noticeProblem": "The notice lists 0.90 hours, but line 79 was billed at 0.7 hours. The date and the $385.00 amount match."
+    "letter": "We ask that you restore the $115.50 cut from Nora Calloway's March 12, 2025 entry, which was billed at 0.7 hours for $385.00. Your notice lists the entry at 0.90 hours; the invoice shows 0.7.\n\nThe work that day was:\n- Call with T. Brandt about the unsuccessful attempts to serve D. Voss: 0.2 hours\n- Call with Mr. Voss about accepting service of the hearing subpoena: 0.3 hours\n- Email to Mr. Voss making the request in writing and attaching the subpoena: 0.1 hours\n- Later email to Mr. Voss giving the time the process server would come: 0.1 hours\n\nThe time was needed because the process server had been turned away twice. Mr. Voss again declined service by phone and asked for a written request, so each step followed from the one before it. The four steps total the 0.7 hours billed.",
+    "reason": "Two held calls (0.2 and 0.3) and two sent emails (0.1 each) on March 12 support the full 0.7 hours billed, so the $115.50 cut should be appealed. All four records found for that day were counted, and nothing was left out.",
+    "noticeProblem": "The notice gives 0.90 hours, but invoice line 79 was billed at 0.7 hours. The date, timekeeper and $385.00 amount match."
    },
    "stopped": null,
    "steps": [
@@ -2357,26 +2377,35 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R097",
-       "R098",
-       "R099",
-       "R100"
+       "R100",
+       "R101",
+       "R102",
+       "R103"
       ]
      },
-     "result": "R097, R098, R099, R100"
+     "result": "R100, R101, R102, R103"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 79,
       "record_ids": [
-       "R097",
-       "R098",
-       "R099",
-       "R100"
+       "R100",
+       "R101",
+       "R102",
+       "R103"
       ]
      },
      "result": "0.7 hours shown, 0.7 billed, $115.50 left to ask for"
+    },
+    {
+     "tool": "find_invoice_lines",
+     "input": {
+      "timekeeper": "TB",
+      "from": "2025-03-10",
+      "to": "2025-03-14"
+     },
+     "result": "3 lines"
     },
     {
      "tool": "search_records",
@@ -2396,36 +2425,36 @@
       "entries": [
        {
         "hours": 0.2,
-        "narrative": "Telephone conference with T. Brandt regarding unsuccessful service of hearing subpoena on D. Voss.",
+        "narrative": "Telephone conference with T. Brandt regarding unsuccessful attempts to serve D. Voss with subpoena to testify at hearing on motion for sanctions.",
         "record_ids": [
-         "R097"
+         "R100"
         ]
        },
        {
         "hours": 0.3,
         "narrative": "Telephone conference with D. Voss regarding service of subpoena to testify at hearing on motion for sanctions.",
         "record_ids": [
-         "R098"
+         "R101"
         ]
        },
        {
         "hours": 0.1,
-        "narrative": "Draft email to D. Voss requesting acceptance of service of hearing subpoena and attaching same.",
+        "narrative": "Draft and send email to D. Voss forwarding subpoena and requesting in writing that he accept service.",
         "record_ids": [
-         "R099"
+         "R102"
         ]
        },
        {
         "hours": 0.1,
-        "narrative": "Draft follow up email to D. Voss regarding time of service of hearing subpoena by process server.",
+        "narrative": "Draft and send follow-up email to D. Voss regarding time of service by process server.",
         "record_ids": [
-         "R100"
+         "R103"
         ]
        }
       ],
-      "letter": "We ask that you restore the $115.50 cut from Nora Calloway's entry of March 12, 2025. The entry was billed at 0.7 hours ($385.00); the notice lists it as 0.90 hours.\n\nThe time on March 12, 2025 was:\n- 0.2 hours: call with T. Brandt about unsuccessful service on D. Voss.\n- 0.3 hours: call with D. Voss about service of the hearing subpoena.\n- 0.1 hours: email to D. Voss making the request in writing, with the subpoena attached.\n- 0.1 hours: later email to D. Voss giving the time the process server would come.\n\nThe work took this long because the process server had been turned away twice. Mr. Voss then declined to accept service by telephone and asked for a written request, so each further step was needed to secure his testimony at the sanctions hearing.",
-      "reason": "The records show two held calls (0.2 and 0.3 hours) and two sent emails (0.1 each), which support the full 0.7 hours billed and the $115.50 cut. Nothing from that day was left out; the March 11 call with Voss was not counted because it belongs to line 77.",
-      "notice_problem": "The notice lists 0.90 hours, but line 79 was billed at 0.7 hours. The date and the $385.00 amount match."
+      "letter": "We ask that you restore the $115.50 cut from Nora Calloway's March 12, 2025 entry, which was billed at 0.7 hours for $385.00. Your notice lists the entry at 0.90 hours; the invoice shows 0.7.\n\nThe work that day was:\n- Call with T. Brandt about the unsuccessful attempts to serve D. Voss: 0.2 hours\n- Call with Mr. Voss about accepting service of the hearing subpoena: 0.3 hours\n- Email to Mr. Voss making the request in writing and attaching the subpoena: 0.1 hours\n- Later email to Mr. Voss giving the time the process server would come: 0.1 hours\n\nThe time was needed because the process server had been turned away twice. Mr. Voss again declined service by phone and asked for a written request, so each step followed from the one before it. The four steps total the 0.7 hours billed.",
+      "reason": "Two held calls (0.2 and 0.3) and two sent emails (0.1 each) on March 12 support the full 0.7 hours billed, so the $115.50 cut should be appealed. All four records found for that day were counted, and nothing was left out.",
+      "notice_problem": "The notice gives 0.90 hours, but invoice line 79 was billed at 0.7 hours. The date, timekeeper and $385.00 amount match."
      },
      "result": "Passed the checks"
     }
@@ -2434,9 +2463,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 980,
-    "cacheRead": 11273,
-    "output": 1425
+    "cacheWrite": 3414,
+    "cacheRead": 9357,
+    "output": 1612
    },
    "seconds": null
   },
@@ -2448,35 +2477,35 @@
     "entries": [
      {
       "tenths": 25,
-      "narrative": "Draft reply in support of motion to compel, versions 1 and 2, including response on authority and supporting timeline.",
-      "recordIds": [
-       "R103"
-      ]
-     },
-     {
-      "tenths": 15,
-      "narrative": "Draft standing section of reply in support of motion to compel and add nine record citations (version 3).",
-      "recordIds": [
-       "R105"
-      ]
-     },
-     {
-      "tenths": 5,
-      "narrative": "Conference with N. Calloway regarding review of version 3 of reply in support of motion to compel.",
+      "narrative": "Draft reply in support of motion to compel, including timeline of correspondence answering authority argument.",
       "recordIds": [
        "R106"
       ]
      },
      {
-      "tenths": 4,
-      "narrative": "Revise reply in support of motion to compel, shortening standing section and adding table of dates (version 4).",
+      "tenths": 15,
+      "narrative": "Draft standing section of reply in support of motion to compel and add record citations.",
       "recordIds": [
-       "R107"
+       "R108"
+      ]
+     },
+     {
+      "tenths": 5,
+      "narrative": "Conference with N. Calloway regarding draft reply in support of motion to compel.",
+      "recordIds": [
+       "R109"
+      ]
+     },
+     {
+      "tenths": 4,
+      "narrative": "Revise reply in support of motion to compel to shorten standing section and add table of dates.",
+      "recordIds": [
+       "R110"
       ]
      }
     ],
-    "letter": "We ask that you restore the $602.70 cut from Mr. Brandt's 4.9 hours on March 17, 2025. The response filed the previous Friday raised two new arguments, authority and standing. Both needed an answer in a reply due the next day.\n\nThe time on March 17 was spent as follows:\n- 2.5 hours drafting the first two versions of the reply, including the answer on authority and a timeline built from 14 emails.\n- 1.5 hours writing the standing section and adding nine record citations.\n- 0.5 hours in conference with Ms. Calloway reviewing the third version.\n- 0.4 hours shortening the standing section and adding a table of dates.\n\nThe hours reflect two new issues, each requiring its own section and support from the record, completed in one day. Our dated records support the full 4.9 hours billed.",
-    "reason": "The records show 4.9 hours on the reply brief (2.5 + 1.5 + 0.5 + 0.4), matching the bill, so the full $602.70 cut is worth appealing. The received email (R102) counts as nothing, and the hearing-reset call (R104) was left out because Brandt was not on it.",
+    "letter": "We ask that you restore the $602.70 cut from Mr. Brandt's March 17, 2025 entry for the reply in support of the motion to compel. The full 4.9 hours was needed.\n\nThe response filed the preceding Friday raised two new arguments, authority and standing. Both had to be answered in a reply due March 18.\n\nThe work on March 17 was:\n- 2.5 hours drafting the reply and answering the authority argument, which required building a timeline from 14 emails.\n- 1.5 hours writing the standing section and adding nine record citations.\n- 0.5 hours in conference with Ms. Calloway reviewing the draft.\n- 0.4 hours revising the reply, shortening the standing section and adding a table of dates.\n\nEach step addressed a separate part of the reply, and no time was counted twice.",
+    "reason": "The records show 4.9 hours on the reply (2.5 + 1.5 + 0.5 + 0.4), matching the hours billed, so the full $602.70 cut is worth appealing. Left out: the received email (R105), which counts as nothing, and the hearing reset call (R107), which was held by NC and PR without TB.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -2504,25 +2533,25 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R102",
-       "R103",
-       "R104",
        "R105",
        "R106",
-       "R107"
+       "R107",
+       "R108",
+       "R109",
+       "R110"
       ]
      },
-     "result": "R102, R103, R104, R105, R106, R107"
+     "result": "R105, R106, R107, R108, R109, R110"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 83,
       "record_ids": [
-       "R103",
-       "R105",
        "R106",
-       "R107"
+       "R108",
+       "R109",
+       "R110"
       ]
      },
      "result": "4.9 hours shown, 4.9 billed, $602.70 left to ask for"
@@ -2530,8 +2559,8 @@
     {
      "tool": "search_records",
      "input": {
-      "from": "2025-03-10",
-      "to": "2025-03-20",
+      "from": "2025-03-14",
+      "to": "2025-03-19",
       "person": "",
       "words": "reply"
      },
@@ -2545,35 +2574,35 @@
       "entries": [
        {
         "hours": 2.5,
-        "narrative": "Draft reply in support of motion to compel, versions 1 and 2, including response on authority and supporting timeline.",
-        "record_ids": [
-         "R103"
-        ]
-       },
-       {
-        "hours": 1.5,
-        "narrative": "Draft standing section of reply in support of motion to compel and add nine record citations (version 3).",
-        "record_ids": [
-         "R105"
-        ]
-       },
-       {
-        "hours": 0.5,
-        "narrative": "Conference with N. Calloway regarding review of version 3 of reply in support of motion to compel.",
+        "narrative": "Draft reply in support of motion to compel, including timeline of correspondence answering authority argument.",
         "record_ids": [
          "R106"
         ]
        },
        {
-        "hours": 0.4,
-        "narrative": "Revise reply in support of motion to compel, shortening standing section and adding table of dates (version 4).",
+        "hours": 1.5,
+        "narrative": "Draft standing section of reply in support of motion to compel and add record citations.",
         "record_ids": [
-         "R107"
+         "R108"
+        ]
+       },
+       {
+        "hours": 0.5,
+        "narrative": "Conference with N. Calloway regarding draft reply in support of motion to compel.",
+        "record_ids": [
+         "R109"
+        ]
+       },
+       {
+        "hours": 0.4,
+        "narrative": "Revise reply in support of motion to compel to shorten standing section and add table of dates.",
+        "record_ids": [
+         "R110"
         ]
        }
       ],
-      "letter": "We ask that you restore the $602.70 cut from Mr. Brandt's 4.9 hours on March 17, 2025. The response filed the previous Friday raised two new arguments, authority and standing. Both needed an answer in a reply due the next day.\n\nThe time on March 17 was spent as follows:\n- 2.5 hours drafting the first two versions of the reply, including the answer on authority and a timeline built from 14 emails.\n- 1.5 hours writing the standing section and adding nine record citations.\n- 0.5 hours in conference with Ms. Calloway reviewing the third version.\n- 0.4 hours shortening the standing section and adding a table of dates.\n\nThe hours reflect two new issues, each requiring its own section and support from the record, completed in one day. Our dated records support the full 4.9 hours billed.",
-      "reason": "The records show 4.9 hours on the reply brief (2.5 + 1.5 + 0.5 + 0.4), matching the bill, so the full $602.70 cut is worth appealing. The received email (R102) counts as nothing, and the hearing-reset call (R104) was left out because Brandt was not on it.",
+      "letter": "We ask that you restore the $602.70 cut from Mr. Brandt's March 17, 2025 entry for the reply in support of the motion to compel. The full 4.9 hours was needed.\n\nThe response filed the preceding Friday raised two new arguments, authority and standing. Both had to be answered in a reply due March 18.\n\nThe work on March 17 was:\n- 2.5 hours drafting the reply and answering the authority argument, which required building a timeline from 14 emails.\n- 1.5 hours writing the standing section and adding nine record citations.\n- 0.5 hours in conference with Ms. Calloway reviewing the draft.\n- 0.4 hours revising the reply, shortening the standing section and adding a table of dates.\n\nEach step addressed a separate part of the reply, and no time was counted twice.",
+      "reason": "The records show 4.9 hours on the reply (2.5 + 1.5 + 0.5 + 0.4), matching the hours billed, so the full $602.70 cut is worth appealing. Left out: the received email (R105), which counts as nothing, and the hearing reset call (R107), which was held by NC and PR without TB.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -2583,9 +2612,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 1187,
-    "cacheRead": 9751,
-    "output": 1410
+    "cacheWrite": 1248,
+    "cacheRead": 9862,
+    "output": 1378
    },
    "seconds": null
   },
@@ -2597,42 +2626,42 @@
     "entries": [
      {
       "tenths": 5,
-      "narrative": "Draft amended notice of subpoena to D. Voss.",
-      "recordIds": [
-       "R108"
-      ]
-     },
-     {
-      "tenths": 1,
-      "narrative": "Draft email to D. Voss to provide service of amended notice of hearing issued by the Court.",
-      "recordIds": [
-       "R110"
-      ]
-     },
-     {
-      "tenths": 1,
-      "narrative": "Draft email to D. Voss to provide service of second amended notice of hearing issued by the Court.",
+      "narrative": "Draft amended notice of subpoena to D. Voss with new hearing date.",
       "recordIds": [
        "R111"
+      ]
+     },
+     {
+      "tenths": 1,
+      "narrative": "Draft and send email to D. Voss serving amended notice of hearing and explaining new date.",
+      "recordIds": [
+       "R112"
+      ]
+     },
+     {
+      "tenths": 1,
+      "narrative": "Draft and send email to D. Voss serving second amended notice of hearing following the Court's reset.",
+      "recordIds": [
+       "R113"
       ]
      },
      {
       "tenths": 3,
       "narrative": "Telephone conference with P. Rourke regarding strategy for March 27 hearing.",
       "recordIds": [
-       "R112"
+       "R114"
       ]
      },
      {
       "tenths": 2,
       "narrative": "Telephone conference with P. Rourke regarding exhibits for March 27 hearing.",
       "recordIds": [
-       "R116"
+       "R119"
       ]
      }
     ],
     "letter": "",
-    "reason": "The records show 1.2 of the 1.4 hours billed, worth $660.00 against $616.00 already paid, so splitting the line asks for $44.00 more; the other 0.2 hours has no record. Left out: the declined 14:00 meeting (R114), T. Brandt's own work on the notice (R113), and NC's work on another matter (R109), whose 09:00-10:30 log overlaps the 09:00-09:30 drafting counted here, so please confirm that half hour with NC.",
+    "reason": "The records show 1.2 of the 1.4 hours billed, worth $660.00 against $616.00 already paid, so the split asks for $44.00 more; no record supports the other 0.2. Left out: the 14:00 meeting P. Rourke declined, T. Brandt's work finalizing the notice (billed on line 85), and work on other matters.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -2660,41 +2689,48 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R108",
-       "R109",
-       "R110",
        "R111",
        "R112",
        "R113",
        "R114",
-       "R116"
+       "R116",
+       "R117",
+       "R119"
       ]
      },
-     "result": "R108, R109, R110, R111, R112, R113, R114, R116"
+     "result": "R111, R112, R113, R114, R116, R117, R119"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 84,
       "record_ids": [
-       "R108",
-       "R110",
        "R111",
        "R112",
-       "R116"
+       "R113",
+       "R114",
+       "R119"
       ]
      },
      "result": "1.2 hours shown, 1.4 billed, $44.00 left to ask for"
     },
     {
-     "tool": "search_records",
+     "tool": "find_invoice_lines",
      "input": {
-      "from": "2025-03-17",
-      "to": "2025-03-19",
-      "person": "NC",
-      "words": ""
+      "timekeeper": "TB",
+      "from": "2025-03-18",
+      "to": "2025-03-19"
      },
-     "result": "10 records"
+     "result": "1 lines"
+    },
+    {
+     "tool": "find_invoice_lines",
+     "input": {
+      "timekeeper": "PR",
+      "from": "2025-03-18",
+      "to": "2025-03-18"
+     },
+     "result": "0 lines"
     },
     {
      "tool": "submit_decision",
@@ -2704,42 +2740,42 @@
       "entries": [
        {
         "hours": 0.5,
-        "narrative": "Draft amended notice of subpoena to D. Voss.",
-        "record_ids": [
-         "R108"
-        ]
-       },
-       {
-        "hours": 0.1,
-        "narrative": "Draft email to D. Voss to provide service of amended notice of hearing issued by the Court.",
-        "record_ids": [
-         "R110"
-        ]
-       },
-       {
-        "hours": 0.1,
-        "narrative": "Draft email to D. Voss to provide service of second amended notice of hearing issued by the Court.",
+        "narrative": "Draft amended notice of subpoena to D. Voss with new hearing date.",
         "record_ids": [
          "R111"
+        ]
+       },
+       {
+        "hours": 0.1,
+        "narrative": "Draft and send email to D. Voss serving amended notice of hearing and explaining new date.",
+        "record_ids": [
+         "R112"
+        ]
+       },
+       {
+        "hours": 0.1,
+        "narrative": "Draft and send email to D. Voss serving second amended notice of hearing following the Court's reset.",
+        "record_ids": [
+         "R113"
         ]
        },
        {
         "hours": 0.3,
         "narrative": "Telephone conference with P. Rourke regarding strategy for March 27 hearing.",
         "record_ids": [
-         "R112"
+         "R114"
         ]
        },
        {
         "hours": 0.2,
         "narrative": "Telephone conference with P. Rourke regarding exhibits for March 27 hearing.",
         "record_ids": [
-         "R116"
+         "R119"
         ]
        }
       ],
       "letter": "",
-      "reason": "The records show 1.2 of the 1.4 hours billed, worth $660.00 against $616.00 already paid, so splitting the line asks for $44.00 more; the other 0.2 hours has no record. Left out: the declined 14:00 meeting (R114), T. Brandt's own work on the notice (R113), and NC's work on another matter (R109), whose 09:00-10:30 log overlaps the 09:00-09:30 drafting counted here, so please confirm that half hour with NC.",
+      "reason": "The records show 1.2 of the 1.4 hours billed, worth $660.00 against $616.00 already paid, so the split asks for $44.00 more; no record supports the other 0.2. Left out: the 14:00 meeting P. Rourke declined, T. Brandt's work finalizing the notice (billed on line 85), and work on other matters.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -2749,9 +2785,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 3197,
-    "cacheRead": 9156,
-    "output": 1190
+    "cacheWrite": 2813,
+    "cacheRead": 9267,
+    "output": 1210
    },
    "seconds": null
   },
@@ -2765,13 +2801,13 @@
       "tenths": 3,
       "narrative": "Review and finalize amended notice of subpoena to D. Voss.",
       "recordIds": [
-       "R113"
+       "R116"
       ]
      }
     ],
-    "letter": "We ask that you restore the $36.90 cut from the March 18, 2025 entry of Theo Brandt, billed at 0.3 hours and $123.00. Your notice lists the entry at 0.65 hours, but the invoice shows 0.3.\n\nOn March 18, 2025, from 1:00 to 1:18 p.m., Mr. Brandt reviewed and finalized the amended notice of subpoena to D. Voss. He checked the notice against the court's order resetting the hearing, then corrected the hearing time and the video link. The time was needed because the notice had to match the court's order and give the witness the right time and link to attend. Our records show 18 minutes of work on this one document, which equals the 0.3 hours billed. Please pay the entry in full.",
-    "reason": "R113 shows TB spent 18 minutes checking and correcting the amended notice, which supports the full 0.3 hours billed and the $36.90 cut. Left out: NC's drafting of the notice (R108), which belongs to her line 84, and TB's work on the Orrin supply contract (R115), which is another matter.",
-    "noticeProblem": "The notice gives 0.65 hours for this line; the invoice shows 0.3 hours. The date, the timekeeper and the $123.00 billed match line 85."
+    "letter": "We ask that you restore the $36.90 cut from the March 18, 2025 entry of Theo Brandt for finalizing the amended notice of subpoena to D. Voss. The entry was billed at 0.3 hours, for $123.00. Your notice lists it as 0.65 hours, which does not match the invoice.\n\nThe dated work is as follows. On March 18, 2025, from 1:00 to 1:18 p.m. (0.3 hours), Mr. Brandt checked the amended notice against the court's reset order and corrected the hearing time and the video link.\n\nThe time was needed because the court had reset the hearing. Each detail in the notice had to agree with the order, and the check found two that needed correcting. A wrong time or link could have left the witness unable to attend as directed. The full 0.3 hours was spent on this one document.",
+    "reason": "R116 shows 18 minutes (0.3 hours) of TB's work finalizing the notice, which supports the full $123.00, so the $36.90 cut is worth appealing. Left out: NC's drafting and emails that day (R111 to R113), which are not TB's time, and TB's Orrin supply contract work (R118), which is another matter.",
+    "noticeProblem": "The notice gives the hours as 0.65. Invoice line 85 was billed at 0.3 hours. The date, timekeeper and $123.00 amount match."
    },
    "stopped": null,
    "steps": [
@@ -2779,10 +2815,10 @@
      "tool": "find_invoice_lines",
      "input": {
       "timekeeper": "TB",
-      "from": "2025-03-01",
-      "to": "2025-03-31"
+      "from": "2025-03-11",
+      "to": "2025-03-25"
      },
-     "result": "14 lines"
+     "result": "8 lines"
     },
     {
      "tool": "search_records",
@@ -2798,21 +2834,21 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R108",
-       "R110",
        "R111",
+       "R112",
        "R113",
-       "R115"
+       "R116",
+       "R118"
       ]
      },
-     "result": "R108, R110, R111, R113, R115"
+     "result": "R111, R112, R113, R116, R118"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 85,
       "record_ids": [
-       "R113"
+       "R116"
       ]
      },
      "result": "0.3 hours shown, 0.3 billed, $36.90 left to ask for"
@@ -2820,21 +2856,12 @@
     {
      "tool": "search_records",
      "input": {
-      "from": "2025-03-12",
-      "to": "2025-03-21",
+      "from": "2025-03-11",
+      "to": "2025-03-25",
       "person": "",
       "words": "subpoena"
      },
-     "result": "5 records"
-    },
-    {
-     "tool": "find_invoice_lines",
-     "input": {
-      "timekeeper": "NC",
-      "from": "2025-03-18",
-      "to": "2025-03-18"
-     },
-     "result": "1 lines"
+     "result": "6 records"
     },
     {
      "tool": "submit_decision",
@@ -2846,13 +2873,13 @@
         "hours": 0.3,
         "narrative": "Review and finalize amended notice of subpoena to D. Voss.",
         "record_ids": [
-         "R113"
+         "R116"
         ]
        }
       ],
-      "letter": "We ask that you restore the $36.90 cut from the March 18, 2025 entry of Theo Brandt, billed at 0.3 hours and $123.00. Your notice lists the entry at 0.65 hours, but the invoice shows 0.3.\n\nOn March 18, 2025, from 1:00 to 1:18 p.m., Mr. Brandt reviewed and finalized the amended notice of subpoena to D. Voss. He checked the notice against the court's order resetting the hearing, then corrected the hearing time and the video link. The time was needed because the notice had to match the court's order and give the witness the right time and link to attend. Our records show 18 minutes of work on this one document, which equals the 0.3 hours billed. Please pay the entry in full.",
-      "reason": "R113 shows TB spent 18 minutes checking and correcting the amended notice, which supports the full 0.3 hours billed and the $36.90 cut. Left out: NC's drafting of the notice (R108), which belongs to her line 84, and TB's work on the Orrin supply contract (R115), which is another matter.",
-      "notice_problem": "The notice gives 0.65 hours for this line; the invoice shows 0.3 hours. The date, the timekeeper and the $123.00 billed match line 85."
+      "letter": "We ask that you restore the $36.90 cut from the March 18, 2025 entry of Theo Brandt for finalizing the amended notice of subpoena to D. Voss. The entry was billed at 0.3 hours, for $123.00. Your notice lists it as 0.65 hours, which does not match the invoice.\n\nThe dated work is as follows. On March 18, 2025, from 1:00 to 1:18 p.m. (0.3 hours), Mr. Brandt checked the amended notice against the court's reset order and corrected the hearing time and the video link.\n\nThe time was needed because the court had reset the hearing. Each detail in the notice had to agree with the order, and the check found two that needed correcting. A wrong time or link could have left the witness unable to attend as directed. The full 0.3 hours was spent on this one document.",
+      "reason": "R116 shows 18 minutes (0.3 hours) of TB's work finalizing the notice, which supports the full $123.00, so the $36.90 cut is worth appealing. Left out: NC's drafting and emails that day (R111 to R113), which are not TB's time, and TB's Orrin supply contract work (R118), which is another matter.",
+      "notice_problem": "The notice gives the hours as 0.65. Invoice line 85 was billed at 0.3 hours. The date, timekeeper and $123.00 amount match."
      },
      "result": "Passed the checks"
     }
@@ -2861,9 +2888,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 1332,
-    "cacheRead": 11295,
-    "output": 1284
+    "cacheWrite": 2547,
+    "cacheRead": 9007,
+    "output": 1222
    },
    "seconds": null
   },
@@ -2875,44 +2902,50 @@
     "entries": [
      {
       "tenths": 4,
-      "narrative": "Telephone conference with E. Quill regarding L. Sorrell's proposal to resolve motion to compel and motion for sanctions.",
+      "narrative": "Telephone conference with E. Quill regarding L. Sorrell's offer to resolve motion to compel and motion for sanctions.",
       "recordIds": [
-       "R122"
+       "R125"
       ]
      },
      {
       "tenths": 2,
-      "narrative": "Draft two emails to G. Tamsin regarding proposed resolution of motions as to L. Sorrell and terms for stipulation.",
+      "narrative": "Draft emails to G. Tamsin regarding response to offer to resolve motions as to L. Sorrell and proposed terms for stipulation.",
       "recordIds": [
-       "R123",
-       "R124"
+       "R126",
+       "R127"
       ]
      },
      {
       "tenths": 10,
-      "narrative": "Edit and revise draft stipulation resolving motions as to L. Sorrell, including provisions on production dates and bank records.",
+      "narrative": "Edit and revise G. Tamsin's draft stipulation resolving motions as to L. Sorrell, including provisions on production dates, bank records and non-waiver.",
       "recordIds": [
-       "R126"
+       "R129"
       ]
      },
      {
-      "tenths": 2,
-      "narrative": "Draft two emails to G. Tamsin regarding revised draft stipulation and final stipulation for signature.",
+      "tenths": 1,
+      "narrative": "Draft email to G. Tamsin circulating revised draft stipulation.",
       "recordIds": [
-       "R127",
-       "R131"
+       "R130"
       ]
      },
      {
       "tenths": 3,
-      "narrative": "Revise stipulation resolving motions as to L. Sorrell to incorporate G. Tamsin's two changes.",
+      "narrative": "Revise second version of stipulation resolving motions as to L. Sorrell to incorporate G. Tamsin's two changes.",
       "recordIds": [
-       "R130"
+       "R133"
+      ]
+     },
+     {
+      "tenths": 1,
+      "narrative": "Draft email to G. Tamsin circulating final stipulation for signature.",
+      "recordIds": [
+       "R134"
       ]
      }
     ],
     "letter": "",
-    "reason": "The records support the full 2.1 hours billed: a 0.4 call, four sent emails at 0.1 each, and 1.3 hours revising the stipulation. The line was cut as both LUMPED and EXCESSIVE, so splitting it answers both; G. Tamsin's received email (R121) was left out because received email does not count.",
+    "reason": "The line was cut as both LUMPED and EXCESSIVE, so splitting it answers both, and the records support the full 2.1 hours billed: one call, four sent emails and two drafting sessions. G. Tamsin's received email (R124) was left out because received emails count as nothing.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -2940,30 +2973,30 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R121",
-       "R122",
-       "R123",
        "R124",
+       "R125",
        "R126",
        "R127",
+       "R129",
        "R130",
-       "R131"
+       "R133",
+       "R134"
       ]
      },
-     "result": "R121, R122, R123, R124, R126, R127, R130, R131"
+     "result": "R124, R125, R126, R127, R129, R130, R133, R134"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 89,
       "record_ids": [
-       "R122",
-       "R123",
-       "R124",
+       "R125",
        "R126",
        "R127",
+       "R129",
        "R130",
-       "R131"
+       "R133",
+       "R134"
       ]
      },
      "result": "2.1 hours shown, 2.1 billed, $577.50 left to ask for"
@@ -2976,44 +3009,50 @@
       "entries": [
        {
         "hours": 0.4,
-        "narrative": "Telephone conference with E. Quill regarding L. Sorrell's proposal to resolve motion to compel and motion for sanctions.",
+        "narrative": "Telephone conference with E. Quill regarding L. Sorrell's offer to resolve motion to compel and motion for sanctions.",
         "record_ids": [
-         "R122"
+         "R125"
         ]
        },
        {
         "hours": 0.2,
-        "narrative": "Draft two emails to G. Tamsin regarding proposed resolution of motions as to L. Sorrell and terms for stipulation.",
+        "narrative": "Draft emails to G. Tamsin regarding response to offer to resolve motions as to L. Sorrell and proposed terms for stipulation.",
         "record_ids": [
-         "R123",
-         "R124"
+         "R126",
+         "R127"
         ]
        },
        {
         "hours": 1,
-        "narrative": "Edit and revise draft stipulation resolving motions as to L. Sorrell, including provisions on production dates and bank records.",
+        "narrative": "Edit and revise G. Tamsin's draft stipulation resolving motions as to L. Sorrell, including provisions on production dates, bank records and non-waiver.",
         "record_ids": [
-         "R126"
+         "R129"
         ]
        },
        {
-        "hours": 0.2,
-        "narrative": "Draft two emails to G. Tamsin regarding revised draft stipulation and final stipulation for signature.",
+        "hours": 0.1,
+        "narrative": "Draft email to G. Tamsin circulating revised draft stipulation.",
         "record_ids": [
-         "R127",
-         "R131"
+         "R130"
         ]
        },
        {
         "hours": 0.3,
-        "narrative": "Revise stipulation resolving motions as to L. Sorrell to incorporate G. Tamsin's two changes.",
+        "narrative": "Revise second version of stipulation resolving motions as to L. Sorrell to incorporate G. Tamsin's two changes.",
         "record_ids": [
-         "R130"
+         "R133"
+        ]
+       },
+       {
+        "hours": 0.1,
+        "narrative": "Draft email to G. Tamsin circulating final stipulation for signature.",
+        "record_ids": [
+         "R134"
         ]
        }
       ],
       "letter": "",
-      "reason": "The records support the full 2.1 hours billed: a 0.4 call, four sent emails at 0.1 each, and 1.3 hours revising the stipulation. The line was cut as both LUMPED and EXCESSIVE, so splitting it answers both; G. Tamsin's received email (R121) was left out because received email does not count.",
+      "reason": "The line was cut as both LUMPED and EXCESSIVE, so splitting it answers both, and the records support the full 2.1 hours billed: one call, four sent emails and two drafting sessions. G. Tamsin's received email (R124) was left out because received emails count as nothing.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -3023,9 +3062,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 2771,
-    "cacheRead": 9365,
-    "output": 1138
+    "cacheWrite": 963,
+    "cacheRead": 11284,
+    "output": 1173
    },
    "seconds": null
   },
@@ -3039,26 +3078,26 @@
       "tenths": 8,
       "narrative": "Prepare exhibit list for March 27 hearing, selecting 23 exhibits and stating ground for admission of each.",
       "recordIds": [
-       "R119"
+       "R122"
       ]
      },
      {
       "tenths": 15,
       "narrative": "Review four prior briefs against October to December emails in preparation for March 27 hearing.",
       "recordIds": [
-       "R120"
+       "R123"
       ]
      },
      {
       "tenths": 15,
-      "narrative": "Draft cross-examination outline for D. Voss for March 27 hearing.",
+      "narrative": "Draft cross-examination outline for D. Voss, with exhibit references, for March 27 hearing.",
       "recordIds": [
-       "R125"
+       "R128"
       ]
      }
     ],
     "letter": "",
-    "reason": "The records show 3.8 of the 4.6 hours billed, split here into three single-task entries worth $1,558.00, which is $49.20 more than the payer has already paid. Left out: 0.8 hours printing and assembling exhibit binders (R129), which is not paid at a lawyer's rate, and 0.5 hours when the outline sat open but idle (R128).",
+    "reason": "The records show three separate legal tasks totalling 3.8 hours, worth $1,558.00, which is $49.20 more than the $1,508.80 already paid. Of the 4.6 hours billed, 0.8 is not supported: the 0.8 hours printing and assembling exhibit binders (R132) is not payable at a lawyer's rate, and the 0.5 hours the outline sat open and idle (R131) counts as nothing.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -3086,26 +3125,36 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R119",
-       "R120",
-       "R125",
+       "R122",
+       "R123",
        "R128",
-       "R129"
+       "R131",
+       "R132"
       ]
      },
-     "result": "R119, R120, R125, R128, R129"
+     "result": "R122, R123, R128, R131, R132"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 90,
       "record_ids": [
-       "R119",
-       "R120",
-       "R125"
+       "R122",
+       "R123",
+       "R128"
       ]
      },
      "result": "3.8 hours shown, 4.6 billed, $49.20 left to ask for"
+    },
+    {
+     "tool": "search_records",
+     "input": {
+      "from": "2025-03-22",
+      "to": "2025-03-26",
+      "person": "TB",
+      "words": ""
+     },
+     "result": "9 records"
     },
     {
      "tool": "submit_decision",
@@ -3117,26 +3166,26 @@
         "hours": 0.8,
         "narrative": "Prepare exhibit list for March 27 hearing, selecting 23 exhibits and stating ground for admission of each.",
         "record_ids": [
-         "R119"
+         "R122"
         ]
        },
        {
         "hours": 1.5,
         "narrative": "Review four prior briefs against October to December emails in preparation for March 27 hearing.",
         "record_ids": [
-         "R120"
+         "R123"
         ]
        },
        {
         "hours": 1.5,
-        "narrative": "Draft cross-examination outline for D. Voss for March 27 hearing.",
+        "narrative": "Draft cross-examination outline for D. Voss, with exhibit references, for March 27 hearing.",
         "record_ids": [
-         "R125"
+         "R128"
         ]
        }
       ],
       "letter": "",
-      "reason": "The records show 3.8 of the 4.6 hours billed, split here into three single-task entries worth $1,558.00, which is $49.20 more than the payer has already paid. Left out: 0.8 hours printing and assembling exhibit binders (R129), which is not paid at a lawyer's rate, and 0.5 hours when the outline sat open but idle (R128).",
+      "reason": "The records show three separate legal tasks totalling 3.8 hours, worth $1,558.00, which is $49.20 more than the $1,508.80 already paid. Of the 4.6 hours billed, 0.8 is not supported: the 0.8 hours printing and assembling exhibit binders (R132) is not payable at a lawyer's rate, and the 0.5 hours the outline sat open and idle (R131) counts as nothing.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -3146,9 +3195,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 851,
-    "cacheRead": 10348,
-    "output": 892
+    "cacheWrite": 1307,
+    "cacheRead": 10615,
+    "output": 1023
    },
    "seconds": null
   },
@@ -3160,21 +3209,21 @@
     "entries": [
      {
       "tenths": 10,
-      "narrative": "Internal conference with T. Brandt and S. Ames to rehearse cross-examination of D. Voss for hearing on motion for sanctions.",
+      "narrative": "Internal conference with T. Brandt and S. Ames to conduct practice cross-examination of D. Voss for hearing on motion for sanctions.",
       "recordIds": [
-       "R134"
+       "R137"
       ]
      },
      {
       "tenths": 5,
-      "narrative": "Internal conference with T. Brandt and S. Ames to finalize presentation for hearing on motion for sanctions.",
+      "narrative": "Internal conference with T. Brandt and S. Ames regarding final preparation for hearing on motion for sanctions.",
       "recordIds": [
-       "R136"
+       "R139"
       ]
      }
     ],
-    "letter": "We ask you to reconsider the reduction to Nora Calloway's March 26, 2025 entry for conferences on the motion for sanctions. The hearing took place the next day, March 27. Our records show two conferences with T. Brandt and S. Ames on March 26. From 10:00 to 11:00 (1.0 hour), they rehearsed the cross-examination of D. Voss and revised the outline. From 16:00 to 16:30 (0.5 hours), they settled the final presentation for the hearing. The first session took an hour because the examination was practiced aloud with a colleague in the role of the witness. The second was a separate, short meeting to settle the remaining points before the hearing. We ask for payment of 1.5 hours, or $825.00. You have already paid $770.00, so the balance requested is $55.00. We do not seek the remaining 0.5 hours billed.",
-    "reason": "The records show two held conferences on March 26 totaling 1.5 hours ($825.00), against $770.00 already paid, so the appeal asks for $55.00 more. The other 0.5 hours billed is not supported: a 13:00 check-in was declined, and a 17:00 call was on another client's matter, so both were left out.",
+    "letter": "We ask for reconsideration of the reduction to N. Calloway's March 26, 2025 entry and for payment of a further $55.00. That brings the paid time to 1.5 hours, or $825.00. We accept the rest of the reduction.\n\nThe time was spent in two conferences with T. Brandt and S. Ames on the day before the hearing on the motion for sanctions. The first, from 10:00 to 11:00 (1.0 hour), was a full practice run of the cross-examination of D. Voss. It took an hour because the examination was rehearsed aloud with a colleague acting as the witness, and the outline was revised as a result. The second, from 16:00 to 16:30 (0.5 hours), settled the remaining decisions for the hearing, including how the argument would be divided. Each conference had a separate purpose, and both were needed to be ready for the hearing.",
+    "reason": "The records show two held conferences on March 26, 1.0 hour (R137) and 0.5 hours (R139), for 1.5 hours or $825.00; the payer has paid $770.00, so $55.00 is left to ask for. The other 0.5 hours billed has no support: the 13:00 check-in was declined (R138), the 17:00 call was on another matter (R140), and the outline work was T. Brandt's own time (R136).",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -3183,10 +3232,10 @@
      "tool": "find_invoice_lines",
      "input": {
       "timekeeper": "NC",
-      "from": "2025-03-01",
-      "to": "2025-04-30"
+      "from": "2025-03-19",
+      "to": "2025-04-02"
      },
-     "result": "13 lines"
+     "result": "6 lines"
     },
     {
      "tool": "search_records",
@@ -3202,25 +3251,34 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R133",
-       "R134",
-       "R135",
        "R136",
-       "R137"
+       "R137",
+       "R138",
+       "R139",
+       "R140"
       ]
      },
-     "result": "R133, R134, R135, R136, R137"
+     "result": "R136, R137, R138, R139, R140"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 93,
       "record_ids": [
-       "R134",
-       "R136"
+       "R137",
+       "R139"
       ]
      },
      "result": "1.5 hours shown, 2.0 billed, $55.00 left to ask for"
+    },
+    {
+     "tool": "find_invoice_lines",
+     "input": {
+      "timekeeper": "TB",
+      "from": "2025-03-26",
+      "to": "2025-03-26"
+     },
+     "result": "1 lines"
     },
     {
      "tool": "search_records",
@@ -3233,15 +3291,6 @@
      "result": "15 records"
     },
     {
-     "tool": "find_invoice_lines",
-     "input": {
-      "timekeeper": "TB",
-      "from": "2025-03-26",
-      "to": "2025-03-27"
-     },
-     "result": "2 lines"
-    },
-    {
      "tool": "submit_decision",
      "input": {
       "decision": "appeal",
@@ -3249,21 +3298,21 @@
       "entries": [
        {
         "hours": 1,
-        "narrative": "Internal conference with T. Brandt and S. Ames to rehearse cross-examination of D. Voss for hearing on motion for sanctions.",
+        "narrative": "Internal conference with T. Brandt and S. Ames to conduct practice cross-examination of D. Voss for hearing on motion for sanctions.",
         "record_ids": [
-         "R134"
+         "R137"
         ]
        },
        {
         "hours": 0.5,
-        "narrative": "Internal conference with T. Brandt and S. Ames to finalize presentation for hearing on motion for sanctions.",
+        "narrative": "Internal conference with T. Brandt and S. Ames regarding final preparation for hearing on motion for sanctions.",
         "record_ids": [
-         "R136"
+         "R139"
         ]
        }
       ],
-      "letter": "We ask you to reconsider the reduction to Nora Calloway's March 26, 2025 entry for conferences on the motion for sanctions. The hearing took place the next day, March 27. Our records show two conferences with T. Brandt and S. Ames on March 26. From 10:00 to 11:00 (1.0 hour), they rehearsed the cross-examination of D. Voss and revised the outline. From 16:00 to 16:30 (0.5 hours), they settled the final presentation for the hearing. The first session took an hour because the examination was practiced aloud with a colleague in the role of the witness. The second was a separate, short meeting to settle the remaining points before the hearing. We ask for payment of 1.5 hours, or $825.00. You have already paid $770.00, so the balance requested is $55.00. We do not seek the remaining 0.5 hours billed.",
-      "reason": "The records show two held conferences on March 26 totaling 1.5 hours ($825.00), against $770.00 already paid, so the appeal asks for $55.00 more. The other 0.5 hours billed is not supported: a 13:00 check-in was declined, and a 17:00 call was on another client's matter, so both were left out.",
+      "letter": "We ask for reconsideration of the reduction to N. Calloway's March 26, 2025 entry and for payment of a further $55.00. That brings the paid time to 1.5 hours, or $825.00. We accept the rest of the reduction.\n\nThe time was spent in two conferences with T. Brandt and S. Ames on the day before the hearing on the motion for sanctions. The first, from 10:00 to 11:00 (1.0 hour), was a full practice run of the cross-examination of D. Voss. It took an hour because the examination was rehearsed aloud with a colleague acting as the witness, and the outline was revised as a result. The second, from 16:00 to 16:30 (0.5 hours), settled the remaining decisions for the hearing, including how the argument would be divided. Each conference had a separate purpose, and both were needed to be ready for the hearing.",
+      "reason": "The records show two held conferences on March 26, 1.0 hour (R137) and 0.5 hours (R139), for 1.5 hours or $825.00; the payer has paid $770.00, so $55.00 is left to ask for. The other 0.5 hours billed has no support: the 13:00 check-in was declined (R138), the 17:00 call was on another matter (R140), and the outline work was T. Brandt's own time (R136).",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -3273,9 +3322,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 4057,
-    "cacheRead": 9315,
-    "output": 1423
+    "cacheWrite": 3055,
+    "cacheRead": 8844,
+    "output": 1439
    },
    "seconds": null
   },
@@ -3287,28 +3336,28 @@
     "entries": [
      {
       "tenths": 20,
-      "narrative": "Revise and finalize cross-examination outline for D. Voss and list of exhibits in order of use for hearing on motion for sanctions.",
-      "recordIds": [
-       "R138"
-      ]
-     },
-     {
-      "tenths": 25,
-      "narrative": "Attend hearing on motion for sanctions against D. Voss and conduct examination of D. Voss.",
+      "narrative": "Revise and finalize cross-examination outline for D. Voss and prepare one-page list of exhibits in order of use for hearing on motion for sanctions.",
       "recordIds": [
        "R141"
       ]
      },
      {
-      "tenths": 5,
-      "narrative": "Meet with N. Calloway to discuss next steps after sanctions ruling, including requirements and drafting assignments for fee application.",
+      "tenths": 25,
+      "narrative": "Conduct hearing on motion for sanctions against D. Voss, including examination of D. Voss.",
       "recordIds": [
-       "R142"
+       "R144"
+      ]
+     },
+     {
+      "tenths": 5,
+      "narrative": "Meet with N. Calloway to discuss requirements and drafting assignments for fee application following sanctions ruling.",
+      "recordIds": [
+       "R145"
       ]
      }
     ],
     "letter": "",
-    "reason": "The records show 5.0 of the 5.8 hours billed: 2.0 preparing the cross-examination outline and exhibit list, 2.5 at the hearing and 0.5 meeting with N. Calloway, which leaves $147.60 to ask for beyond what was paid. Left out are 0.4 hours of travel to court and security (R140), which the payer does not cover, and another 0.4 hours that no record supports.",
+    "reason": "The records show 5.0 of the 5.8 hours billed, split here into outline and exhibit preparation (2.0), the hearing (2.5) and the meeting with N. Calloway (0.5); that is worth $2,050.00, or $147.60 more than the $1,902.40 already paid. Left out: 0.4 hours of travel to court and the security line, which the payer does not cover, and 0.4 hours that no record supports.",
     "noticeProblem": ""
    },
    "stopped": null,
@@ -3336,23 +3385,23 @@
      "tool": "read_records",
      "input": {
       "ids": [
-       "R138",
-       "R139",
-       "R140",
        "R141",
-       "R142"
+       "R142",
+       "R143",
+       "R144",
+       "R145"
       ]
      },
-     "result": "R138, R139, R140, R141, R142"
+     "result": "R141, R142, R143, R144, R145"
     },
     {
      "tool": "add_up_time",
      "input": {
       "invoice_line": 96,
       "record_ids": [
-       "R138",
        "R141",
-       "R142"
+       "R144",
+       "R145"
       ]
      },
      "result": "5.0 hours shown, 5.8 billed, $147.60 left to ask for"
@@ -3365,28 +3414,28 @@
       "entries": [
        {
         "hours": 2,
-        "narrative": "Revise and finalize cross-examination outline for D. Voss and list of exhibits in order of use for hearing on motion for sanctions.",
-        "record_ids": [
-         "R138"
-        ]
-       },
-       {
-        "hours": 2.5,
-        "narrative": "Attend hearing on motion for sanctions against D. Voss and conduct examination of D. Voss.",
+        "narrative": "Revise and finalize cross-examination outline for D. Voss and prepare one-page list of exhibits in order of use for hearing on motion for sanctions.",
         "record_ids": [
          "R141"
         ]
        },
        {
-        "hours": 0.5,
-        "narrative": "Meet with N. Calloway to discuss next steps after sanctions ruling, including requirements and drafting assignments for fee application.",
+        "hours": 2.5,
+        "narrative": "Conduct hearing on motion for sanctions against D. Voss, including examination of D. Voss.",
         "record_ids": [
-         "R142"
+         "R144"
+        ]
+       },
+       {
+        "hours": 0.5,
+        "narrative": "Meet with N. Calloway to discuss requirements and drafting assignments for fee application following sanctions ruling.",
+        "record_ids": [
+         "R145"
         ]
        }
       ],
       "letter": "",
-      "reason": "The records show 5.0 of the 5.8 hours billed: 2.0 preparing the cross-examination outline and exhibit list, 2.5 at the hearing and 0.5 meeting with N. Calloway, which leaves $147.60 to ask for beyond what was paid. Left out are 0.4 hours of travel to court and security (R140), which the payer does not cover, and another 0.4 hours that no record supports.",
+      "reason": "The records show 5.0 of the 5.8 hours billed, split here into outline and exhibit preparation (2.0), the hearing (2.5) and the meeting with N. Calloway (0.5); that is worth $2,050.00, or $147.60 more than the $1,902.40 already paid. Left out: 0.4 hours of travel to court and the security line, which the payer does not cover, and 0.4 hours that no record supports.",
       "notice_problem": ""
      },
      "result": "Passed the checks"
@@ -3396,9 +3445,9 @@
    "turns": 3,
    "usage": {
     "input": 8,
-    "cacheWrite": 1623,
-    "cacheRead": 8485,
-    "output": 920
+    "cacheWrite": 1111,
+    "cacheRead": 9108,
+    "output": 941
    },
    "seconds": null
   }
