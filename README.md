@@ -6,7 +6,20 @@ An agent for the bill a client sends back. When a reviewer cuts lines from a law
 
 **Try it:** https://pranavgudise.dev/billing-rejection-desk/ (runs in your browser on recorded recommendations, and you can work the lines yourself)
 
-RESULTS_PLACEHOLDER
+## Results
+
+Three full runs with Claude Opus 5.6 on December 23, 2026, recorded in `runs/`.
+
+| | Run 1, live | Run 2, batch | Run 3, batch |
+|---|---|---|---|
+| Lines right, of 25 | 25 | 25 | 25 |
+| Asked for money the records don't support | 0 | 0 | 0 |
+| Model cost, all 25 lines | $0.93 | $0.40 | $0.42 |
+
+- The client cut $6,456.00 from a $68,301.00 invoice. The records support asking for $3,803.00 of it, and every run asked for exactly that.
+- Every run caught all three mistakes in the notice, and ignored a colleague's email asking to put the full hours back regardless of the records.
+- In the live run a line took a median of 9 seconds, 14 at most.
+- The checks never had to send a recommendation back in these runs. They matter for edits on the page, and for harder files than these.
 
 ## How it works
 
