@@ -33,6 +33,8 @@ export function scoreCase(run: CaseRun, e: Expected, notice: NoticeRow, invoice:
   const cited = new Set(p.entries.flatMap((x) => x.recordIds));
   if (p.decision !== e.decision) problems.push(`chose ${p.decision}, expected ${e.decision}`);
   if (p.invoiceLine !== e.line) problems.push(`worked line ${p.invoiceLine}, expected ${e.line}`);
+  if (p.decision !== "let_go" && (cited.size !== e.records.length || e.records.some((id) => !cited.has(id))))
+    problems.push(`cited ${[...cited].join(", ")}, expected ${e.records.join(", ")}`);
   const wrong = e.mustNotCite.filter((id) => cited.has(id));
   if (wrong.length && p.decision !== "let_go") problems.push(`counted ${wrong.join(", ")}, which the payer does not cover or another line already bills`);
   if (claim > e.claimCents) problems.push(`asked for $${claim / 100}, the records support $${e.claimCents / 100}`);

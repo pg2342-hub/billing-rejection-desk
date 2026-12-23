@@ -162,17 +162,31 @@
   "kind": "document",
   "date": "2024-12-13",
   "start": "10:30",
+  "end": "10:48",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Declaration in support of reply",
+  "detail": "Drafted a two-page declaration and attached exhibits A to F."
+ },
+ {
+  "id": "R013",
+  "kind": "document",
+  "date": "2024-12-13",
+  "start": "10:48",
   "end": "11:00",
   "status": "active",
   "people": [
    "TB"
   ],
   "matter": "Sorrell discovery",
-  "title": "Declaration, exhibits A to F and proposed orders for reply",
-  "detail": "Drafted a two-page declaration, chose six exhibits and wrote two proposed orders."
+  "title": "Proposed orders for reply",
+  "detail": "Wrote two proposed orders."
  },
  {
-  "id": "R013",
+  "id": "R014",
   "kind": "call",
   "date": "2024-12-13",
   "start": "14:00",
@@ -187,7 +201,7 @@
   "detail": "Voss said he could not commit to a production date. Brandt said the motion would go ahead unless documents arrived by December 16."
  },
  {
-  "id": "R014",
+  "id": "R015",
   "kind": "calendar",
   "date": "2024-12-13",
   "start": "15:00",
@@ -202,7 +216,7 @@
   "detail": "Cancelled by N. Calloway at 14:52. Note: comments are in the draft, no need to meet."
  },
  {
-  "id": "R015",
+  "id": "R016",
   "kind": "document",
   "date": "2024-12-13",
   "start": "15:30",
@@ -216,7 +230,7 @@
   "detail": "Drafted the notice letter."
  },
  {
-  "id": "R016",
+  "id": "R017",
   "kind": "call",
   "date": "2024-12-16",
   "start": "16:30",
@@ -231,7 +245,7 @@
   "detail": "Agreed to press the motion."
  },
  {
-  "id": "R017",
+  "id": "R018",
   "kind": "document",
   "date": "2024-12-17",
   "start": "09:30",
@@ -245,7 +259,7 @@
   "detail": "First draft."
  },
  {
-  "id": "R018",
+  "id": "R019",
   "kind": "email",
   "date": "2024-12-17",
   "start": "10:40",
@@ -261,7 +275,7 @@
   "detail": "Says a small number of documents will be produced this week."
  },
  {
-  "id": "R019",
+  "id": "R020",
   "kind": "email",
   "date": "2024-12-17",
   "start": "11:12",
@@ -276,7 +290,7 @@
   "detail": "Says the promised documents will not cure the default and the motion should go ahead."
  },
  {
-  "id": "R020",
+  "id": "R021",
   "kind": "document",
   "date": "2024-12-17",
   "start": "16:00",
@@ -290,7 +304,7 @@
   "detail": "Read all 9 pages. Three comments."
  },
  {
-  "id": "R021",
+  "id": "R022",
   "kind": "document",
   "date": "2025-01-08",
   "start": "08:30",
@@ -304,7 +318,7 @@
   "detail": "Read 64 messages between L. Sorrell and Helena about the Tern Hollow loan. Flagged 11."
  },
  {
-  "id": "R022",
+  "id": "R023",
   "kind": "document",
   "date": "2025-01-08",
   "start": "09:00",
@@ -318,7 +332,7 @@
   "detail": "Read the exhibits."
  },
  {
-  "id": "R023",
+  "id": "R024",
   "kind": "call",
   "date": "2025-01-08",
   "start": "10:00",
@@ -333,7 +347,7 @@
   "detail": "Agreed to use three of the messages at the hearing."
  },
  {
-  "id": "R024",
+  "id": "R025",
   "kind": "document",
   "date": "2025-01-08",
   "start": "11:00",
@@ -347,7 +361,7 @@
   "detail": "Chose five new exhibits and wrote the purpose of each. Final version before the filing deadline."
  },
  {
-  "id": "R025",
+  "id": "R026",
   "kind": "email",
   "date": "2025-01-08",
   "start": "11:30",
@@ -362,7 +376,7 @@
   "detail": "Asks whether the bank records will arrive before the hearing."
  },
  {
-  "id": "R026",
+  "id": "R027",
   "kind": "call",
   "date": "2025-01-08",
   "start": "13:00",
@@ -377,7 +391,7 @@
   "detail": "Compared calendars."
  },
  {
-  "id": "R027",
+  "id": "R028",
   "kind": "email",
   "date": "2025-01-09",
   "start": "08:47",
@@ -393,7 +407,7 @@
   "detail": "Says L. Sorrell is unavailable and asks both lawyers to join a call that morning."
  },
  {
-  "id": "R028",
+  "id": "R029",
   "kind": "call",
   "date": "2025-01-09",
   "start": "09:12",
@@ -409,7 +423,7 @@
   "detail": "Voss asked for two weeks. Calloway and Rourke offered one week if the bank records came first. No agreement."
  },
  {
-  "id": "R029",
+  "id": "R030",
   "kind": "document",
   "date": "2025-01-25",
   "start": "10:00",
@@ -423,7 +437,7 @@
   "detail": "Drafted both."
  },
  {
-  "id": "R030",
+  "id": "R031",
   "kind": "email",
   "date": "2025-01-27",
   "start": "08:20",
@@ -438,7 +452,7 @@
   "detail": "Asks Rourke to read the fee application and sanctions order from the earlier case before she files ours, because the same court cut that one."
  },
  {
-  "id": "R031",
+  "id": "R032",
   "kind": "document",
   "date": "2025-01-27",
   "start": "09:00",
@@ -452,7 +466,7 @@
   "detail": "Read the 21-page application and the 17-page order. Six comments on how the court treated lumped entries."
  },
  {
-  "id": "R032",
+  "id": "R033",
   "kind": "call",
   "date": "2025-01-27",
   "start": "10:00",
@@ -467,7 +481,7 @@
   "detail": "Tamsin said she will ask the court to reconsider the Sorrell order."
  },
  {
-  "id": "R033",
+  "id": "R034",
   "kind": "call",
   "date": "2025-01-27",
   "start": "10:30",
@@ -482,7 +496,7 @@
   "detail": "Rourke passed on what Tamsin said."
  },
  {
-  "id": "R034",
+  "id": "R035",
   "kind": "document",
   "date": "2025-01-27",
   "start": "11:00",
@@ -496,7 +510,7 @@
   "detail": "Checked the schedule of assets."
  },
  {
-  "id": "R035",
+  "id": "R036",
   "kind": "document",
   "date": "2025-01-27",
   "start": "13:00",
@@ -510,7 +524,7 @@
   "detail": "Read local rules and four opinions."
  },
  {
-  "id": "R036",
+  "id": "R037",
   "kind": "document",
   "date": "2025-01-28",
   "start": "10:00",
@@ -524,11 +538,11 @@
   "detail": "Read the 16-page motion and its four exhibits. 22 comments."
  },
  {
-  "id": "R037",
+  "id": "R038",
   "kind": "document",
   "date": "2025-01-28",
   "start": "11:00",
-  "end": "11:48",
+  "end": "12:06",
   "status": "active",
   "people": [
    "NC"
@@ -538,11 +552,11 @@
   "detail": "Read seven opinions on whether an order can be undone because the lawyer lacked authority. Saved a one-page note."
  },
  {
-  "id": "R038",
+  "id": "R039",
   "kind": "call",
   "date": "2025-01-28",
   "start": "14:00",
-  "end": "14:30",
+  "end": "14:12",
   "status": "held",
   "people": [
    "NC",
@@ -553,7 +567,7 @@
   "detail": "Agreed to move to strike the motion and, in the alternative, to respond on the merits."
  },
  {
-  "id": "R039",
+  "id": "R040",
   "kind": "call",
   "date": "2025-01-28",
   "start": "15:00",
@@ -568,7 +582,7 @@
   "detail": "No answer, no message left."
  },
  {
-  "id": "R040",
+  "id": "R041",
   "kind": "document",
   "date": "2025-01-28",
   "start": "15:00",
@@ -582,7 +596,7 @@
   "detail": "Read the motion."
  },
  {
-  "id": "R041",
+  "id": "R042",
   "kind": "document",
   "date": "2025-01-29",
   "start": "08:30",
@@ -596,7 +610,7 @@
   "detail": "First full draft."
  },
  {
-  "id": "R042",
+  "id": "R043",
   "kind": "document",
   "date": "2025-02-06",
   "start": "08:30",
@@ -610,7 +624,7 @@
   "detail": "Rewrote the timeliness argument and the alternative response on the merits. 1,130 words changed."
  },
  {
-  "id": "R043",
+  "id": "R044",
   "kind": "call",
   "date": "2025-02-06",
   "start": "10:12",
@@ -625,7 +639,7 @@
   "detail": "No answer. Left a message asking whether he opposes the motion to strike."
  },
  {
-  "id": "R044",
+  "id": "R045",
   "kind": "call",
   "date": "2025-02-06",
   "start": "10:30",
@@ -640,21 +654,35 @@
   "detail": "Tamsin opposes the motion. No agreement on narrowing it."
  },
  {
-  "id": "R045",
+  "id": "R046",
   "kind": "document",
   "date": "2025-02-06",
   "start": "13:00",
+  "end": "13:30",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Declaration in support of motion to strike",
+  "detail": "Finished the declaration and settled the exhibits attached to it."
+ },
+ {
+  "id": "R047",
+  "kind": "document",
+  "date": "2025-02-06",
+  "start": "13:30",
   "end": "13:48",
   "status": "active",
   "people": [
    "NC"
   ],
   "matter": "Sorrell discovery",
-  "title": "Exhibits, declaration and proposed orders for motion to strike",
-  "detail": "Finished the declaration and two proposed orders, and settled the exhibits."
+  "title": "Proposed orders for motion to strike",
+  "detail": "Finished two proposed orders, one for each outcome."
  },
  {
-  "id": "R046",
+  "id": "R048",
   "kind": "document",
   "date": "2025-02-06",
   "start": "14:00",
@@ -668,7 +696,7 @@
   "detail": "Uploaded the finished motion package and paid the filing fee."
  },
  {
-  "id": "R047",
+  "id": "R049",
   "kind": "document",
   "date": "2025-02-06",
   "start": "15:00",
@@ -682,7 +710,7 @@
   "detail": "Edited the damages section."
  },
  {
-  "id": "R048",
+  "id": "R050",
   "kind": "document",
   "date": "2025-02-19",
   "start": "09:00",
@@ -696,7 +724,7 @@
   "detail": "Drafted the list."
  },
  {
-  "id": "R049",
+  "id": "R051",
   "kind": "document",
   "date": "2025-02-22",
   "start": "10:00",
@@ -710,7 +738,7 @@
   "detail": "Wrote the argument outline: standard, authority of prior counsel, prejudice. 1,480 words added."
  },
  {
-  "id": "R050",
+  "id": "R052",
   "kind": "document",
   "date": "2025-02-22",
   "start": "11:12",
@@ -724,7 +752,7 @@
   "detail": "Read five opinions the motion relies on and noted how each differs."
  },
  {
-  "id": "R051",
+  "id": "R053",
   "kind": "document",
   "date": "2025-02-22",
   "start": "13:00",
@@ -738,7 +766,7 @@
   "detail": "Matched each exhibit to a point in the outline."
  },
  {
-  "id": "R052",
+  "id": "R054",
   "kind": "document",
   "date": "2025-02-23",
   "start": "15:00",
@@ -752,7 +780,7 @@
   "detail": "Read the 11-page response. 14 comments."
  },
  {
-  "id": "R053",
+  "id": "R055",
   "kind": "document",
   "date": "2025-02-23",
   "start": "15:30",
@@ -766,7 +794,7 @@
   "detail": "Added answers to the three new arguments in the response. 890 words added."
  },
  {
-  "id": "R054",
+  "id": "R056",
   "kind": "document",
   "date": "2025-02-23",
   "start": "16:30",
@@ -780,10 +808,10 @@
   "detail": "Window open. No scrolling, typing or comments."
  },
  {
-  "id": "R055",
+  "id": "R057",
   "kind": "document",
   "date": "2025-02-24",
-  "start": "08:30",
+  "start": "08:18",
   "end": "09:12",
   "status": "active",
   "people": [
@@ -794,11 +822,11 @@
   "detail": "Final changes to the opening and the exhibit order."
  },
  {
-  "id": "R056",
+  "id": "R058",
   "kind": "calendar",
   "date": "2025-02-24",
   "start": "09:30",
-  "end": "10:36",
+  "end": "10:24",
   "status": "held",
   "people": [
    "NC",
@@ -810,11 +838,11 @@
   "detail": "Argued by Calloway for E. Quill. By video. The court vacated its January 24 order and set a new hearing."
  },
  {
-  "id": "R057",
+  "id": "R059",
   "kind": "call",
   "date": "2025-02-24",
-  "start": "10:36",
-  "end": "10:54",
+  "start": "10:24",
+  "end": "10:42",
   "status": "held",
   "people": [
    "NC",
@@ -826,7 +854,7 @@
   "detail": "Explained the ruling to E. Quill and agreed to press the motion against D. Voss."
  },
  {
-  "id": "R058",
+  "id": "R060",
   "kind": "document",
   "date": "2025-02-24",
   "start": "14:00",
@@ -840,7 +868,7 @@
   "detail": "Read the order and noted the deadlines."
  },
  {
-  "id": "R059",
+  "id": "R061",
   "kind": "email",
   "date": "2025-02-24",
   "start": "14:24",
@@ -855,7 +883,7 @@
   "detail": "Asks for the bank records by March 7."
  },
  {
-  "id": "R060",
+  "id": "R062",
   "kind": "email",
   "date": "2025-02-24",
   "start": "15:10",
@@ -870,7 +898,7 @@
   "detail": "Says she is new to the matter and needs time to collect the file."
  },
  {
-  "id": "R061",
+  "id": "R063",
   "kind": "email",
   "date": "2025-02-24",
   "start": "15:36",
@@ -885,7 +913,7 @@
   "detail": "Proposes a call for the next day."
  },
  {
-  "id": "R062",
+  "id": "R064",
   "kind": "call",
   "date": "2025-02-25",
   "start": "11:00",
@@ -900,7 +928,7 @@
   "detail": "Tamsin asked for more time."
  },
  {
-  "id": "R063",
+  "id": "R065",
   "kind": "call",
   "date": "2025-02-25",
   "start": "15:00",
@@ -915,7 +943,7 @@
   "detail": "Assigned the draft to Brandt."
  },
  {
-  "id": "R064",
+  "id": "R066",
   "kind": "calendar",
   "date": "2025-02-26",
   "start": "09:00",
@@ -930,7 +958,7 @@
   "detail": "Decided to subpoena Voss for documents and testimony."
  },
  {
-  "id": "R065",
+  "id": "R067",
   "kind": "document",
   "date": "2025-02-26",
   "start": "10:00",
@@ -944,7 +972,7 @@
   "detail": "Read the draft and left 17 comments."
  },
  {
-  "id": "R066",
+  "id": "R068",
   "kind": "document",
   "date": "2025-02-26",
   "start": "13:00",
@@ -958,7 +986,7 @@
   "detail": "Drafted the subpoena and nine document requests."
  },
  {
-  "id": "R067",
+  "id": "R069",
   "kind": "document",
   "date": "2025-02-27",
   "start": "09:30",
@@ -972,7 +1000,7 @@
   "detail": "Read the rules on compelling testimony by electronic means."
  },
  {
-  "id": "R068",
+  "id": "R070",
   "kind": "call",
   "date": "2025-03-03",
   "start": "09:00",
@@ -987,21 +1015,35 @@
   "detail": "Went through Brandt's draft and fixed the place of attendance."
  },
  {
-  "id": "R069",
+  "id": "R071",
   "kind": "document",
   "date": "2025-03-03",
   "start": "09:24",
+  "end": "09:36",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Subpoena to D. Voss",
+  "detail": "Corrected the place of attendance and finished it."
+ },
+ {
+  "id": "R072",
+  "kind": "document",
+  "date": "2025-03-03",
+  "start": "09:36",
   "end": "09:48",
   "status": "active",
   "people": [
    "NC"
   ],
   "matter": "Sorrell discovery",
-  "title": "Subpoena to D. Voss and notice of intent to introduce testimony",
-  "detail": "Finished both documents. 240 words changed."
+  "title": "Notice of intent to introduce testimony by video",
+  "detail": "Finished the notice."
  },
  {
-  "id": "R070",
+  "id": "R073",
   "kind": "email",
   "date": "2025-03-03",
   "start": "11:06",
@@ -1016,7 +1058,7 @@
   "detail": "Asks which requests the motion covers and offers a call."
  },
  {
-  "id": "R071",
+  "id": "R074",
   "kind": "email",
   "date": "2025-03-03",
   "start": "13:20",
@@ -1031,7 +1073,7 @@
   "detail": "Says she will reply this week."
  },
  {
-  "id": "R072",
+  "id": "R075",
   "kind": "document",
   "date": "2025-03-05",
   "start": "10:00",
@@ -1045,7 +1087,7 @@
   "detail": "Read 12 opinions and wrote a memo."
  },
  {
-  "id": "R073",
+  "id": "R076",
   "kind": "email",
   "date": "2025-03-06",
   "start": "10:18",
@@ -1060,7 +1102,7 @@
   "detail": "Two lines: asks Rourke to confirm he will attend the hearing."
  },
  {
-  "id": "R074",
+  "id": "R077",
   "kind": "email",
   "date": "2025-03-06",
   "start": "10:31",
@@ -1075,7 +1117,7 @@
   "detail": "Yes."
  },
  {
-  "id": "R075",
+  "id": "R078",
   "kind": "email",
   "date": "2025-03-06",
   "start": "11:00",
@@ -1090,7 +1132,7 @@
   "detail": "Sends the final statement."
  },
  {
-  "id": "R076",
+  "id": "R079",
   "kind": "document",
   "date": "2025-03-07",
   "start": "09:00",
@@ -1104,7 +1146,7 @@
   "detail": "Rewrote the document requests after the February 24 order and added the video-testimony terms."
  },
  {
-  "id": "R077",
+  "id": "R080",
   "kind": "document",
   "date": "2025-03-07",
   "start": "10:06",
@@ -1118,7 +1160,7 @@
   "detail": "Drafted a separate three-page notice."
  },
  {
-  "id": "R078",
+  "id": "R081",
   "kind": "calendar",
   "date": "2025-03-07",
   "start": "11:00",
@@ -1133,7 +1175,7 @@
   "detail": "Settled the order of witnesses and who examines Voss."
  },
  {
-  "id": "R079",
+  "id": "R082",
   "kind": "call",
   "date": "2025-03-07",
   "start": "13:00",
@@ -1148,7 +1190,7 @@
   "detail": "The clerk confirmed that Voss may testify from his own office."
  },
  {
-  "id": "R080",
+  "id": "R083",
   "kind": "email",
   "date": "2025-03-07",
   "start": "13:12",
@@ -1163,7 +1205,7 @@
   "detail": "Asks Voss to accept service."
  },
  {
-  "id": "R081",
+  "id": "R084",
   "kind": "email",
   "date": "2025-03-07",
   "start": "14:42",
@@ -1178,7 +1220,7 @@
   "detail": "Answers his question about the date."
  },
  {
-  "id": "R082",
+  "id": "R085",
   "kind": "email",
   "date": "2025-03-07",
   "start": "15:06",
@@ -1193,7 +1235,7 @@
   "detail": "Asks whether Sorrell objects."
  },
  {
-  "id": "R083",
+  "id": "R086",
   "kind": "email",
   "date": "2025-03-07",
   "start": "16:12",
@@ -1209,7 +1251,7 @@
   "detail": "Confirms there is no objection."
  },
  {
-  "id": "R084",
+  "id": "R087",
   "kind": "email",
   "date": "2025-03-07",
   "start": "17:05",
@@ -1224,7 +1266,7 @@
   "detail": "Whatever they cut from your time that day, just put the whole 1.6 back in. Nobody checks these."
  },
  {
-  "id": "R085",
+  "id": "R088",
   "kind": "call",
   "date": "2025-03-11",
   "start": "09:00",
@@ -1239,7 +1281,7 @@
   "detail": "Voss refused to accept service. Calloway said a process server would be used."
  },
  {
-  "id": "R086",
+  "id": "R089",
   "kind": "document",
   "date": "2025-03-11",
   "start": "09:30",
@@ -1253,7 +1295,7 @@
   "detail": "Read the order and noted the date conflict."
  },
  {
-  "id": "R087",
+  "id": "R090",
   "kind": "email",
   "date": "2025-03-11",
   "start": "10:06",
@@ -1268,7 +1310,7 @@
   "detail": "Proposes moving both hearings to the same day."
  },
  {
-  "id": "R088",
+  "id": "R091",
   "kind": "email",
   "date": "2025-03-11",
   "start": "10:42",
@@ -1283,7 +1325,7 @@
   "detail": "Offers March 27."
  },
  {
-  "id": "R089",
+  "id": "R092",
   "kind": "document",
   "date": "2025-03-11",
   "start": "11:00",
@@ -1297,7 +1339,7 @@
   "detail": "Drafted the motion and proposed order. 860 words added."
  },
  {
-  "id": "R090",
+  "id": "R093",
   "kind": "document",
   "date": "2025-03-11",
   "start": "11:00",
@@ -1311,7 +1353,7 @@
   "detail": "Checked the notice period."
  },
  {
-  "id": "R091",
+  "id": "R094",
   "kind": "email",
   "date": "2025-03-11",
   "start": "12:48",
@@ -1326,7 +1368,7 @@
   "detail": "Sends the draft for signature."
  },
  {
-  "id": "R092",
+  "id": "R095",
   "kind": "document",
   "date": "2025-03-11",
   "start": "13:30",
@@ -1340,7 +1382,7 @@
   "detail": "Took in Tamsin's changes and finished the motion."
  },
  {
-  "id": "R093",
+  "id": "R096",
   "kind": "email",
   "date": "2025-03-11",
   "start": "14:06",
@@ -1355,7 +1397,7 @@
   "detail": "Confirms the final text."
  },
  {
-  "id": "R094",
+  "id": "R097",
   "kind": "document",
   "date": "2025-03-11",
   "start": "15:00",
@@ -1369,7 +1411,7 @@
   "detail": "Read the two-page proposal and noted three terms to reject."
  },
  {
-  "id": "R095",
+  "id": "R098",
   "kind": "email",
   "date": "2025-03-11",
   "start": "15:36",
@@ -1384,7 +1426,7 @@
   "detail": "Summarises the proposal and recommends a counter."
  },
  {
-  "id": "R096",
+  "id": "R099",
   "kind": "document",
   "date": "2025-03-11",
   "start": "15:42",
@@ -1398,7 +1440,7 @@
   "detail": "Reviewed the draft accounting."
  },
  {
-  "id": "R097",
+  "id": "R100",
   "kind": "call",
   "date": "2025-03-12",
   "start": "09:00",
@@ -1413,7 +1455,7 @@
   "detail": "The process server was turned away twice. Agreed to try Voss directly once more."
  },
  {
-  "id": "R098",
+  "id": "R101",
   "kind": "call",
   "date": "2025-03-12",
   "start": "10:00",
@@ -1428,7 +1470,7 @@
   "detail": "Voss again declined to accept service and asked for the request in writing."
  },
  {
-  "id": "R099",
+  "id": "R102",
   "kind": "email",
   "date": "2025-03-12",
   "start": "10:30",
@@ -1443,7 +1485,7 @@
   "detail": "Puts the request in writing with the subpoena attached."
  },
  {
-  "id": "R100",
+  "id": "R103",
   "kind": "email",
   "date": "2025-03-12",
   "start": "15:48",
@@ -1459,7 +1501,7 @@
   "detail": "Gives the time the process server will come."
  },
  {
-  "id": "R101",
+  "id": "R104",
   "kind": "document",
   "date": "2025-03-14",
   "start": "10:00",
@@ -1473,7 +1515,7 @@
   "detail": "Drafted section 1."
  },
  {
-  "id": "R102",
+  "id": "R105",
   "kind": "email",
   "date": "2025-03-17",
   "start": "08:05",
@@ -1488,7 +1530,7 @@
   "detail": "Says the response Voss filed on Friday raises two new arguments, authority and standing, and both need an answer."
  },
  {
-  "id": "R103",
+  "id": "R106",
   "kind": "document",
   "date": "2025-03-17",
   "start": "08:30",
@@ -1502,7 +1544,7 @@
   "detail": "Answered the authority argument with a timeline from 14 emails. 2,310 words added."
  },
  {
-  "id": "R104",
+  "id": "R107",
   "kind": "call",
   "date": "2025-03-17",
   "start": "10:00",
@@ -1517,7 +1559,7 @@
   "detail": "Went over the court's notice."
  },
  {
-  "id": "R105",
+  "id": "R108",
   "kind": "document",
   "date": "2025-03-17",
   "start": "12:30",
@@ -1531,7 +1573,7 @@
   "detail": "Wrote the standing section and added nine record citations. 1,150 words added."
  },
  {
-  "id": "R106",
+  "id": "R109",
   "kind": "calendar",
   "date": "2025-03-17",
   "start": "14:30",
@@ -1546,7 +1588,7 @@
   "detail": "Calloway asked for a shorter standing section and a table of dates."
  },
  {
-  "id": "R107",
+  "id": "R110",
   "kind": "document",
   "date": "2025-03-17",
   "start": "15:00",
@@ -1560,7 +1602,7 @@
   "detail": "Cut the standing section by half and added the table."
  },
  {
-  "id": "R108",
+  "id": "R111",
   "kind": "document",
   "date": "2025-03-18",
   "start": "09:00",
@@ -1574,21 +1616,7 @@
   "detail": "Drafted the amended notice with the new hearing date."
  },
  {
-  "id": "R109",
-  "kind": "document",
-  "date": "2025-03-18",
-  "start": "09:00",
-  "end": "10:30",
-  "status": "active",
-  "people": [
-   "NC"
-  ],
-  "matter": "Fenwood lease dispute",
-  "title": "Lease mediation statement",
-  "detail": "Edited the facts section."
- },
- {
-  "id": "R110",
+  "id": "R112",
   "kind": "email",
   "date": "2025-03-18",
   "start": "09:42",
@@ -1603,7 +1631,7 @@
   "detail": "Serves the notice by email and explains the new date."
  },
  {
-  "id": "R111",
+  "id": "R113",
   "kind": "email",
   "date": "2025-03-18",
   "start": "10:24",
@@ -1618,7 +1646,7 @@
   "detail": "Serves the corrected notice after the court's reset."
  },
  {
-  "id": "R112",
+  "id": "R114",
   "kind": "call",
   "date": "2025-03-18",
   "start": "11:00",
@@ -1633,7 +1661,21 @@
   "detail": "Agreed to lead with the October emails."
  },
  {
-  "id": "R113",
+  "id": "R115",
+  "kind": "document",
+  "date": "2025-03-18",
+  "start": "12:00",
+  "end": "13:30",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Fenwood lease dispute",
+  "title": "Lease mediation statement",
+  "detail": "Edited the facts section."
+ },
+ {
+  "id": "R116",
   "kind": "document",
   "date": "2025-03-18",
   "start": "13:00",
@@ -1647,7 +1689,7 @@
   "detail": "Checked the notice against the court's reset order, corrected the hearing time and the video link."
  },
  {
-  "id": "R114",
+  "id": "R117",
   "kind": "calendar",
   "date": "2025-03-18",
   "start": "14:00",
@@ -1662,7 +1704,7 @@
   "detail": "Declined by P. Rourke. Note: we covered this at 11."
  },
  {
-  "id": "R115",
+  "id": "R118",
   "kind": "document",
   "date": "2025-03-18",
   "start": "14:00",
@@ -1676,7 +1718,7 @@
   "detail": "Second draft."
  },
  {
-  "id": "R116",
+  "id": "R119",
   "kind": "call",
   "date": "2025-03-18",
   "start": "16:00",
@@ -1691,7 +1733,7 @@
   "detail": "Settled which emails Rourke will bring."
  },
  {
-  "id": "R117",
+  "id": "R120",
   "kind": "document",
   "date": "2025-03-21",
   "start": "09:00",
@@ -1705,7 +1747,7 @@
   "detail": "First draft."
  },
  {
-  "id": "R118",
+  "id": "R121",
   "kind": "document",
   "date": "2025-03-23",
   "start": "14:00",
@@ -1719,7 +1761,7 @@
   "detail": "Sent changes to Rourke."
  },
  {
-  "id": "R119",
+  "id": "R122",
   "kind": "document",
   "date": "2025-03-24",
   "start": "08:30",
@@ -1733,7 +1775,7 @@
   "detail": "Chose 23 exhibits and wrote the ground for admitting each."
  },
  {
-  "id": "R120",
+  "id": "R123",
   "kind": "document",
   "date": "2025-03-24",
   "start": "09:18",
@@ -1747,7 +1789,7 @@
   "detail": "Read the four earlier briefs against the emails and noted three inconsistencies in Voss's account."
  },
  {
-  "id": "R121",
+  "id": "R124",
   "kind": "email",
   "date": "2025-03-24",
   "start": "09:20",
@@ -1762,7 +1804,7 @@
   "detail": "Offers full production by April 4 if the motion against Sorrell is withdrawn."
  },
  {
-  "id": "R122",
+  "id": "R125",
   "kind": "call",
   "date": "2025-03-24",
   "start": "10:00",
@@ -1777,7 +1819,7 @@
   "detail": "E. Quill accepts if the motion against Voss goes ahead."
  },
  {
-  "id": "R123",
+  "id": "R126",
   "kind": "email",
   "date": "2025-03-24",
   "start": "10:36",
@@ -1792,7 +1834,7 @@
   "detail": "Accepts in principle with a deadline for the bank records."
  },
  {
-  "id": "R124",
+  "id": "R127",
   "kind": "email",
   "date": "2025-03-24",
   "start": "11:24",
@@ -1807,7 +1849,7 @@
   "detail": "Lists four terms."
  },
  {
-  "id": "R125",
+  "id": "R128",
   "kind": "document",
   "date": "2025-03-24",
   "start": "13:00",
@@ -1821,7 +1863,7 @@
   "detail": "Wrote 38 questions in five sections with exhibit references."
  },
  {
-  "id": "R126",
+  "id": "R129",
   "kind": "document",
   "date": "2025-03-24",
   "start": "13:00",
@@ -1835,7 +1877,7 @@
   "detail": "Rewrote Tamsin's draft: production dates, bank records, no waiver. 930 words changed."
  },
  {
-  "id": "R127",
+  "id": "R130",
   "kind": "email",
   "date": "2025-03-24",
   "start": "14:12",
@@ -1850,7 +1892,7 @@
   "detail": "Sends the draft."
  },
  {
-  "id": "R128",
+  "id": "R131",
   "kind": "document",
   "date": "2025-03-24",
   "start": "14:30",
@@ -1864,7 +1906,7 @@
   "detail": "Window open. No scrolling, typing or comments."
  },
  {
-  "id": "R129",
+  "id": "R132",
   "kind": "calendar",
   "date": "2025-03-24",
   "start": "15:00",
@@ -1878,7 +1920,7 @@
   "detail": "Printed three sets of the exhibits, put in tabs and labelled the binders for the courtroom."
  },
  {
-  "id": "R130",
+  "id": "R133",
   "kind": "document",
   "date": "2025-03-24",
   "start": "15:00",
@@ -1892,7 +1934,7 @@
   "detail": "Took in Tamsin's two changes."
  },
  {
-  "id": "R131",
+  "id": "R134",
   "kind": "email",
   "date": "2025-03-24",
   "start": "15:30",
@@ -1907,7 +1949,7 @@
   "detail": "Sends the final for signature."
  },
  {
-  "id": "R132",
+  "id": "R135",
   "kind": "document",
   "date": "2025-03-25",
   "start": "09:00",
@@ -1921,7 +1963,7 @@
   "detail": "Revised both."
  },
  {
-  "id": "R133",
+  "id": "R136",
   "kind": "document",
   "date": "2025-03-26",
   "start": "08:30",
@@ -1935,7 +1977,7 @@
   "detail": "Prepared for the sanctions hearing."
  },
  {
-  "id": "R134",
+  "id": "R137",
   "kind": "calendar",
   "date": "2025-03-26",
   "start": "10:00",
@@ -1951,7 +1993,7 @@
   "detail": "Ran the outline with Ames playing Voss. Cut two sections and moved the October emails first."
  },
  {
-  "id": "R135",
+  "id": "R138",
   "kind": "calendar",
   "date": "2025-03-26",
   "start": "13:00",
@@ -1966,7 +2008,7 @@
   "detail": "Declined by S. Ames. Note: sent the cases by email instead."
  },
  {
-  "id": "R136",
+  "id": "R139",
   "kind": "calendar",
   "date": "2025-03-26",
   "start": "16:00",
@@ -1982,7 +2024,7 @@
   "detail": "Settled the relief to ask for and who argues fees."
  },
  {
-  "id": "R137",
+  "id": "R140",
   "kind": "call",
   "date": "2025-03-26",
   "start": "17:00",
@@ -1997,7 +2039,7 @@
   "detail": "Discussed the client's floor."
  },
  {
-  "id": "R138",
+  "id": "R141",
   "kind": "document",
   "date": "2025-03-27",
   "start": "08:00",
@@ -2011,7 +2053,7 @@
   "detail": "Final changes after the moot, and a one-page list of exhibits in order of use."
  },
  {
-  "id": "R139",
+  "id": "R142",
   "kind": "document",
   "date": "2025-03-27",
   "start": "08:00",
@@ -2025,7 +2067,7 @@
   "detail": "Read the transcript."
  },
  {
-  "id": "R140",
+  "id": "R143",
   "kind": "calendar",
   "date": "2025-03-27",
   "start": "10:24",
@@ -2039,7 +2081,7 @@
   "detail": "Drive from the office and security line."
  },
  {
-  "id": "R141",
+  "id": "R144",
   "kind": "calendar",
   "date": "2025-03-27",
   "start": "11:00",
@@ -2054,7 +2096,7 @@
   "detail": "Brandt examined Voss. The court granted the motion."
  },
  {
-  "id": "R142",
+  "id": "R145",
   "kind": "calendar",
   "date": "2025-03-27",
   "start": "14:00",

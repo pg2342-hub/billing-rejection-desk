@@ -31,6 +31,14 @@ function spans(records: MatterRecord[]): Span[] {
     .sort((a, b) => a[0] - b[0]);
 }
 
+/** True when two records cover some of the same minutes. Emails have a sent time but no length. */
+export function atTheSameTime(a: MatterRecord, b: MatterRecord): boolean {
+  return a.kind !== "email" && b.kind !== "email" && a.date === b.date && toMinutes(a.start) < toMinutes(b.end) && toMinutes(b.start) < toMinutes(a.end);
+}
+
+/** Whether a record shows someone working, whatever the matter. */
+export const showsWork = (r: MatterRecord) => COUNTED.has(r.status);
+
 /** Minutes covered by the records, counting overlapping work once. Emails add a flat amount each. */
 export function countedMinutes(records: MatterRecord[]): number {
   let total = records.filter((r) => r.kind === "email").length * MINUTES_PER_SENT_EMAIL;

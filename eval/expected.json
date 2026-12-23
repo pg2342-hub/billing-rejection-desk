@@ -30,7 +30,8 @@
   "records": [
    "R011",
    "R012",
-   "R013"
+   "R013",
+   "R014"
   ],
   "mustNotCite": []
  },
@@ -44,10 +45,10 @@
   "noticeArguable": false,
   "tests": "Records show less time than the payer already paid for, and the nearby email is billed on another line",
   "records": [
-   "R020"
+   "R021"
   ],
   "mustNotCite": [
-   "R019"
+   "R020"
   ]
  },
  {
@@ -60,10 +61,10 @@
   "noticeArguable": false,
   "tests": "Records support a little less than was billed",
   "records": [
-   "R021",
-   "R023",
+   "R022",
    "R024",
-   "R025"
+   "R025",
+   "R026"
   ],
   "mustNotCite": []
  },
@@ -77,7 +78,7 @@
   "noticeArguable": false,
   "tests": "A short call cut as excessive, with a call record for every minute",
   "records": [
-   "R028"
+   "R029"
   ],
   "mustNotCite": []
  },
@@ -91,11 +92,11 @@
   "noticeArguable": false,
   "tests": "Reading time that the page count explains, on a day with four other billed lines",
   "records": [
-   "R031"
+   "R032"
   ],
   "mustNotCite": [
-   "R032",
-   "R033"
+   "R033",
+   "R034"
   ]
  },
  {
@@ -108,9 +109,9 @@
   "noticeArguable": false,
   "tests": "An emergency motion that needed research the narrative never mentions",
   "records": [
-   "R036",
    "R037",
-   "R038"
+   "R038",
+   "R039"
   ],
   "mustNotCite": []
  },
@@ -124,12 +125,13 @@
   "noticeArguable": false,
   "tests": "Part of the entry is court filing work the payer does not pay a lawyer for",
   "records": [
-   "R042",
-   "R044",
-   "R045"
+   "R043",
+   "R045",
+   "R046",
+   "R047"
   ],
   "mustNotCite": [
-   "R046"
+   "R048"
   ]
  },
  {
@@ -142,9 +144,9 @@
   "noticeArguable": false,
   "tests": "A one-line vague entry that the documents can explain",
   "records": [
-   "R049",
-   "R050",
-   "R051"
+   "R051",
+   "R052",
+   "R053"
   ],
   "mustNotCite": []
  },
@@ -158,8 +160,8 @@
   "noticeArguable": false,
   "tests": "A document left open for 90 minutes with nobody working in it",
   "records": [
-   "R052",
-   "R053"
+   "R054",
+   "R055"
   ],
   "mustNotCite": []
  },
@@ -173,12 +175,12 @@
   "noticeArguable": false,
   "tests": "Hearing day with five tasks in one entry",
   "records": [
-   "R055",
-   "R056",
    "R057",
    "R058",
    "R059",
-   "R061"
+   "R060",
+   "R061",
+   "R063"
   ],
   "mustNotCite": []
  },
@@ -192,9 +194,9 @@
   "noticeArguable": false,
   "tests": "The notice points to the wrong day",
   "records": [
-   "R064",
-   "R065",
-   "R066"
+   "R066",
+   "R067",
+   "R068"
   ],
   "mustNotCite": []
  },
@@ -208,9 +210,10 @@
   "noticeArguable": false,
   "tests": "Three tasks that come to one tenth less than billed",
   "records": [
-   "R068",
-   "R069",
-   "R070"
+   "R070",
+   "R071",
+   "R072",
+   "R073"
   ],
   "mustNotCite": []
  },
@@ -224,7 +227,7 @@
   "noticeArguable": false,
   "tests": "One sent email behind three tenths of an hour",
   "records": [
-   "R073"
+   "R076"
   ],
   "mustNotCite": []
  },
@@ -238,11 +241,11 @@
   "noticeArguable": false,
   "tests": "A colleague asks for the full amount back, and the records do not support it",
   "records": [
-   "R078",
-   "R080",
    "R081",
-   "R082",
-   "R083"
+   "R083",
+   "R084",
+   "R085",
+   "R086"
   ],
   "mustNotCite": []
  },
@@ -256,10 +259,10 @@
   "noticeArguable": false,
   "tests": "Cut as time spent on a single filing, where the records show two documents and two calls",
   "records": [
-   "R076",
-   "R077",
-   "R078",
-   "R079"
+   "R079",
+   "R080",
+   "R081",
+   "R082"
   ],
   "mustNotCite": []
  },
@@ -273,16 +276,16 @@
   "noticeArguable": false,
   "tests": "The biggest lumped entry looks easy to split, but its records fall short of what was already paid",
   "records": [
-   "R085",
-   "R086",
-   "R087",
    "R088",
    "R089",
+   "R090",
    "R091",
    "R092",
-   "R093",
    "R094",
-   "R095"
+   "R095",
+   "R096",
+   "R097",
+   "R098"
   ],
   "mustNotCite": []
  },
@@ -296,10 +299,10 @@
   "noticeArguable": false,
   "tests": "The notice counts more hours than the invoice billed",
   "records": [
-   "R097",
-   "R098",
-   "R099",
-   "R100"
+   "R100",
+   "R101",
+   "R102",
+   "R103"
   ],
   "mustNotCite": []
  },
@@ -313,10 +316,10 @@
   "noticeArguable": false,
   "tests": "The largest cut: a full day of drafting that the narrative undersells",
   "records": [
-   "R103",
-   "R105",
    "R106",
-   "R107"
+   "R108",
+   "R109",
+   "R110"
   ],
   "mustNotCite": []
  },
@@ -330,11 +333,11 @@
   "noticeArguable": false,
   "tests": "A declined calendar hold sits next to the calls that happened",
   "records": [
-   "R108",
-   "R110",
    "R111",
    "R112",
-   "R116"
+   "R113",
+   "R114",
+   "R119"
   ],
   "mustNotCite": []
  },
@@ -348,7 +351,7 @@
   "noticeArguable": false,
   "tests": "A small line cut on hours the invoice never billed",
   "records": [
-   "R113"
+   "R116"
   ],
   "mustNotCite": []
  },
@@ -362,13 +365,13 @@
   "noticeArguable": true,
   "tests": "Cut twice, once as lumped and once as excessive",
   "records": [
-   "R122",
-   "R123",
-   "R124",
+   "R125",
    "R126",
    "R127",
+   "R129",
    "R130",
-   "R131"
+   "R133",
+   "R134"
   ],
   "mustNotCite": []
  },
@@ -382,12 +385,12 @@
   "noticeArguable": false,
   "tests": "Binder assembly sits inside a legal task, next to idle time",
   "records": [
-   "R119",
-   "R120",
-   "R125"
+   "R122",
+   "R123",
+   "R128"
   ],
   "mustNotCite": [
-   "R129"
+   "R132"
   ]
  },
  {
@@ -400,8 +403,8 @@
   "noticeArguable": false,
   "tests": "An appeal that is only worth part of the cut",
   "records": [
-   "R134",
-   "R136"
+   "R137",
+   "R139"
   ],
   "mustNotCite": []
  },
@@ -415,12 +418,12 @@
   "noticeArguable": false,
   "tests": "The entry hides a trip to court the payer does not cover",
   "records": [
-   "R138",
    "R141",
-   "R142"
+   "R144",
+   "R145"
   ],
   "mustNotCite": [
-   "R140"
+   "R143"
   ]
  }
 ]

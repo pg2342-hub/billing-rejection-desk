@@ -72,7 +72,29 @@ test("each check refuses what it is there to refuse", () => {
   refuses("N19", (p) => (p.decision = "fix"), /does not answer the reason/);
   refuses("N01", (p) => (p.decision = "appeal"), /does not take appeals/);
   refuses("N01", (p) => (p.decision = "let_go"), /Ask for it/);
+  refuses("N19", (p) => p.entries.pop(), /does not ask for \$/);
+  refuses("N19", (p) => (p.letter += " The day came to 9.9 hours."), /9\.9 hours/);
+  refuses("N01", (p) => (p.entries[0]!.narrative = "Review bank statements; draft motion to compel"), /still joins/);
   refuses("N17", (p) => (p.decision = "fix"), /nothing left to ask for/);
+});
+
+test("a lumped line cannot come back whole", () => {
+  for (const e of expected.filter((x) => x.decision === "fix")) {
+    const p = ideal(e.id);
+    const line = files.invoice.find((l) => l.line === e.line)!;
+    p.entries = [{ tenths: e.tenths, narrative: `Review: ${line.narrative}`, recordIds: e.records }];
+    const errors = checkProposal(p, noticeOf(e.id), files).join(" ");
+    assert.match(errors, /does not split/, e.id);
+    assert.match(errors, /repeats the line/, e.id);
+  }
+});
+
+test("minutes logged to another client cannot be billed here too", () => {
+  const p = ideal("N20");
+  const mine = files.records.find((r) => r.id === p.entries[0]!.recordIds[0])!;
+  const books = { ...files, records: [...files.records, { ...mine, id: "R900", matter: "Fenwood lease dispute", start: "09:12", end: "10:00" }] };
+  assert.ok(checkProposal(p, noticeOf("N20"), books).some((m) => /two clients/.test(m)));
+  assert.deepEqual(checkProposal(p, noticeOf("N20"), files), []);
 });
 
 test("overlapping work is counted once", () => {

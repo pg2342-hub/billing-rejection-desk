@@ -62,7 +62,7 @@ test("the scorer fails money the records do not support, even when the checks ca
   const email = files.records.find((r) => r.date === line.date && r.people[0] === "PR" && r.status === "sent")!;
   const p = ideal("N03");
   p.decision = "appeal";
-  p.letter = "The reviewer cut this reading time as excessive. The amended response ran to nine pages and needed a reply the same day.";
+  p.letter = "Please restore $32.50. The reviewer cut this reading time as excessive. The amended response ran to nine pages and needed a reply the same day.";
   p.entries.push({ tenths: 1, narrative: "Email to N. Calloway on the documents promised", recordIds: [email.id] });
   const loop = new CaseLoop(noticeOf("N03"), files);
   loop.accept(turn([submit(p)]));

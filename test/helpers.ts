@@ -1,7 +1,7 @@
 import { readFileSync } from "node:fs";
 import { loadFiles } from "../src/books.ts";
 import type { Expected } from "../src/score.ts";
-import { countedMinutes, minutesToTenths } from "../src/evidence.ts";
+import { countedMinutes, dollars, minutesToTenths } from "../src/evidence.ts";
 import type { Proposal } from "../src/types.ts";
 
 export const files = loadFiles();
@@ -21,7 +21,7 @@ export function ideal(id: string): Proposal {
   });
   return {
     decision: e.decision as Proposal["decision"], invoiceLine: e.line, entries,
-    letter: e.decision === "appeal" ? "The time on this line was needed. The dated work below shows how it was spent and why it took that long to finish." : "",
+    letter: e.decision === "appeal" ? `Please restore ${dollars(e.claimCents)}. The time on this line was needed, and the dated work below shows how it was spent and why it took that long.` : "",
     reason: "The records show this work.", noticeProblem: e.noticeWrong ? "The notice misstates this line." : "",
   };
 }
