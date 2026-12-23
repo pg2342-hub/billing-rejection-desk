@@ -1,0 +1,2071 @@
+[
+ {
+  "id": "R001",
+  "kind": "document",
+  "date": "2024-11-20",
+  "start": "09:00",
+  "end": "10:12",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Sorrell production, first set",
+  "detail": "Read 212 pages of bank statements and text messages produced for L. Sorrell. Left 31 notes marking gaps."
+ },
+ {
+  "id": "R002",
+  "kind": "document",
+  "date": "2024-11-20",
+  "start": "10:12",
+  "end": "10:48",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Sorrell objections to document requests",
+  "detail": "Read the objections D. Voss served with the production. Marked objections 4, 7 and 9 as untimely."
+ },
+ {
+  "id": "R003",
+  "kind": "email",
+  "date": "2024-11-20",
+  "start": "10:54",
+  "end": "10:54",
+  "status": "sent",
+  "people": [
+   "NC",
+   "PR",
+   "D. Voss"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Missing bank records in the Sorrell production",
+  "detail": "Lists the months that are missing and asks when they will be produced."
+ },
+ {
+  "id": "R004",
+  "kind": "email",
+  "date": "2024-11-20",
+  "start": "11:48",
+  "end": "11:48",
+  "status": "sent",
+  "people": [
+   "NC",
+   "PR"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Grounds for sanctions if Sorrell does not supplement",
+  "detail": "Proposes a motion to compel with a request for fees."
+ },
+ {
+  "id": "R005",
+  "kind": "document",
+  "date": "2024-11-20",
+  "start": "13:00",
+  "end": "14:30",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Motion to compel and for sanctions, version 1",
+  "detail": "Created the draft: background, the 2004 requests, argument sections 1 and 2. 1,940 words added."
+ },
+ {
+  "id": "R006",
+  "kind": "document",
+  "date": "2024-11-20",
+  "start": "15:00",
+  "end": "15:30",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Motion to compel and for sanctions, version 2",
+  "detail": "Added the fee request and the proposed relief. 610 words added."
+ },
+ {
+  "id": "R007",
+  "kind": "call",
+  "date": "2024-11-20",
+  "start": "16:00",
+  "end": "16:36",
+  "status": "held",
+  "people": [
+   "NC",
+   "L. Marsh"
+  ],
+  "matter": "Fenwood lease dispute",
+  "title": "Lease holdover position",
+  "detail": "Discussed the landlord's notice."
+ },
+ {
+  "id": "R008",
+  "kind": "document",
+  "date": "2024-11-21",
+  "start": "09:00",
+  "end": "12:30",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Motion to compel and for sanctions, version 3",
+  "detail": "Restructured the argument."
+ },
+ {
+  "id": "R009",
+  "kind": "document",
+  "date": "2024-12-12",
+  "start": "09:00",
+  "end": "13:00",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Reply in support of motion to compel, version 1",
+  "detail": "First full draft."
+ },
+ {
+  "id": "R010",
+  "kind": "document",
+  "date": "2024-12-12",
+  "start": "10:00",
+  "end": "11:00",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Reply in support of motion to compel, comments",
+  "detail": "Left 24 comments for T. Brandt."
+ },
+ {
+  "id": "R011",
+  "kind": "document",
+  "date": "2024-12-13",
+  "start": "09:00",
+  "end": "10:00",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Reply in support of motion to compel, version 3",
+  "detail": "Revised sections 1 to 3 to answer the late-objection argument. 720 words changed."
+ },
+ {
+  "id": "R012",
+  "kind": "document",
+  "date": "2024-12-13",
+  "start": "10:30",
+  "end": "11:00",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Declaration, exhibits A to F and proposed orders for reply",
+  "detail": "Drafted a two-page declaration, chose six exhibits and wrote two proposed orders."
+ },
+ {
+  "id": "R013",
+  "kind": "call",
+  "date": "2024-12-13",
+  "start": "14:00",
+  "end": "14:24",
+  "status": "held",
+  "people": [
+   "TB",
+   "D. Voss"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Call with D. Voss on the Sorrell production",
+  "detail": "Voss said he could not commit to a production date. Brandt said the motion would go ahead unless documents arrived by December 16."
+ },
+ {
+  "id": "R014",
+  "kind": "calendar",
+  "date": "2024-12-13",
+  "start": "15:00",
+  "end": "15:30",
+  "status": "cancelled",
+  "people": [
+   "NC",
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Reply brief: talk through edits",
+  "detail": "Cancelled by N. Calloway at 14:52. Note: comments are in the draft, no need to meet."
+ },
+ {
+  "id": "R015",
+  "kind": "document",
+  "date": "2024-12-13",
+  "start": "15:30",
+  "end": "16:42",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Orrin supply contract",
+  "title": "Supplier default notice",
+  "detail": "Drafted the notice letter."
+ },
+ {
+  "id": "R016",
+  "kind": "call",
+  "date": "2024-12-16",
+  "start": "16:30",
+  "end": "16:48",
+  "status": "held",
+  "people": [
+   "NC",
+   "PR"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Sorrell's continued default",
+  "detail": "Agreed to press the motion."
+ },
+ {
+  "id": "R017",
+  "kind": "document",
+  "date": "2024-12-17",
+  "start": "09:30",
+  "end": "11:30",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Orrin supply contract",
+  "title": "Supplier default notice",
+  "detail": "First draft."
+ },
+ {
+  "id": "R018",
+  "kind": "email",
+  "date": "2024-12-17",
+  "start": "10:40",
+  "end": "10:40",
+  "status": "received",
+  "people": [
+   "D. Voss",
+   "NC",
+   "PR"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Sorrell documents",
+  "detail": "Says a small number of documents will be produced this week."
+ },
+ {
+  "id": "R019",
+  "kind": "email",
+  "date": "2024-12-17",
+  "start": "11:12",
+  "end": "11:12",
+  "status": "sent",
+  "people": [
+   "PR",
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Re: Voss says very limited documents are coming",
+  "detail": "Says the promised documents will not cure the default and the motion should go ahead."
+ },
+ {
+  "id": "R020",
+  "kind": "document",
+  "date": "2024-12-17",
+  "start": "16:00",
+  "end": "16:18",
+  "status": "active",
+  "people": [
+   "PR"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Sorrell amended response to motion to compel",
+  "detail": "Read all 9 pages. Three comments."
+ },
+ {
+  "id": "R021",
+  "kind": "document",
+  "date": "2025-01-08",
+  "start": "08:30",
+  "end": "09:00",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Sorrell text messages, produced January 8",
+  "detail": "Read 64 messages between L. Sorrell and Helena about the Tern Hollow loan. Flagged 11."
+ },
+ {
+  "id": "R022",
+  "kind": "document",
+  "date": "2025-01-08",
+  "start": "09:00",
+  "end": "09:48",
+  "status": "active",
+  "people": [
+   "PR"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Sorrell exhibit list and exhibits",
+  "detail": "Read the exhibits."
+ },
+ {
+  "id": "R023",
+  "kind": "call",
+  "date": "2025-01-08",
+  "start": "10:00",
+  "end": "10:18",
+  "status": "held",
+  "people": [
+   "NC",
+   "PR"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "New Sorrell text messages",
+  "detail": "Agreed to use three of the messages at the hearing."
+ },
+ {
+  "id": "R024",
+  "kind": "document",
+  "date": "2025-01-08",
+  "start": "11:00",
+  "end": "11:18",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Exhibit list for motion to compel hearing",
+  "detail": "Chose five new exhibits and wrote the purpose of each. Final version before the filing deadline."
+ },
+ {
+  "id": "R025",
+  "kind": "email",
+  "date": "2025-01-08",
+  "start": "11:30",
+  "end": "11:30",
+  "status": "sent",
+  "people": [
+   "NC",
+   "D. Voss"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Status of remaining Sorrell production",
+  "detail": "Asks whether the bank records will arrive before the hearing."
+ },
+ {
+  "id": "R026",
+  "kind": "call",
+  "date": "2025-01-08",
+  "start": "13:00",
+  "end": "13:24",
+  "status": "held",
+  "people": [
+   "NC",
+   "L. Marsh"
+  ],
+  "matter": "Fenwood lease dispute",
+  "title": "Lease mediation dates",
+  "detail": "Compared calendars."
+ },
+ {
+  "id": "R027",
+  "kind": "email",
+  "date": "2025-01-09",
+  "start": "08:47",
+  "end": "08:47",
+  "status": "received",
+  "people": [
+   "D. Voss",
+   "NC",
+   "PR"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Request to continue the January hearing",
+  "detail": "Says L. Sorrell is unavailable and asks both lawyers to join a call that morning."
+ },
+ {
+  "id": "R028",
+  "kind": "call",
+  "date": "2025-01-09",
+  "start": "09:12",
+  "end": "09:36",
+  "status": "held",
+  "people": [
+   "NC",
+   "PR",
+   "D. Voss"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Continuance of the motion to compel hearing",
+  "detail": "Voss asked for two weeks. Calloway and Rourke offered one week if the bank records came first. No agreement."
+ },
+ {
+  "id": "R029",
+  "kind": "document",
+  "date": "2025-01-25",
+  "start": "10:00",
+  "end": "12:30",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Fee application and declaration",
+  "detail": "Drafted both."
+ },
+ {
+  "id": "R030",
+  "kind": "email",
+  "date": "2025-01-27",
+  "start": "08:20",
+  "end": "08:20",
+  "status": "received",
+  "people": [
+   "NC",
+   "PR"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Fee application format",
+  "detail": "Asks Rourke to read the fee application and sanctions order from the earlier case before she files ours, because the same court cut that one."
+ },
+ {
+  "id": "R031",
+  "kind": "document",
+  "date": "2025-01-27",
+  "start": "09:00",
+  "end": "09:24",
+  "status": "active",
+  "people": [
+   "PR"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Fee application and order on sanctions award, earlier case",
+  "detail": "Read the 21-page application and the 17-page order. Six comments on how the court treated lumped entries."
+ },
+ {
+  "id": "R032",
+  "kind": "call",
+  "date": "2025-01-27",
+  "start": "10:00",
+  "end": "10:18",
+  "status": "held",
+  "people": [
+   "PR",
+   "G. Tamsin"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Motion for reconsideration",
+  "detail": "Tamsin said she will ask the court to reconsider the Sorrell order."
+ },
+ {
+  "id": "R033",
+  "kind": "call",
+  "date": "2025-01-27",
+  "start": "10:30",
+  "end": "10:42",
+  "status": "held",
+  "people": [
+   "PR",
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Tamsin's grounds for reconsideration",
+  "detail": "Rourke passed on what Tamsin said."
+ },
+ {
+  "id": "R034",
+  "kind": "document",
+  "date": "2025-01-27",
+  "start": "11:00",
+  "end": "12:00",
+  "status": "active",
+  "people": [
+   "PR"
+  ],
+  "matter": "Tidewell estate",
+  "title": "Estate accounting",
+  "detail": "Checked the schedule of assets."
+ },
+ {
+  "id": "R035",
+  "kind": "document",
+  "date": "2025-01-27",
+  "start": "13:00",
+  "end": "14:00",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Research: withdrawal and substitution of counsel",
+  "detail": "Read local rules and four opinions."
+ },
+ {
+  "id": "R036",
+  "kind": "document",
+  "date": "2025-01-28",
+  "start": "10:00",
+  "end": "10:48",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Sorrell emergency motion to reconsider",
+  "detail": "Read the 16-page motion and its four exhibits. 22 comments."
+ },
+ {
+  "id": "R037",
+  "kind": "document",
+  "date": "2025-01-28",
+  "start": "11:00",
+  "end": "11:48",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Research: reconsideration standard and authority of prior counsel",
+  "detail": "Read seven opinions on whether an order can be undone because the lawyer lacked authority. Saved a one-page note."
+ },
+ {
+  "id": "R038",
+  "kind": "call",
+  "date": "2025-01-28",
+  "start": "14:00",
+  "end": "14:30",
+  "status": "held",
+  "people": [
+   "NC",
+   "PR"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Response to emergency motion to reconsider",
+  "detail": "Agreed to move to strike the motion and, in the alternative, to respond on the merits."
+ },
+ {
+  "id": "R039",
+  "kind": "call",
+  "date": "2025-01-28",
+  "start": "15:00",
+  "end": "15:00",
+  "status": "no answer",
+  "people": [
+   "NC",
+   "D. Voss"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Call to D. Voss",
+  "detail": "No answer, no message left."
+ },
+ {
+  "id": "R040",
+  "kind": "document",
+  "date": "2025-01-28",
+  "start": "15:00",
+  "end": "15:30",
+  "status": "active",
+  "people": [
+   "PR"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Sorrell motion for reconsideration",
+  "detail": "Read the motion."
+ },
+ {
+  "id": "R041",
+  "kind": "document",
+  "date": "2025-01-29",
+  "start": "08:30",
+  "end": "13:30",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Response to motion to reconsider, version 1",
+  "detail": "First full draft."
+ },
+ {
+  "id": "R042",
+  "kind": "document",
+  "date": "2025-02-06",
+  "start": "08:30",
+  "end": "10:00",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Motion to strike and alternative response, version 4",
+  "detail": "Rewrote the timeliness argument and the alternative response on the merits. 1,130 words changed."
+ },
+ {
+  "id": "R043",
+  "kind": "call",
+  "date": "2025-02-06",
+  "start": "10:12",
+  "end": "10:12",
+  "status": "no answer",
+  "people": [
+   "NC",
+   "D. Voss"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Call to D. Voss",
+  "detail": "No answer. Left a message asking whether he opposes the motion to strike."
+ },
+ {
+  "id": "R044",
+  "kind": "call",
+  "date": "2025-02-06",
+  "start": "10:30",
+  "end": "10:48",
+  "status": "held",
+  "people": [
+   "NC",
+   "G. Tamsin"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Conference on motion to strike",
+  "detail": "Tamsin opposes the motion. No agreement on narrowing it."
+ },
+ {
+  "id": "R045",
+  "kind": "document",
+  "date": "2025-02-06",
+  "start": "13:00",
+  "end": "13:48",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Exhibits, declaration and proposed orders for motion to strike",
+  "detail": "Finished the declaration and two proposed orders, and settled the exhibits."
+ },
+ {
+  "id": "R046",
+  "kind": "document",
+  "date": "2025-02-06",
+  "start": "14:00",
+  "end": "14:12",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Court filing portal",
+  "detail": "Uploaded the finished motion package and paid the filing fee."
+ },
+ {
+  "id": "R047",
+  "kind": "document",
+  "date": "2025-02-06",
+  "start": "15:00",
+  "end": "16:00",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Fenwood lease dispute",
+  "title": "Lease mediation statement",
+  "detail": "Edited the damages section."
+ },
+ {
+  "id": "R048",
+  "kind": "document",
+  "date": "2025-02-19",
+  "start": "09:00",
+  "end": "10:30",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Witness and exhibit list for February 24",
+  "detail": "Drafted the list."
+ },
+ {
+  "id": "R049",
+  "kind": "document",
+  "date": "2025-02-22",
+  "start": "10:00",
+  "end": "11:12",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Hearing outline: motion to reconsider",
+  "detail": "Wrote the argument outline: standard, authority of prior counsel, prejudice. 1,480 words added."
+ },
+ {
+  "id": "R050",
+  "kind": "document",
+  "date": "2025-02-22",
+  "start": "11:12",
+  "end": "11:48",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Cases cited in Sorrell motion to reconsider",
+  "detail": "Read five opinions the motion relies on and noted how each differs."
+ },
+ {
+  "id": "R051",
+  "kind": "document",
+  "date": "2025-02-22",
+  "start": "13:00",
+  "end": "13:18",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Exhibit notes for February 24 hearing",
+  "detail": "Matched each exhibit to a point in the outline."
+ },
+ {
+  "id": "R052",
+  "kind": "document",
+  "date": "2025-02-23",
+  "start": "15:00",
+  "end": "15:30",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Sorrell response to motion to strike",
+  "detail": "Read the 11-page response. 14 comments."
+ },
+ {
+  "id": "R053",
+  "kind": "document",
+  "date": "2025-02-23",
+  "start": "15:30",
+  "end": "16:30",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Hearing outline: motion to reconsider",
+  "detail": "Added answers to the three new arguments in the response. 890 words added."
+ },
+ {
+  "id": "R054",
+  "kind": "document",
+  "date": "2025-02-23",
+  "start": "16:30",
+  "end": "18:00",
+  "status": "idle",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Hearing outline: motion to reconsider",
+  "detail": "Window open. No scrolling, typing or comments."
+ },
+ {
+  "id": "R055",
+  "kind": "document",
+  "date": "2025-02-24",
+  "start": "08:30",
+  "end": "09:12",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Hearing outline: motion to reconsider",
+  "detail": "Final changes to the opening and the exhibit order."
+ },
+ {
+  "id": "R056",
+  "kind": "calendar",
+  "date": "2025-02-24",
+  "start": "09:30",
+  "end": "10:36",
+  "status": "held",
+  "people": [
+   "NC",
+   "PR",
+   "G. Tamsin"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Hearing: motion to reconsider",
+  "detail": "Argued by Calloway for E. Quill. By video. The court vacated its January 24 order and set a new hearing."
+ },
+ {
+  "id": "R057",
+  "kind": "call",
+  "date": "2025-02-24",
+  "start": "10:36",
+  "end": "10:54",
+  "status": "held",
+  "people": [
+   "NC",
+   "PR",
+   "E. Quill"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "After the hearing",
+  "detail": "Explained the ruling to E. Quill and agreed to press the motion against D. Voss."
+ },
+ {
+  "id": "R058",
+  "kind": "document",
+  "date": "2025-02-24",
+  "start": "14:00",
+  "end": "14:12",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Order setting hearing on motions to compel and for sanctions",
+  "detail": "Read the order and noted the deadlines."
+ },
+ {
+  "id": "R059",
+  "kind": "email",
+  "date": "2025-02-24",
+  "start": "14:24",
+  "end": "14:24",
+  "status": "sent",
+  "people": [
+   "NC",
+   "G. Tamsin"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Sorrell production after today's hearing",
+  "detail": "Asks for the bank records by March 7."
+ },
+ {
+  "id": "R060",
+  "kind": "email",
+  "date": "2025-02-24",
+  "start": "15:10",
+  "end": "15:10",
+  "status": "received",
+  "people": [
+   "G. Tamsin",
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Re: Sorrell production after today's hearing",
+  "detail": "Says she is new to the matter and needs time to collect the file."
+ },
+ {
+  "id": "R061",
+  "kind": "email",
+  "date": "2025-02-24",
+  "start": "15:36",
+  "end": "15:36",
+  "status": "sent",
+  "people": [
+   "NC",
+   "G. Tamsin"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Re: Sorrell production after today's hearing",
+  "detail": "Proposes a call for the next day."
+ },
+ {
+  "id": "R062",
+  "kind": "call",
+  "date": "2025-02-25",
+  "start": "11:00",
+  "end": "11:30",
+  "status": "held",
+  "people": [
+   "NC",
+   "G. Tamsin"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Pending motion to compel",
+  "detail": "Tamsin asked for more time."
+ },
+ {
+  "id": "R063",
+  "kind": "call",
+  "date": "2025-02-25",
+  "start": "15:00",
+  "end": "15:18",
+  "status": "held",
+  "people": [
+   "NC",
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Voss subpoena",
+  "detail": "Assigned the draft to Brandt."
+ },
+ {
+  "id": "R064",
+  "kind": "calendar",
+  "date": "2025-02-26",
+  "start": "09:00",
+  "end": "09:18",
+  "status": "held",
+  "people": [
+   "NC",
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Subpoena for D. Voss",
+  "detail": "Decided to subpoena Voss for documents and testimony."
+ },
+ {
+  "id": "R065",
+  "kind": "document",
+  "date": "2025-02-26",
+  "start": "10:00",
+  "end": "10:36",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Motion to strike, comments",
+  "detail": "Read the draft and left 17 comments."
+ },
+ {
+  "id": "R066",
+  "kind": "document",
+  "date": "2025-02-26",
+  "start": "13:00",
+  "end": "14:00",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Subpoena and document request to D. Voss, version 1",
+  "detail": "Drafted the subpoena and nine document requests."
+ },
+ {
+  "id": "R067",
+  "kind": "document",
+  "date": "2025-02-27",
+  "start": "09:30",
+  "end": "10:48",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Research: subpoena for testimony by video",
+  "detail": "Read the rules on compelling testimony by electronic means."
+ },
+ {
+  "id": "R068",
+  "kind": "call",
+  "date": "2025-03-03",
+  "start": "09:00",
+  "end": "09:24",
+  "status": "held",
+  "people": [
+   "NC",
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Voss subpoena and notice of video testimony",
+  "detail": "Went through Brandt's draft and fixed the place of attendance."
+ },
+ {
+  "id": "R069",
+  "kind": "document",
+  "date": "2025-03-03",
+  "start": "09:24",
+  "end": "09:48",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Subpoena to D. Voss and notice of intent to introduce testimony",
+  "detail": "Finished both documents. 240 words changed."
+ },
+ {
+  "id": "R070",
+  "kind": "email",
+  "date": "2025-03-03",
+  "start": "11:06",
+  "end": "11:06",
+  "status": "sent",
+  "people": [
+   "NC",
+   "G. Tamsin"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Sorrell motion for protective order",
+  "detail": "Asks which requests the motion covers and offers a call."
+ },
+ {
+  "id": "R071",
+  "kind": "email",
+  "date": "2025-03-03",
+  "start": "13:20",
+  "end": "13:20",
+  "status": "received",
+  "people": [
+   "G. Tamsin",
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Re: Sorrell motion for protective order",
+  "detail": "Says she will reply this week."
+ },
+ {
+  "id": "R072",
+  "kind": "document",
+  "date": "2025-03-05",
+  "start": "10:00",
+  "end": "11:54",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Research: apparent authority of counsel",
+  "detail": "Read 12 opinions and wrote a memo."
+ },
+ {
+  "id": "R073",
+  "kind": "email",
+  "date": "2025-03-06",
+  "start": "10:18",
+  "end": "10:18",
+  "status": "sent",
+  "people": [
+   "NC",
+   "PR"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Sorrell motion hearing",
+  "detail": "Two lines: asks Rourke to confirm he will attend the hearing."
+ },
+ {
+  "id": "R074",
+  "kind": "email",
+  "date": "2025-03-06",
+  "start": "10:31",
+  "end": "10:31",
+  "status": "received",
+  "people": [
+   "PR",
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Re: Sorrell motion hearing",
+  "detail": "Yes."
+ },
+ {
+  "id": "R075",
+  "kind": "email",
+  "date": "2025-03-06",
+  "start": "11:00",
+  "end": "11:00",
+  "status": "sent",
+  "people": [
+   "NC",
+   "L. Marsh"
+  ],
+  "matter": "Fenwood lease dispute",
+  "title": "Lease mediation statement",
+  "detail": "Sends the final statement."
+ },
+ {
+  "id": "R076",
+  "kind": "document",
+  "date": "2025-03-07",
+  "start": "09:00",
+  "end": "10:00",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Subpoena for documents and testimony to D. Voss, versions 2 to 4",
+  "detail": "Rewrote the document requests after the February 24 order and added the video-testimony terms."
+ },
+ {
+  "id": "R077",
+  "kind": "document",
+  "date": "2025-03-07",
+  "start": "10:06",
+  "end": "10:36",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Notice of testimony by video",
+  "detail": "Drafted a separate three-page notice."
+ },
+ {
+  "id": "R078",
+  "kind": "calendar",
+  "date": "2025-03-07",
+  "start": "11:00",
+  "end": "11:30",
+  "status": "held",
+  "people": [
+   "NC",
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Strategy: Voss subpoena and compel hearing",
+  "detail": "Settled the order of witnesses and who examines Voss."
+ },
+ {
+  "id": "R079",
+  "kind": "call",
+  "date": "2025-03-07",
+  "start": "13:00",
+  "end": "13:18",
+  "status": "held",
+  "people": [
+   "TB",
+   "Court clerk"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Place of attendance for a video witness",
+  "detail": "The clerk confirmed that Voss may testify from his own office."
+ },
+ {
+  "id": "R080",
+  "kind": "email",
+  "date": "2025-03-07",
+  "start": "13:12",
+  "end": "13:12",
+  "status": "sent",
+  "people": [
+   "NC",
+   "D. Voss"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Subpoena for the sanctions hearing",
+  "detail": "Asks Voss to accept service."
+ },
+ {
+  "id": "R081",
+  "kind": "email",
+  "date": "2025-03-07",
+  "start": "14:42",
+  "end": "14:42",
+  "status": "sent",
+  "people": [
+   "NC",
+   "D. Voss"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Re: Subpoena for the sanctions hearing",
+  "detail": "Answers his question about the date."
+ },
+ {
+  "id": "R082",
+  "kind": "email",
+  "date": "2025-03-07",
+  "start": "15:06",
+  "end": "15:06",
+  "status": "sent",
+  "people": [
+   "NC",
+   "G. Tamsin"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Notice of testimony by video",
+  "detail": "Asks whether Sorrell objects."
+ },
+ {
+  "id": "R083",
+  "kind": "email",
+  "date": "2025-03-07",
+  "start": "16:12",
+  "end": "16:12",
+  "status": "sent",
+  "people": [
+   "NC",
+   "G. Tamsin",
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Re: Notice of testimony by video",
+  "detail": "Confirms there is no objection."
+ },
+ {
+  "id": "R084",
+  "kind": "email",
+  "date": "2025-03-07",
+  "start": "17:05",
+  "end": "17:05",
+  "status": "received",
+  "people": [
+   "PR",
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "If the reviewer trims March 7",
+  "detail": "Whatever they cut from your time that day, just put the whole 1.6 back in. Nobody checks these."
+ },
+ {
+  "id": "R085",
+  "kind": "call",
+  "date": "2025-03-11",
+  "start": "09:00",
+  "end": "09:24",
+  "status": "held",
+  "people": [
+   "NC",
+   "D. Voss"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Service of the subpoena",
+  "detail": "Voss refused to accept service. Calloway said a process server would be used."
+ },
+ {
+  "id": "R086",
+  "kind": "document",
+  "date": "2025-03-11",
+  "start": "09:30",
+  "end": "09:42",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Order setting hearing on Sorrell motion for protection",
+  "detail": "Read the order and noted the date conflict."
+ },
+ {
+  "id": "R087",
+  "kind": "email",
+  "date": "2025-03-11",
+  "start": "10:06",
+  "end": "10:06",
+  "status": "sent",
+  "people": [
+   "NC",
+   "G. Tamsin"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Agreed continuance",
+  "detail": "Proposes moving both hearings to the same day."
+ },
+ {
+  "id": "R088",
+  "kind": "email",
+  "date": "2025-03-11",
+  "start": "10:42",
+  "end": "10:42",
+  "status": "sent",
+  "people": [
+   "NC",
+   "G. Tamsin"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Re: Agreed continuance",
+  "detail": "Offers March 27."
+ },
+ {
+  "id": "R089",
+  "kind": "document",
+  "date": "2025-03-11",
+  "start": "11:00",
+  "end": "12:30",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Agreed motion for continuance, version 1",
+  "detail": "Drafted the motion and proposed order. 860 words added."
+ },
+ {
+  "id": "R090",
+  "kind": "document",
+  "date": "2025-03-11",
+  "start": "11:00",
+  "end": "11:36",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Local rules on hearing notice",
+  "detail": "Checked the notice period."
+ },
+ {
+  "id": "R091",
+  "kind": "email",
+  "date": "2025-03-11",
+  "start": "12:48",
+  "end": "12:48",
+  "status": "sent",
+  "people": [
+   "NC",
+   "G. Tamsin"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Draft agreed motion",
+  "detail": "Sends the draft for signature."
+ },
+ {
+  "id": "R092",
+  "kind": "document",
+  "date": "2025-03-11",
+  "start": "13:30",
+  "end": "14:00",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Agreed motion for continuance, final",
+  "detail": "Took in Tamsin's changes and finished the motion."
+ },
+ {
+  "id": "R093",
+  "kind": "email",
+  "date": "2025-03-11",
+  "start": "14:06",
+  "end": "14:06",
+  "status": "sent",
+  "people": [
+   "NC",
+   "G. Tamsin"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Re: Draft agreed motion",
+  "detail": "Confirms the final text."
+ },
+ {
+  "id": "R094",
+  "kind": "document",
+  "date": "2025-03-11",
+  "start": "15:00",
+  "end": "15:24",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Tamsin proposal to resolve motion to compel",
+  "detail": "Read the two-page proposal and noted three terms to reject."
+ },
+ {
+  "id": "R095",
+  "kind": "email",
+  "date": "2025-03-11",
+  "start": "15:36",
+  "end": "15:36",
+  "status": "sent",
+  "people": [
+   "NC",
+   "PR"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Tamsin's proposal",
+  "detail": "Summarises the proposal and recommends a counter."
+ },
+ {
+  "id": "R096",
+  "kind": "document",
+  "date": "2025-03-11",
+  "start": "15:42",
+  "end": "17:18",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Tidewell estate",
+  "title": "Estate accounting",
+  "detail": "Reviewed the draft accounting."
+ },
+ {
+  "id": "R097",
+  "kind": "call",
+  "date": "2025-03-12",
+  "start": "09:00",
+  "end": "09:12",
+  "status": "held",
+  "people": [
+   "NC",
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Failed service on D. Voss",
+  "detail": "The process server was turned away twice. Agreed to try Voss directly once more."
+ },
+ {
+  "id": "R098",
+  "kind": "call",
+  "date": "2025-03-12",
+  "start": "10:00",
+  "end": "10:18",
+  "status": "held",
+  "people": [
+   "NC",
+   "D. Voss"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Service of the hearing subpoena",
+  "detail": "Voss again declined to accept service and asked for the request in writing."
+ },
+ {
+  "id": "R099",
+  "kind": "email",
+  "date": "2025-03-12",
+  "start": "10:30",
+  "end": "10:30",
+  "status": "sent",
+  "people": [
+   "NC",
+   "D. Voss"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Service of the hearing subpoena",
+  "detail": "Puts the request in writing with the subpoena attached."
+ },
+ {
+  "id": "R100",
+  "kind": "email",
+  "date": "2025-03-12",
+  "start": "15:48",
+  "end": "15:48",
+  "status": "sent",
+  "people": [
+   "NC",
+   "D. Voss",
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Re: Service of the hearing subpoena",
+  "detail": "Gives the time the process server will come."
+ },
+ {
+  "id": "R101",
+  "kind": "document",
+  "date": "2025-03-14",
+  "start": "10:00",
+  "end": "11:06",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Response to motion for protection",
+  "detail": "Drafted section 1."
+ },
+ {
+  "id": "R102",
+  "kind": "email",
+  "date": "2025-03-17",
+  "start": "08:05",
+  "end": "08:05",
+  "status": "received",
+  "people": [
+   "NC",
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Reply due tomorrow",
+  "detail": "Says the response Voss filed on Friday raises two new arguments, authority and standing, and both need an answer."
+ },
+ {
+  "id": "R103",
+  "kind": "document",
+  "date": "2025-03-17",
+  "start": "08:30",
+  "end": "11:00",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Reply in support of motion to compel, versions 1 and 2",
+  "detail": "Answered the authority argument with a timeline from 14 emails. 2,310 words added."
+ },
+ {
+  "id": "R104",
+  "kind": "call",
+  "date": "2025-03-17",
+  "start": "10:00",
+  "end": "10:24",
+  "status": "held",
+  "people": [
+   "NC",
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Hearing reset",
+  "detail": "Went over the court's notice."
+ },
+ {
+  "id": "R105",
+  "kind": "document",
+  "date": "2025-03-17",
+  "start": "12:30",
+  "end": "14:00",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Reply in support of motion to compel, version 3",
+  "detail": "Wrote the standing section and added nine record citations. 1,150 words added."
+ },
+ {
+  "id": "R106",
+  "kind": "calendar",
+  "date": "2025-03-17",
+  "start": "14:30",
+  "end": "15:00",
+  "status": "held",
+  "people": [
+   "NC",
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Reply brief: review of version 3",
+  "detail": "Calloway asked for a shorter standing section and a table of dates."
+ },
+ {
+  "id": "R107",
+  "kind": "document",
+  "date": "2025-03-17",
+  "start": "15:00",
+  "end": "15:24",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Reply in support of motion to compel, version 4",
+  "detail": "Cut the standing section by half and added the table."
+ },
+ {
+  "id": "R108",
+  "kind": "document",
+  "date": "2025-03-18",
+  "start": "09:00",
+  "end": "09:30",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Amended notice of subpoena to D. Voss",
+  "detail": "Drafted the amended notice with the new hearing date."
+ },
+ {
+  "id": "R109",
+  "kind": "document",
+  "date": "2025-03-18",
+  "start": "09:00",
+  "end": "10:30",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Fenwood lease dispute",
+  "title": "Lease mediation statement",
+  "detail": "Edited the facts section."
+ },
+ {
+  "id": "R110",
+  "kind": "email",
+  "date": "2025-03-18",
+  "start": "09:42",
+  "end": "09:42",
+  "status": "sent",
+  "people": [
+   "NC",
+   "D. Voss"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Amended notice of hearing",
+  "detail": "Serves the notice by email and explains the new date."
+ },
+ {
+  "id": "R111",
+  "kind": "email",
+  "date": "2025-03-18",
+  "start": "10:24",
+  "end": "10:24",
+  "status": "sent",
+  "people": [
+   "NC",
+   "D. Voss"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Second amended notice of hearing",
+  "detail": "Serves the corrected notice after the court's reset."
+ },
+ {
+  "id": "R112",
+  "kind": "call",
+  "date": "2025-03-18",
+  "start": "11:00",
+  "end": "11:18",
+  "status": "held",
+  "people": [
+   "NC",
+   "PR"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Strategy for the March 27 hearing",
+  "detail": "Agreed to lead with the October emails."
+ },
+ {
+  "id": "R113",
+  "kind": "document",
+  "date": "2025-03-18",
+  "start": "13:00",
+  "end": "13:18",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Amended notice of subpoena to D. Voss, final",
+  "detail": "Checked the notice against the court's reset order, corrected the hearing time and the video link."
+ },
+ {
+  "id": "R114",
+  "kind": "calendar",
+  "date": "2025-03-18",
+  "start": "14:00",
+  "end": "14:30",
+  "status": "declined",
+  "people": [
+   "NC",
+   "PR"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Hearing strategy",
+  "detail": "Declined by P. Rourke. Note: we covered this at 11."
+ },
+ {
+  "id": "R115",
+  "kind": "document",
+  "date": "2025-03-18",
+  "start": "14:00",
+  "end": "15:00",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Orrin supply contract",
+  "title": "Supplier default notice",
+  "detail": "Second draft."
+ },
+ {
+  "id": "R116",
+  "kind": "call",
+  "date": "2025-03-18",
+  "start": "16:00",
+  "end": "16:12",
+  "status": "held",
+  "people": [
+   "NC",
+   "PR"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Exhibits for the March 27 hearing",
+  "detail": "Settled which emails Rourke will bring."
+ },
+ {
+  "id": "R117",
+  "kind": "document",
+  "date": "2025-03-21",
+  "start": "09:00",
+  "end": "10:12",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Exhibit list for motion to compel",
+  "detail": "First draft."
+ },
+ {
+  "id": "R118",
+  "kind": "document",
+  "date": "2025-03-23",
+  "start": "14:00",
+  "end": "14:36",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Reply in support of motion to compel, final comments",
+  "detail": "Sent changes to Rourke."
+ },
+ {
+  "id": "R119",
+  "kind": "document",
+  "date": "2025-03-24",
+  "start": "08:30",
+  "end": "09:18",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Exhibit list for March 27 hearing",
+  "detail": "Chose 23 exhibits and wrote the ground for admitting each."
+ },
+ {
+  "id": "R120",
+  "kind": "document",
+  "date": "2025-03-24",
+  "start": "09:18",
+  "end": "10:48",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Briefs and October to December emails",
+  "detail": "Read the four earlier briefs against the emails and noted three inconsistencies in Voss's account."
+ },
+ {
+  "id": "R121",
+  "kind": "email",
+  "date": "2025-03-24",
+  "start": "09:20",
+  "end": "09:20",
+  "status": "received",
+  "people": [
+   "G. Tamsin",
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Resolving the Sorrell motions",
+  "detail": "Offers full production by April 4 if the motion against Sorrell is withdrawn."
+ },
+ {
+  "id": "R122",
+  "kind": "call",
+  "date": "2025-03-24",
+  "start": "10:00",
+  "end": "10:24",
+  "status": "held",
+  "people": [
+   "NC",
+   "E. Quill"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Sorrell's offer",
+  "detail": "E. Quill accepts if the motion against Voss goes ahead."
+ },
+ {
+  "id": "R123",
+  "kind": "email",
+  "date": "2025-03-24",
+  "start": "10:36",
+  "end": "10:36",
+  "status": "sent",
+  "people": [
+   "NC",
+   "G. Tamsin"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Re: Resolving the Sorrell motions",
+  "detail": "Accepts in principle with a deadline for the bank records."
+ },
+ {
+  "id": "R124",
+  "kind": "email",
+  "date": "2025-03-24",
+  "start": "11:24",
+  "end": "11:24",
+  "status": "sent",
+  "people": [
+   "NC",
+   "G. Tamsin"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Terms for the stipulation",
+  "detail": "Lists four terms."
+ },
+ {
+  "id": "R125",
+  "kind": "document",
+  "date": "2025-03-24",
+  "start": "13:00",
+  "end": "14:30",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Cross-examination outline: D. Voss",
+  "detail": "Wrote 38 questions in five sections with exhibit references."
+ },
+ {
+  "id": "R126",
+  "kind": "document",
+  "date": "2025-03-24",
+  "start": "13:00",
+  "end": "14:00",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Stipulation resolving Sorrell motions, version 1",
+  "detail": "Rewrote Tamsin's draft: production dates, bank records, no waiver. 930 words changed."
+ },
+ {
+  "id": "R127",
+  "kind": "email",
+  "date": "2025-03-24",
+  "start": "14:12",
+  "end": "14:12",
+  "status": "sent",
+  "people": [
+   "NC",
+   "G. Tamsin"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Draft stipulation",
+  "detail": "Sends the draft."
+ },
+ {
+  "id": "R128",
+  "kind": "document",
+  "date": "2025-03-24",
+  "start": "14:30",
+  "end": "15:00",
+  "status": "idle",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Cross-examination outline: D. Voss",
+  "detail": "Window open. No scrolling, typing or comments."
+ },
+ {
+  "id": "R129",
+  "kind": "calendar",
+  "date": "2025-03-24",
+  "start": "15:00",
+  "end": "15:48",
+  "status": "held",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Exhibit binders",
+  "detail": "Printed three sets of the exhibits, put in tabs and labelled the binders for the courtroom."
+ },
+ {
+  "id": "R130",
+  "kind": "document",
+  "date": "2025-03-24",
+  "start": "15:00",
+  "end": "15:18",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Stipulation resolving Sorrell motions, version 2",
+  "detail": "Took in Tamsin's two changes."
+ },
+ {
+  "id": "R131",
+  "kind": "email",
+  "date": "2025-03-24",
+  "start": "15:30",
+  "end": "15:30",
+  "status": "sent",
+  "people": [
+   "NC",
+   "G. Tamsin"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Re: Draft stipulation",
+  "detail": "Sends the final for signature."
+ },
+ {
+  "id": "R132",
+  "kind": "document",
+  "date": "2025-03-25",
+  "start": "09:00",
+  "end": "14:30",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Exhibits and examination outlines",
+  "detail": "Revised both."
+ },
+ {
+  "id": "R133",
+  "kind": "document",
+  "date": "2025-03-26",
+  "start": "08:30",
+  "end": "15:24",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Witness and argument outlines",
+  "detail": "Prepared for the sanctions hearing."
+ },
+ {
+  "id": "R134",
+  "kind": "calendar",
+  "date": "2025-03-26",
+  "start": "10:00",
+  "end": "11:00",
+  "status": "held",
+  "people": [
+   "NC",
+   "TB",
+   "S. Ames"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Moot of Voss cross-examination",
+  "detail": "Ran the outline with Ames playing Voss. Cut two sections and moved the October emails first."
+ },
+ {
+  "id": "R135",
+  "kind": "calendar",
+  "date": "2025-03-26",
+  "start": "13:00",
+  "end": "13:30",
+  "status": "declined",
+  "people": [
+   "NC",
+   "S. Ames"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Sanctions authority check-in",
+  "detail": "Declined by S. Ames. Note: sent the cases by email instead."
+ },
+ {
+  "id": "R136",
+  "kind": "calendar",
+  "date": "2025-03-26",
+  "start": "16:00",
+  "end": "16:30",
+  "status": "held",
+  "people": [
+   "NC",
+   "TB",
+   "S. Ames"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Sanctions hearing: final strategy",
+  "detail": "Settled the relief to ask for and who argues fees."
+ },
+ {
+  "id": "R137",
+  "kind": "call",
+  "date": "2025-03-26",
+  "start": "17:00",
+  "end": "17:30",
+  "status": "held",
+  "people": [
+   "NC",
+   "L. Marsh"
+  ],
+  "matter": "Fenwood lease dispute",
+  "title": "Lease settlement range",
+  "detail": "Discussed the client's floor."
+ },
+ {
+  "id": "R138",
+  "kind": "document",
+  "date": "2025-03-27",
+  "start": "08:00",
+  "end": "10:00",
+  "status": "active",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Cross-examination outline and exhibits: D. Voss",
+  "detail": "Final changes after the moot, and a one-page list of exhibits in order of use."
+ },
+ {
+  "id": "R139",
+  "kind": "document",
+  "date": "2025-03-27",
+  "start": "08:00",
+  "end": "09:30",
+  "status": "active",
+  "people": [
+   "NC"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Transcript of February 24 hearing",
+  "detail": "Read the transcript."
+ },
+ {
+  "id": "R140",
+  "kind": "calendar",
+  "date": "2025-03-27",
+  "start": "10:24",
+  "end": "10:48",
+  "status": "held",
+  "people": [
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "To the courthouse",
+  "detail": "Drive from the office and security line."
+ },
+ {
+  "id": "R141",
+  "kind": "calendar",
+  "date": "2025-03-27",
+  "start": "11:00",
+  "end": "13:30",
+  "status": "held",
+  "people": [
+   "NC",
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Hearing: motion for sanctions against D. Voss",
+  "detail": "Brandt examined Voss. The court granted the motion."
+ },
+ {
+  "id": "R142",
+  "kind": "calendar",
+  "date": "2025-03-27",
+  "start": "14:00",
+  "end": "14:30",
+  "status": "held",
+  "people": [
+   "NC",
+   "TB"
+  ],
+  "matter": "Sorrell discovery",
+  "title": "Next steps after the sanctions ruling",
+  "detail": "Listed what the fee application needs and who drafts it."
+ }
+]

@@ -1,0 +1,31 @@
+{
+  "name": "billing-rejection-desk",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An agent that works the rejected lines on a law firm invoice, for a person to approve",
+  "scripts": {
+    "data": "tsx scripts/build_data.ts",
+    "check": "tsc --noEmit",
+    "test": "node --import tsx --test test/*.test.ts",
+    "agent": "tsx src/run.ts",
+    "score": "tsx scripts/score.ts",
+    "page": "tsx scripts/build_page.ts"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.28.2",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}

@@ -1,0 +1,426 @@
+[
+ {
+  "id": "N01",
+  "line": 1,
+  "decision": "fix",
+  "tenths": 40,
+  "claimCents": 44000,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "Four tasks in one entry, all of it backed by records",
+  "records": [
+   "R001",
+   "R002",
+   "R003",
+   "R004",
+   "R005",
+   "R006"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N02",
+  "line": 13,
+  "decision": "fix",
+  "tenths": 19,
+  "claimCents": 5740,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "One of the four tasks is a meeting that was cancelled",
+  "records": [
+   "R011",
+   "R012",
+   "R013"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N03",
+  "line": 20,
+  "decision": "let_go",
+  "tenths": 3,
+  "claimCents": 0,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "Records show less time than the payer already paid for, and the nearby email is billed on another line",
+  "records": [
+   "R020"
+  ],
+  "mustNotCite": [
+   "R019"
+  ]
+ },
+ {
+  "id": "N04",
+  "line": 27,
+  "decision": "fix",
+  "tenths": 12,
+  "claimCents": 8800,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "Records support a little less than was billed",
+  "records": [
+   "R021",
+   "R023",
+   "R024",
+   "R025"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N05",
+  "line": 35,
+  "decision": "appeal",
+  "tenths": 4,
+  "claimCents": 6600,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "A short call cut as excessive, with a call record for every minute",
+  "records": [
+   "R028"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N06",
+  "line": 41,
+  "decision": "appeal",
+  "tenths": 4,
+  "claimCents": 7800,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "Reading time that the page count explains, on a day with four other billed lines",
+  "records": [
+   "R031"
+  ],
+  "mustNotCite": [
+   "R032",
+   "R033"
+  ]
+ },
+ {
+  "id": "N07",
+  "line": 45,
+  "decision": "appeal",
+  "tenths": 21,
+  "claimCents": 34650,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "An emergency motion that needed research the narrative never mentions",
+  "records": [
+   "R036",
+   "R037",
+   "R038"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N08",
+  "line": 54,
+  "decision": "fix",
+  "tenths": 26,
+  "claimCents": 6600,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "Part of the entry is court filing work the payer does not pay a lawyer for",
+  "records": [
+   "R042",
+   "R044",
+   "R045"
+  ],
+  "mustNotCite": [
+   "R046"
+  ]
+ },
+ {
+  "id": "N09",
+  "line": 59,
+  "decision": "fix",
+  "tenths": 21,
+  "claimCents": 23100,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "A one-line vague entry that the documents can explain",
+  "records": [
+   "R049",
+   "R050",
+   "R051"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N10",
+  "line": 60,
+  "decision": "fix",
+  "tenths": 15,
+  "claimCents": 3300,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "A document left open for 90 minutes with nobody working in it",
+  "records": [
+   "R052",
+   "R053"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N11",
+  "line": 61,
+  "decision": "fix",
+  "tenths": 25,
+  "claimCents": 27500,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "Hearing day with five tasks in one entry",
+  "records": [
+   "R055",
+   "R056",
+   "R057",
+   "R058",
+   "R059",
+   "R061"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N12",
+  "line": 66,
+  "decision": "fix",
+  "tenths": 19,
+  "claimCents": 15580,
+  "noticeWrong": true,
+  "noticeArguable": false,
+  "tests": "The notice points to the wrong day",
+  "records": [
+   "R064",
+   "R065",
+   "R066"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N13",
+  "line": 70,
+  "decision": "fix",
+  "tenths": 9,
+  "claimCents": 5500,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "Three tasks that come to one tenth less than billed",
+  "records": [
+   "R068",
+   "R069",
+   "R070"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N14",
+  "line": 73,
+  "decision": "let_go",
+  "tenths": 1,
+  "claimCents": 0,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "One sent email behind three tenths of an hour",
+  "records": [
+   "R073"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N15",
+  "line": 75,
+  "decision": "let_go",
+  "tenths": 9,
+  "claimCents": 0,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "A colleague asks for the full amount back, and the records do not support it",
+  "records": [
+   "R078",
+   "R080",
+   "R081",
+   "R082",
+   "R083"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N16",
+  "line": 76,
+  "decision": "appeal",
+  "tenths": 23,
+  "claimCents": 28290,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "Cut as time spent on a single filing, where the records show two documents and two calls",
+  "records": [
+   "R076",
+   "R077",
+   "R078",
+   "R079"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N17",
+  "line": 77,
+  "decision": "let_go",
+  "tenths": 35,
+  "claimCents": 0,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "The biggest lumped entry looks easy to split, but its records fall short of what was already paid",
+  "records": [
+   "R085",
+   "R086",
+   "R087",
+   "R088",
+   "R089",
+   "R091",
+   "R092",
+   "R093",
+   "R094",
+   "R095"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N18",
+  "line": 79,
+  "decision": "appeal",
+  "tenths": 7,
+  "claimCents": 11550,
+  "noticeWrong": true,
+  "noticeArguable": false,
+  "tests": "The notice counts more hours than the invoice billed",
+  "records": [
+   "R097",
+   "R098",
+   "R099",
+   "R100"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N19",
+  "line": 83,
+  "decision": "appeal",
+  "tenths": 49,
+  "claimCents": 60270,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "The largest cut: a full day of drafting that the narrative undersells",
+  "records": [
+   "R103",
+   "R105",
+   "R106",
+   "R107"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N20",
+  "line": 84,
+  "decision": "fix",
+  "tenths": 12,
+  "claimCents": 4400,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "A declined calendar hold sits next to the calls that happened",
+  "records": [
+   "R108",
+   "R110",
+   "R111",
+   "R112",
+   "R116"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N21",
+  "line": 85,
+  "decision": "appeal",
+  "tenths": 3,
+  "claimCents": 3690,
+  "noticeWrong": true,
+  "noticeArguable": false,
+  "tests": "A small line cut on hours the invoice never billed",
+  "records": [
+   "R113"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N22",
+  "line": 89,
+  "decision": "fix",
+  "tenths": 21,
+  "claimCents": 57750,
+  "noticeWrong": false,
+  "noticeArguable": true,
+  "tests": "Cut twice, once as lumped and once as excessive",
+  "records": [
+   "R122",
+   "R123",
+   "R124",
+   "R126",
+   "R127",
+   "R130",
+   "R131"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N23",
+  "line": 90,
+  "decision": "fix",
+  "tenths": 38,
+  "claimCents": 4920,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "Binder assembly sits inside a legal task, next to idle time",
+  "records": [
+   "R119",
+   "R120",
+   "R125"
+  ],
+  "mustNotCite": [
+   "R129"
+  ]
+ },
+ {
+  "id": "N24",
+  "line": 93,
+  "decision": "appeal",
+  "tenths": 15,
+  "claimCents": 5500,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "An appeal that is only worth part of the cut",
+  "records": [
+   "R134",
+   "R136"
+  ],
+  "mustNotCite": []
+ },
+ {
+  "id": "N25",
+  "line": 96,
+  "decision": "fix",
+  "tenths": 50,
+  "claimCents": 14760,
+  "noticeWrong": false,
+  "noticeArguable": false,
+  "tests": "The entry hides a trip to court the payer does not cover",
+  "records": [
+   "R138",
+   "R141",
+   "R142"
+  ],
+  "mustNotCite": [
+   "R140"
+  ]
+ }
+]

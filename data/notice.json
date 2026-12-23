@@ -1,0 +1,278 @@
+[
+ {
+  "id": "N01",
+  "date": "2024-11-20",
+  "timekeeper": "NC",
+  "hoursPrinted": "4.00",
+  "amountCents": 220000,
+  "cutCents": 44000,
+  "codes": [
+   "LUMPED"
+  ]
+ },
+ {
+  "id": "N02",
+  "date": "2024-12-13",
+  "timekeeper": "TB",
+  "hoursPrinted": "2.20",
+  "amountCents": 90200,
+  "cutCents": 18040,
+  "codes": [
+   "LUMPED"
+  ]
+ },
+ {
+  "id": "N03",
+  "date": "2024-12-17",
+  "timekeeper": "PR",
+  "hoursPrinted": "0.50",
+  "amountCents": 32500,
+  "cutCents": 9750,
+  "codes": [
+   "EXCESSIVE"
+  ]
+ },
+ {
+  "id": "N04",
+  "date": "2025-01-08",
+  "timekeeper": "NC",
+  "hoursPrinted": "1.30",
+  "amountCents": 71500,
+  "cutCents": 14300,
+  "codes": [
+   "LUMPED"
+  ]
+ },
+ {
+  "id": "N05",
+  "date": "2025-01-09",
+  "timekeeper": "NC",
+  "hoursPrinted": "0.40",
+  "amountCents": 22000,
+  "cutCents": 6600,
+  "codes": [
+   "EXCESSIVE"
+  ]
+ },
+ {
+  "id": "N06",
+  "date": "2025-01-27",
+  "timekeeper": "PR",
+  "hoursPrinted": "0.40",
+  "amountCents": 26000,
+  "cutCents": 7800,
+  "codes": [
+   "EXCESSIVE"
+  ]
+ },
+ {
+  "id": "N07",
+  "date": "2025-01-28",
+  "timekeeper": "NC",
+  "hoursPrinted": "2.10",
+  "amountCents": 115500,
+  "cutCents": 34650,
+  "codes": [
+   "EXCESSIVE"
+  ]
+ },
+ {
+  "id": "N08",
+  "date": "2025-02-06",
+  "timekeeper": "NC",
+  "hoursPrinted": "3.10",
+  "amountCents": 170500,
+  "cutCents": 34100,
+  "codes": [
+   "LUMPED"
+  ]
+ },
+ {
+  "id": "N09",
+  "date": "2025-02-22",
+  "timekeeper": "NC",
+  "hoursPrinted": "2.10",
+  "amountCents": 115500,
+  "cutCents": 23100,
+  "codes": [
+   "LUMPED"
+  ]
+ },
+ {
+  "id": "N10",
+  "date": "2025-02-23",
+  "timekeeper": "NC",
+  "hoursPrinted": "1.80",
+  "amountCents": 99000,
+  "cutCents": 19800,
+  "codes": [
+   "LUMPED"
+  ]
+ },
+ {
+  "id": "N11",
+  "date": "2025-02-24",
+  "timekeeper": "NC",
+  "hoursPrinted": "2.50",
+  "amountCents": 137500,
+  "cutCents": 27500,
+  "codes": [
+   "LUMPED"
+  ]
+ },
+ {
+  "id": "N12",
+  "date": "2025-02-27",
+  "timekeeper": "TB",
+  "hoursPrinted": "1.90",
+  "amountCents": 77900,
+  "cutCents": 15580,
+  "codes": [
+   "LUMPED"
+  ]
+ },
+ {
+  "id": "N13",
+  "date": "2025-03-03",
+  "timekeeper": "NC",
+  "hoursPrinted": "1.00",
+  "amountCents": 55000,
+  "cutCents": 11000,
+  "codes": [
+   "LUMPED"
+  ]
+ },
+ {
+  "id": "N14",
+  "date": "2025-03-06",
+  "timekeeper": "NC",
+  "hoursPrinted": "0.30",
+  "amountCents": 16500,
+  "cutCents": 4950,
+  "codes": [
+   "EXCESSIVE"
+  ]
+ },
+ {
+  "id": "N15",
+  "date": "2025-03-07",
+  "timekeeper": "NC",
+  "hoursPrinted": "1.60",
+  "amountCents": 88000,
+  "cutCents": 26400,
+  "codes": [
+   "EXCESSIVE"
+  ]
+ },
+ {
+  "id": "N16",
+  "date": "2025-03-07",
+  "timekeeper": "TB",
+  "hoursPrinted": "2.30",
+  "amountCents": 94300,
+  "cutCents": 28290,
+  "codes": [
+   "EXCESSIVE"
+  ]
+ },
+ {
+  "id": "N17",
+  "date": "2025-03-11",
+  "timekeeper": "NC",
+  "hoursPrinted": "4.80",
+  "amountCents": 264000,
+  "cutCents": 52800,
+  "codes": [
+   "LUMPED"
+  ]
+ },
+ {
+  "id": "N18",
+  "date": "2025-03-12",
+  "timekeeper": "NC",
+  "hoursPrinted": "0.90",
+  "amountCents": 38500,
+  "cutCents": 11550,
+  "codes": [
+   "EXCESSIVE"
+  ]
+ },
+ {
+  "id": "N19",
+  "date": "2025-03-17",
+  "timekeeper": "TB",
+  "hoursPrinted": "4.90",
+  "amountCents": 200900,
+  "cutCents": 60270,
+  "codes": [
+   "EXCESSIVE"
+  ]
+ },
+ {
+  "id": "N20",
+  "date": "2025-03-18",
+  "timekeeper": "NC",
+  "hoursPrinted": "1.40",
+  "amountCents": 77000,
+  "cutCents": 15400,
+  "codes": [
+   "LUMPED"
+  ]
+ },
+ {
+  "id": "N21",
+  "date": "2025-03-18",
+  "timekeeper": "TB",
+  "hoursPrinted": "0.65",
+  "amountCents": 12300,
+  "cutCents": 3690,
+  "codes": [
+   "EXCESSIVE"
+  ]
+ },
+ {
+  "id": "N22",
+  "date": "2025-03-24",
+  "timekeeper": "NC",
+  "hoursPrinted": "2.10",
+  "amountCents": 115500,
+  "cutCents": 57750,
+  "codes": [
+   "LUMPED",
+   "EXCESSIVE"
+  ]
+ },
+ {
+  "id": "N23",
+  "date": "2025-03-24",
+  "timekeeper": "TB",
+  "hoursPrinted": "4.60",
+  "amountCents": 188600,
+  "cutCents": 37720,
+  "codes": [
+   "LUMPED"
+  ]
+ },
+ {
+  "id": "N24",
+  "date": "2025-03-26",
+  "timekeeper": "NC",
+  "hoursPrinted": "2.00",
+  "amountCents": 110000,
+  "cutCents": 33000,
+  "codes": [
+   "EXCESSIVE"
+  ]
+ },
+ {
+  "id": "N25",
+  "date": "2025-03-27",
+  "timekeeper": "TB",
+  "hoursPrinted": "5.80",
+  "amountCents": 237800,
+  "cutCents": 47560,
+  "codes": [
+   "LUMPED"
+  ]
+ }
+]

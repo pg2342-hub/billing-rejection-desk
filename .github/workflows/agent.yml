@@ -1,0 +1,35 @@
+name: run the agent
+on:
+  workflow_dispatch:
+    inputs:
+      mode: { description: "live or batch (half price)", default: batch, type: choice, options: [batch, live] }
+      runs: { description: "How many runs", default: "1" }
+      cases: { description: "Cut lines, comma separated. Empty for all 25", default: "" }
+      name: { description: "File name under runs/", default: trial }
+permissions:
+  contents: write
+jobs:
+  agent:
+    runs-on: ubuntu-latest
+    timeout-minutes: 340
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Work the rejected lines
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          MODE: ${{ inputs.mode }}
+          RUNS: ${{ inputs.runs }}
+          CASES: ${{ inputs.cases }}
+          NAME: ${{ inputs.name }}
+        run: npm run agent -- --mode "$MODE" --runs "$RUNS" --cases "$CASES" --name "$NAME"
+      - name: Commit the recorded run
+        run: |
+          git config user.name "Pranav Gudise"
+          git config user.email "273664482+pg2342-hub@users.noreply.github.com"
+          git add runs
+          git commit -m "Record agent run"
+          git pull --rebase
+          git push
