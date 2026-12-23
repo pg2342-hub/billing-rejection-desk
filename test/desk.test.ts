@@ -1,15 +1,14 @@
 import assert from "node:assert/strict";
 import { readdirSync, readFileSync } from "node:fs";
 import { test } from "node:test";
-import { correctedInvoice, letters } from "../src/desk.ts";
+import { correctedInvoice, letters, lineFor } from "../src/desk.ts";
 import { countedMinutes } from "../src/evidence.ts";
 import { checkProposal, claimOf } from "../src/guards.ts";
 import { lineTotal, readLedes, writeLedes } from "../src/ledes.ts";
-import type { MatterRecord, NoticeRow } from "../src/types.ts";
+import type { MatterRecord } from "../src/types.ts";
 import { expected, expectedOf, files, ideal, noticeOf } from "./helpers.ts";
 
 const sum = (xs: number[]) => xs.reduce((a, b) => a + b, 0);
-const lineOf = (n: NoticeRow) => expectedOf(n.id).line;
 
 test("the invoice and the notice tie to the totals printed in the ruling", () => {
   assert.equal(sum(files.invoice.filter((l) => l.timekeeper !== "PR").map((l) => l.amountCents)), 5_933_100);
@@ -80,6 +79,16 @@ test("overlapping work is counted once", () => {
   const base = { kind: "document", date: "2025-01-01", status: "active", people: ["NC"], matter: "Sorrell discovery", title: "", detail: "" } as const;
   const r = (id: string, start: string, end: string): MatterRecord => ({ ...base, people: ["NC"], id, start, end });
   assert.equal(countedMinutes([r("a", "09:00", "10:00"), r("b", "09:30", "10:30"), r("c", "09:10", "09:20")]), 90);
+  const n = noticeOf("N01");
+  const books = { ...files, records: [r("a", "09:00", "11:00"), r("b", "10:00", "12:24")].map((x) => ({ ...x, date: n.date })) };
+  const entry = (tenths: number, id: string) => ({ tenths, narrative: "Draft motion to compel", recordIds: [id] });
+  const p = { ...ideal("N01"), entries: [entry(20, "a"), entry(20, "b")] };
+  assert.ok(checkProposal(p, n, books).some((m) => /overlap in time/.test(m)));
+  assert.deepEqual(checkProposal({ ...p, entries: [entry(20, "a"), entry(14, "b")] }, n, books), []);
+});
+
+test("every notice row finds its invoice line, including the one with the wrong date", () => {
+  for (const e of expected) assert.equal(lineFor(noticeOf(e.id), files.invoice).line, e.line, e.id);
 });
 
 test("the corrected invoice adds up, whatever has been approved", () => {
@@ -87,7 +96,7 @@ test("the corrected invoice adds up, whatever has been approved", () => {
   const billed = sum(files.invoice.map((l) => l.amountCents));
   const all = expected.map((e) => ({ notice: noticeOf(e.id), proposal: ideal(e.id) }));
   for (const approved of [[], all.slice(0, 1), all.slice(5, 14), all]) {
-    const lines = correctedInvoice(files.invoice, files.notice, approved, lineOf);
+    const lines = correctedInvoice(files.invoice, files.notice, approved);
     const claimed = sum(approved.map((a) => claimOf(a.proposal, a.notice, files.invoice)));
     assert.equal(sum(lines.map(lineTotal)), billed - cuts + claimed);
     assert.doesNotThrow(() => readLedes(writeLedes(files.head, lines)));

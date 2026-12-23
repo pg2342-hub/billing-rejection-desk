@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><head>
+<!-- demo-chrome --><meta name="theme-color" content="#ffffff"><link rel="icon" href="https://pranavgudise.dev/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="https://pranavgudise.dev/kit/demo.css"><!-- /demo-chrome -->
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rejection desk</title>
+<meta name="description" content="Work a law firm's rejected invoice lines: see the records behind each cut, then fix it, appeal it or let it go.">
+<style>
+/*STYLE*/
+</style></head><body>
+<!-- demo-chrome --><header class="demo-top"><a class="demo-brand" href="https://pranavgudise.dev/"><svg class="demo-mark" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.25"/><g class="n"><path class="f" d="M15.5 8.5 L 13.4 13.4 L 8.5 15.5 L 10.6 10.6 Z"/></g><circle class="p" cx="12" cy="12" r=".7"/></svg><span>Pranav Gudise</span></a><a class="pill" href="https://github.com/pg2342-hub/billing-rejection-desk">Code on GitHub</a></header><!-- /demo-chrome -->
+<main>
+<div class="head">
+<h1>Rejection desk</h1>
+<p class="lead">A client's reviewer cut 25 lines from a law firm's bill. For each one, Claude has pulled the records from that day and recommended a corrected entry, an appeal or letting it go. You decide, then download the corrected invoice.</p>
+</div>
+<div id="desk"><noscript>The desk needs JavaScript.</noscript></div>
+<script type="application/json" id="desk-data">{{DATA}}</script>
+<script src="app.js" defer></script>
+
+<div class="layout">
+<div class="content">
+<h2 id="why">Why this step</h2>
+<p>A rejection notice gives a date, an amount and a reason code. The answer sits somewhere else, in a calendar, a call log, a sent folder and a document history. Looking it up can cost more than a small line is worth, which is a good reason to write it off.</p>
+<p>On this invoice the records support {{WORTH}} of the {{CUT}} that was cut. The other {{GONE}} is time the firm cannot show, or work the payer never covers. Finding that out matters as much as the recovery, because asking for it would put the firm's name on hours it can't back up.</p>
+
+<h2 id="how">How a line gets worked</h2>
+<p>Claude finds the invoice line, searches the firm's records for that day, reads them, adds up the time and submits one recommendation. Before you see it, plain code checks that every hour is backed by a record on the right matter and day, that overlapping work is counted once, that nothing goes above the hours first billed, and that dollar amounts in a letter match the line. A recommendation that fails goes back to Claude with the reason. The same checks run on your edits.</p>
+
+<h2 id="notice">Three mistakes in the real notice</h2>
+<p>The cuts come from a public court ruling, and three rows of its summary table disagree with the time entries it lists earlier. A desk that trusts the notice would work the wrong day on the first one.</p>
+<div class="scroll"><table><thead><tr><th>Row in the summary table</th><th>What the invoice says</th></tr></thead><tbody>
+<tr><td>February 27, associate, 1.90 hours, $779.00</td><td>That entry is dated February 26. On February 27 the same person billed 1.3 hours, $533.00.</td></tr>
+<tr><td>March 12, partner, 0.90 hours, $385.00</td><td>0.7 hours, which is what $385.00 comes to.</td></tr>
+<tr><td>March 18, associate, 0.65 hours, $123.00</td><td>0.3 hours, which is what $123.00 comes to.</td></tr>
+</tbody></table></div>
+
+<h2 id="results">How the recommendations held up</h2>
+<div class="big">
+<div><b>{{RANGE}}</b><span>lines right in each of three full runs</span></div>
+<div><b>{{CRITICAL}} of {{TOTAL}}</b><span>recommendations asked for money the records don't support</span></div>
+<div><b>{{COST}}</b><span>of model time per line at list price</span></div>
+<div><b>{{SECONDS}} s</b><span>to work a line, median</span></div>
+</div>
+<p>A line counts as right when the choice, the invoice line, the hours and the records all match an answer key written before the runs, and any mistake in the notice is caught. Across the three runs the checks sent {{SENTBACK}} recommendations back. I wrote both the records and the key, so this shows the desk works on cases I thought of. Real files will be messier.</p>
+<details><summary>What each of the 25 lines tests, and how each run did</summary>
+<div class="scroll"><table><thead><tr><th>Line</th><th>What makes it hard</th><th>Answer</th><th class="num">Worth</th><th>Runs</th></tr></thead><tbody>
+{{CASES}}
+</tbody></table></div>
+<p class="fine"><i class="sq p"></i>right <i class="sq" style="margin-left:10px"></i>wrong <i class="sq c" style="margin-left:10px"></i>asked for too much</p>
+</details>
+</div>
+
+<aside class="side" aria-label="About this build">
+<nav aria-label="On this page"><a href="#desk">The desk</a><a href="#why">Why this step</a><a href="#how">How a line gets worked</a><a href="#notice">Mistakes in the notice</a><a href="#results">Results</a></nav>
+<div><h3>Data</h3>
+<p>Real: the {{LINES}} time entries, the 25 cuts, their amounts and reasons, from a <a href="https://www.govinfo.gov/content/pkg/USCOURTS-txsb-4_24-bk-32044/pdf/USCOURTS-txsb-4_24-bk-32044-0.pdf">2025 bankruptcy court ruling</a> (S.D. Tex., 24-32044, Doc. 216). A judge made those cuts. Here they are treated as a client's.</p>
+<p>Invented: every name, the billing rules and all {{RECORDS}} calendar, call, email and document records. They say nothing about the lawyers in the real case.</p></div>
+<div><h3>Recorded runs</h3><p>The recommendations are from {{MODEL}}, recorded {{DATE}}. This page makes no model calls, and nothing you type leaves your browser.</p></div>
+<div><h3>Run it yourself</h3><p>Node 22 and an Anthropic API key.</p><pre>npm ci
+npm test
+npm run agent</pre></div>
+<div><a class="pill" href="https://github.com/pg2342-hub/billing-rejection-desk">Code on GitHub</a></div>
+</aside>
+</div>
+</main><!-- demo-chrome --><footer class="demo-foot"><span>A working build by <a href="https://pranavgudise.dev/">Pranav Gudise</a>. Synthetic or public data only.</span><a href="https://github.com/pg2342-hub/billing-rejection-desk">github.com/pg2342-hub/billing-rejection-desk</a></footer><!-- /demo-chrome -->
+</body></html>

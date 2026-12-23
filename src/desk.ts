@@ -2,6 +2,14 @@ import { claimOf } from "./guards.ts";
 import { dollars } from "./evidence.ts";
 import type { InvoiceLine, NoticeRow, Proposal } from "./types.ts";
 
+/** The invoice line a notice row points to. If the date is wrong, the nearest line with the same person and amount. */
+export function lineFor(n: NoticeRow, invoice: InvoiceLine[]): InvoiceLine {
+  const gap = (l: InvoiceLine) => Math.abs(Date.parse(l.date) - Date.parse(n.date));
+  const hit = invoice.filter((l) => l.timekeeper === n.timekeeper && l.amountCents === n.amountCents).sort((a, b) => gap(a) - gap(b))[0];
+  if (!hit) throw new Error(`No invoice line matches notice row ${n.id}.`);
+  return hit;
+}
+
 export interface Approved {
   notice: NoticeRow;
   proposal: Proposal;
@@ -11,9 +19,9 @@ export interface Approved {
  * The corrected invoice. Approved fixes replace their line with the split entries, approved appeals keep
  * the line and add back only what is claimed, and every other cut is taken as an adjustment.
  */
-export function correctedInvoice(invoice: InvoiceLine[], notice: NoticeRow[], approved: Approved[], lineOf: (n: NoticeRow) => number): InvoiceLine[] {
+export function correctedInvoice(invoice: InvoiceLine[], notice: NoticeRow[], approved: Approved[]): InvoiceLine[] {
   const byLine = new Map(approved.map((a) => [a.proposal.invoiceLine, a]));
-  const cutByLine = new Map(notice.map((n) => [lineOf(n), n]));
+  const cutByLine = new Map(notice.map((n) => [lineFor(n, invoice).line, n]));
   const out: InvoiceLine[] = [];
   for (const l of invoice) {
     const a = byLine.get(l.line);

@@ -57,8 +57,10 @@ export function checkProposal(p: Proposal, notice: NoticeRow, books: Books): str
 
   const total = p.entries.reduce((s, e) => s + e.tenths, 0);
   if (total > line.tenths) errors.push(`The entries add up to ${hours(total)} hours, more than the ${hours(line.tenths)} billed.`);
-  const mostTotal = minutesToTenths(countedMinutes(all)) + Math.max(0, p.entries.length - 1);
-  const overlap = p.entries.length > 1 && total > mostTotal;
+  const separately = p.entries.reduce((sum, e) => sum + countedMinutes(all.filter((r) => usedIn.get(r.id) === p.entries.indexOf(e))), 0);
+  const shared = separately - countedMinutes(all);
+  // Each entry may round up to its next tenth, so only a whole shared tenth is an error.
+  const overlap = shared >= 6 && total > minutesToTenths(countedMinutes(all)) + p.entries.length - 1;
   if (overlap) errors.push("Some of the cited records overlap in time. Count the shared minutes once.");
 
   const claim = claimCents(line, notice, total);

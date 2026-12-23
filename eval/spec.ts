@@ -354,7 +354,7 @@ export const BACKGROUND: SpecRecord[] = [
   doc("TB", "10:00", "11:54", "Research: apparent authority of counsel", "Read 12 opinions and wrote a memo.", { date: "2025-03-05" }),
   doc("TB", "11:00", "11:36", "Local rules on hearing notice", "Checked the notice period.", { date: "2025-03-11" }),
   doc("TB", "10:00", "11:06", "Response to motion for protection", "Drafted section 1.", { date: "2025-03-14" }),
-  call(["NC", "TB"], "10:00", "10:24", "Hearing reset", "Went over the court's notice.", { date: "2025-03-17" }),
+  call(["NC", "PR"], "10:00", "10:24", "Hearing reset", "Went over the court's notice.", { date: "2025-03-17" }),
   doc("NC", "09:00", "10:30", "Lease mediation statement", "Edited the facts section.", { date: "2025-03-18", matter: LEASE }),
   doc("TB", "09:00", "10:12", "Exhibit list for motion to compel", "First draft.", { date: "2025-03-21" }),
   doc("NC", "14:00", "14:36", "Reply in support of motion to compel, final comments", "Sent changes to Rourke.", { date: "2025-03-23" }),
